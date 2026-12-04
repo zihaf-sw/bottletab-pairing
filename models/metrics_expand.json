@@ -1,0 +1,10 @@
+{
+  "expand_labels": 1.0,
+  "auc_all": 0.9491,
+  "auc_X-Wines": 0.9497,
+  "auc_KATI 전통주정보": 0.7704,
+  "auc_no_interactions": 0.9475,
+  "auc_baseline_type_x_food_rate(leaky_upper)": 0.9103,
+  "dish_wine_hit@3": 0.881,
+  "dish_wine_hit@3_random": 0.6241
+}

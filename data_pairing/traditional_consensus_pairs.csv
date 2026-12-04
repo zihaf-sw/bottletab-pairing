@@ -1,0 +1,4969 @@
+﻿liquor_id,food_category,n_sources,n_mention,label
+K0002,Appetizer,2,0,0.0
+K0002,Beef,2,0,0.0
+K0002,Blue Cheese,2,0,0.0
+K0002,Cured Meat,2,0,0.0
+K0002,Fruit Dessert,2,1,
+K0002,Game Meat,2,0,0.0
+K0002,Grilled/BBQ,2,0,0.0
+K0002,Hard Cheese,2,2,1.0
+K0002,Jeon/Buchim,2,0,0.0
+K0002,Korean Meal,2,0,0.0
+K0002,Lamb,2,0,0.0
+K0002,Lean Fish,2,0,0.0
+K0002,Mushrooms,2,0,0.0
+K0002,Pasta,2,0,0.0
+K0002,Pork,2,0,0.0
+K0002,Poultry,2,0,0.0
+K0002,Rich Fish,2,1,
+K0002,Shellfish,2,0,0.0
+K0002,Snack,2,0,0.0
+K0002,Soft Cheese,2,1,
+K0002,Spicy Food,2,0,0.0
+K0002,Sweet Dessert,2,1,
+K0002,Tomato Dishes,2,0,0.0
+K0002,Vegetarian,2,1,
+K0007,Appetizer,3,0,0.0
+K0007,Beef,3,2,1.0
+K0007,Blue Cheese,3,0,0.0
+K0007,Cured Meat,3,0,0.0
+K0007,Fruit Dessert,3,0,0.0
+K0007,Game Meat,3,0,0.0
+K0007,Grilled/BBQ,3,1,
+K0007,Hard Cheese,3,1,
+K0007,Jeon/Buchim,3,0,0.0
+K0007,Korean Meal,3,0,0.0
+K0007,Lamb,3,0,0.0
+K0007,Lean Fish,3,1,
+K0007,Mushrooms,3,0,0.0
+K0007,Pasta,3,0,0.0
+K0007,Pork,3,1,
+K0007,Poultry,3,0,0.0
+K0007,Rich Fish,3,1,
+K0007,Shellfish,3,0,0.0
+K0007,Snack,3,0,0.0
+K0007,Soft Cheese,3,0,0.0
+K0007,Spicy Food,3,1,
+K0007,Sweet Dessert,3,1,
+K0007,Tomato Dishes,3,0,0.0
+K0007,Vegetarian,3,0,0.0
+K0008,Appetizer,3,1,
+K0008,Beef,3,2,1.0
+K0008,Blue Cheese,3,0,0.0
+K0008,Cured Meat,3,0,0.0
+K0008,Fruit Dessert,3,1,
+K0008,Game Meat,3,0,0.0
+K0008,Grilled/BBQ,3,0,0.0
+K0008,Hard Cheese,3,2,1.0
+K0008,Jeon/Buchim,3,0,0.0
+K0008,Korean Meal,3,0,0.0
+K0008,Lamb,3,0,0.0
+K0008,Lean Fish,3,0,0.0
+K0008,Mushrooms,3,0,0.0
+K0008,Pasta,3,0,0.0
+K0008,Pork,3,2,1.0
+K0008,Poultry,3,1,
+K0008,Rich Fish,3,0,0.0
+K0008,Shellfish,3,0,0.0
+K0008,Snack,3,0,0.0
+K0008,Soft Cheese,3,1,
+K0008,Spicy Food,3,0,0.0
+K0008,Sweet Dessert,3,1,
+K0008,Tomato Dishes,3,0,0.0
+K0008,Vegetarian,3,1,
+K0011,Appetizer,2,0,0.0
+K0011,Beef,2,2,1.0
+K0011,Blue Cheese,2,0,0.0
+K0011,Cured Meat,2,1,
+K0011,Fruit Dessert,2,1,
+K0011,Game Meat,2,0,0.0
+K0011,Grilled/BBQ,2,1,
+K0011,Hard Cheese,2,0,0.0
+K0011,Jeon/Buchim,2,0,0.0
+K0011,Korean Meal,2,0,0.0
+K0011,Lamb,2,0,0.0
+K0011,Lean Fish,2,0,0.0
+K0011,Mushrooms,2,0,0.0
+K0011,Pasta,2,0,0.0
+K0011,Pork,2,1,
+K0011,Poultry,2,0,0.0
+K0011,Rich Fish,2,1,
+K0011,Shellfish,2,0,0.0
+K0011,Snack,2,0,0.0
+K0011,Soft Cheese,2,0,0.0
+K0011,Spicy Food,2,1,
+K0011,Sweet Dessert,2,0,0.0
+K0011,Tomato Dishes,2,0,0.0
+K0011,Vegetarian,2,0,0.0
+K0012,Appetizer,3,0,0.0
+K0012,Beef,3,1,
+K0012,Blue Cheese,3,0,0.0
+K0012,Cured Meat,3,0,0.0
+K0012,Fruit Dessert,3,1,
+K0012,Game Meat,3,0,0.0
+K0012,Grilled/BBQ,3,1,
+K0012,Hard Cheese,3,1,
+K0012,Jeon/Buchim,3,0,0.0
+K0012,Korean Meal,3,1,
+K0012,Lamb,3,0,0.0
+K0012,Lean Fish,3,0,0.0
+K0012,Mushrooms,3,0,0.0
+K0012,Pasta,3,0,0.0
+K0012,Pork,3,1,
+K0012,Poultry,3,0,0.0
+K0012,Rich Fish,3,0,0.0
+K0012,Shellfish,3,2,1.0
+K0012,Snack,3,0,0.0
+K0012,Soft Cheese,3,0,0.0
+K0012,Spicy Food,3,0,0.0
+K0012,Sweet Dessert,3,0,0.0
+K0012,Tomato Dishes,3,0,0.0
+K0012,Vegetarian,3,0,0.0
+K0013,Appetizer,2,0,0.0
+K0013,Beef,2,0,0.0
+K0013,Blue Cheese,2,0,0.0
+K0013,Cured Meat,2,0,0.0
+K0013,Fruit Dessert,2,0,0.0
+K0013,Game Meat,2,0,0.0
+K0013,Grilled/BBQ,2,1,
+K0013,Hard Cheese,2,0,0.0
+K0013,Jeon/Buchim,2,1,
+K0013,Korean Meal,2,0,0.0
+K0013,Lamb,2,0,0.0
+K0013,Lean Fish,2,1,
+K0013,Mushrooms,2,0,0.0
+K0013,Pasta,2,0,0.0
+K0013,Pork,2,0,0.0
+K0013,Poultry,2,0,0.0
+K0013,Rich Fish,2,0,0.0
+K0013,Shellfish,2,2,1.0
+K0013,Snack,2,0,0.0
+K0013,Soft Cheese,2,0,0.0
+K0013,Spicy Food,2,0,0.0
+K0013,Sweet Dessert,2,0,0.0
+K0013,Tomato Dishes,2,0,0.0
+K0013,Vegetarian,2,0,0.0
+K0021,Appetizer,2,0,0.0
+K0021,Beef,2,1,
+K0021,Blue Cheese,2,0,0.0
+K0021,Cured Meat,2,0,0.0
+K0021,Fruit Dessert,2,0,0.0
+K0021,Game Meat,2,0,0.0
+K0021,Grilled/BBQ,2,1,
+K0021,Hard Cheese,2,0,0.0
+K0021,Jeon/Buchim,2,0,0.0
+K0021,Korean Meal,2,0,0.0
+K0021,Lamb,2,0,0.0
+K0021,Lean Fish,2,1,
+K0021,Mushrooms,2,0,0.0
+K0021,Pasta,2,0,0.0
+K0021,Pork,2,2,1.0
+K0021,Poultry,2,1,
+K0021,Rich Fish,2,1,
+K0021,Shellfish,2,0,0.0
+K0021,Snack,2,0,0.0
+K0021,Soft Cheese,2,0,0.0
+K0021,Spicy Food,2,0,0.0
+K0021,Sweet Dessert,2,0,0.0
+K0021,Tomato Dishes,2,0,0.0
+K0021,Vegetarian,2,0,0.0
+K0027,Appetizer,2,0,0.0
+K0027,Beef,2,1,
+K0027,Blue Cheese,2,0,0.0
+K0027,Cured Meat,2,0,0.0
+K0027,Fruit Dessert,2,0,0.0
+K0027,Game Meat,2,0,0.0
+K0027,Grilled/BBQ,2,0,0.0
+K0027,Hard Cheese,2,0,0.0
+K0027,Jeon/Buchim,2,1,
+K0027,Korean Meal,2,0,0.0
+K0027,Lamb,2,0,0.0
+K0027,Lean Fish,2,2,1.0
+K0027,Mushrooms,2,0,0.0
+K0027,Pasta,2,0,0.0
+K0027,Pork,2,0,0.0
+K0027,Poultry,2,0,0.0
+K0027,Rich Fish,2,0,0.0
+K0027,Shellfish,2,1,
+K0027,Snack,2,0,0.0
+K0027,Soft Cheese,2,0,0.0
+K0027,Spicy Food,2,0,0.0
+K0027,Sweet Dessert,2,0,0.0
+K0027,Tomato Dishes,2,0,0.0
+K0027,Vegetarian,2,0,0.0
+K0028,Appetizer,2,0,0.0
+K0028,Beef,2,2,1.0
+K0028,Blue Cheese,2,0,0.0
+K0028,Cured Meat,2,0,0.0
+K0028,Fruit Dessert,2,0,0.0
+K0028,Game Meat,2,1,
+K0028,Grilled/BBQ,2,0,0.0
+K0028,Hard Cheese,2,1,
+K0028,Jeon/Buchim,2,0,0.0
+K0028,Korean Meal,2,0,0.0
+K0028,Lamb,2,0,0.0
+K0028,Lean Fish,2,0,0.0
+K0028,Mushrooms,2,0,0.0
+K0028,Pasta,2,0,0.0
+K0028,Pork,2,0,0.0
+K0028,Poultry,2,0,0.0
+K0028,Rich Fish,2,0,0.0
+K0028,Shellfish,2,0,0.0
+K0028,Snack,2,0,0.0
+K0028,Soft Cheese,2,0,0.0
+K0028,Spicy Food,2,0,0.0
+K0028,Sweet Dessert,2,0,0.0
+K0028,Tomato Dishes,2,0,0.0
+K0028,Vegetarian,2,0,0.0
+K0029,Appetizer,2,0,0.0
+K0029,Beef,2,2,1.0
+K0029,Blue Cheese,2,0,0.0
+K0029,Cured Meat,2,0,0.0
+K0029,Fruit Dessert,2,0,0.0
+K0029,Game Meat,2,0,0.0
+K0029,Grilled/BBQ,2,0,0.0
+K0029,Hard Cheese,2,1,
+K0029,Jeon/Buchim,2,0,0.0
+K0029,Korean Meal,2,1,
+K0029,Lamb,2,0,0.0
+K0029,Lean Fish,2,1,
+K0029,Mushrooms,2,0,0.0
+K0029,Pasta,2,0,0.0
+K0029,Pork,2,0,0.0
+K0029,Poultry,2,0,0.0
+K0029,Rich Fish,2,0,0.0
+K0029,Shellfish,2,0,0.0
+K0029,Snack,2,0,0.0
+K0029,Soft Cheese,2,0,0.0
+K0029,Spicy Food,2,0,0.0
+K0029,Sweet Dessert,2,0,0.0
+K0029,Tomato Dishes,2,0,0.0
+K0029,Vegetarian,2,0,0.0
+K0036,Appetizer,3,1,
+K0036,Beef,3,0,0.0
+K0036,Blue Cheese,3,0,0.0
+K0036,Cured Meat,3,0,0.0
+K0036,Fruit Dessert,3,1,
+K0036,Game Meat,3,0,0.0
+K0036,Grilled/BBQ,3,0,0.0
+K0036,Hard Cheese,3,2,1.0
+K0036,Jeon/Buchim,3,0,0.0
+K0036,Korean Meal,3,0,0.0
+K0036,Lamb,3,0,0.0
+K0036,Lean Fish,3,0,0.0
+K0036,Mushrooms,3,0,0.0
+K0036,Pasta,3,0,0.0
+K0036,Pork,3,0,0.0
+K0036,Poultry,3,0,0.0
+K0036,Rich Fish,3,0,0.0
+K0036,Shellfish,3,1,
+K0036,Snack,3,1,
+K0036,Soft Cheese,3,0,0.0
+K0036,Spicy Food,3,0,0.0
+K0036,Sweet Dessert,3,2,1.0
+K0036,Tomato Dishes,3,0,0.0
+K0036,Vegetarian,3,0,0.0
+K0037,Appetizer,2,0,0.0
+K0037,Beef,2,0,0.0
+K0037,Blue Cheese,2,0,0.0
+K0037,Cured Meat,2,1,
+K0037,Fruit Dessert,2,1,
+K0037,Game Meat,2,0,0.0
+K0037,Grilled/BBQ,2,0,0.0
+K0037,Hard Cheese,2,0,0.0
+K0037,Jeon/Buchim,2,0,0.0
+K0037,Korean Meal,2,0,0.0
+K0037,Lamb,2,0,0.0
+K0037,Lean Fish,2,0,0.0
+K0037,Mushrooms,2,0,0.0
+K0037,Pasta,2,0,0.0
+K0037,Pork,2,0,0.0
+K0037,Poultry,2,0,0.0
+K0037,Rich Fish,2,0,0.0
+K0037,Shellfish,2,1,
+K0037,Snack,2,2,1.0
+K0037,Soft Cheese,2,0,0.0
+K0037,Spicy Food,2,0,0.0
+K0037,Sweet Dessert,2,0,0.0
+K0037,Tomato Dishes,2,0,0.0
+K0037,Vegetarian,2,0,0.0
+K0044,Appetizer,2,0,0.0
+K0044,Beef,2,0,0.0
+K0044,Blue Cheese,2,0,0.0
+K0044,Cured Meat,2,0,0.0
+K0044,Fruit Dessert,2,0,0.0
+K0044,Game Meat,2,1,
+K0044,Grilled/BBQ,2,1,
+K0044,Hard Cheese,2,0,0.0
+K0044,Jeon/Buchim,2,1,
+K0044,Korean Meal,2,0,0.0
+K0044,Lamb,2,0,0.0
+K0044,Lean Fish,2,1,
+K0044,Mushrooms,2,0,0.0
+K0044,Pasta,2,0,0.0
+K0044,Pork,2,0,0.0
+K0044,Poultry,2,0,0.0
+K0044,Rich Fish,2,1,
+K0044,Shellfish,2,0,0.0
+K0044,Snack,2,0,0.0
+K0044,Soft Cheese,2,0,0.0
+K0044,Spicy Food,2,0,0.0
+K0044,Sweet Dessert,2,1,
+K0044,Tomato Dishes,2,0,0.0
+K0044,Vegetarian,2,0,0.0
+K0045,Appetizer,2,0,0.0
+K0045,Beef,2,0,0.0
+K0045,Blue Cheese,2,0,0.0
+K0045,Cured Meat,2,0,0.0
+K0045,Fruit Dessert,2,0,0.0
+K0045,Game Meat,2,0,0.0
+K0045,Grilled/BBQ,2,2,1.0
+K0045,Hard Cheese,2,2,1.0
+K0045,Jeon/Buchim,2,0,0.0
+K0045,Korean Meal,2,0,0.0
+K0045,Lamb,2,0,0.0
+K0045,Lean Fish,2,0,0.0
+K0045,Mushrooms,2,0,0.0
+K0045,Pasta,2,0,0.0
+K0045,Pork,2,0,0.0
+K0045,Poultry,2,0,0.0
+K0045,Rich Fish,2,2,1.0
+K0045,Shellfish,2,0,0.0
+K0045,Snack,2,0,0.0
+K0045,Soft Cheese,2,0,0.0
+K0045,Spicy Food,2,0,0.0
+K0045,Sweet Dessert,2,0,0.0
+K0045,Tomato Dishes,2,0,0.0
+K0045,Vegetarian,2,0,0.0
+K0049,Appetizer,2,0,0.0
+K0049,Beef,2,0,0.0
+K0049,Blue Cheese,2,0,0.0
+K0049,Cured Meat,2,1,
+K0049,Fruit Dessert,2,0,0.0
+K0049,Game Meat,2,1,
+K0049,Grilled/BBQ,2,0,0.0
+K0049,Hard Cheese,2,0,0.0
+K0049,Jeon/Buchim,2,0,0.0
+K0049,Korean Meal,2,0,0.0
+K0049,Lamb,2,0,0.0
+K0049,Lean Fish,2,0,0.0
+K0049,Mushrooms,2,0,0.0
+K0049,Pasta,2,0,0.0
+K0049,Pork,2,2,1.0
+K0049,Poultry,2,0,0.0
+K0049,Rich Fish,2,0,0.0
+K0049,Shellfish,2,0,0.0
+K0049,Snack,2,1,
+K0049,Soft Cheese,2,0,0.0
+K0049,Spicy Food,2,1,
+K0049,Sweet Dessert,2,0,0.0
+K0049,Tomato Dishes,2,0,0.0
+K0049,Vegetarian,2,0,0.0
+K0050,Appetizer,2,0,0.0
+K0050,Beef,2,1,
+K0050,Blue Cheese,2,0,0.0
+K0050,Cured Meat,2,0,0.0
+K0050,Fruit Dessert,2,0,0.0
+K0050,Game Meat,2,0,0.0
+K0050,Grilled/BBQ,2,1,
+K0050,Hard Cheese,2,0,0.0
+K0050,Jeon/Buchim,2,0,0.0
+K0050,Korean Meal,2,0,0.0
+K0050,Lamb,2,0,0.0
+K0050,Lean Fish,2,0,0.0
+K0050,Mushrooms,2,0,0.0
+K0050,Pasta,2,0,0.0
+K0050,Pork,2,2,1.0
+K0050,Poultry,2,1,
+K0050,Rich Fish,2,2,1.0
+K0050,Shellfish,2,0,0.0
+K0050,Snack,2,0,0.0
+K0050,Soft Cheese,2,0,0.0
+K0050,Spicy Food,2,0,0.0
+K0050,Sweet Dessert,2,0,0.0
+K0050,Tomato Dishes,2,0,0.0
+K0050,Vegetarian,2,1,
+K0057,Appetizer,3,0,0.0
+K0057,Beef,3,1,
+K0057,Blue Cheese,3,0,0.0
+K0057,Cured Meat,3,0,0.0
+K0057,Fruit Dessert,3,0,0.0
+K0057,Game Meat,3,0,0.0
+K0057,Grilled/BBQ,3,0,0.0
+K0057,Hard Cheese,3,1,
+K0057,Jeon/Buchim,3,1,
+K0057,Korean Meal,3,1,
+K0057,Lamb,3,0,0.0
+K0057,Lean Fish,3,0,0.0
+K0057,Mushrooms,3,0,0.0
+K0057,Pasta,3,0,0.0
+K0057,Pork,3,0,0.0
+K0057,Poultry,3,0,0.0
+K0057,Rich Fish,3,0,0.0
+K0057,Shellfish,3,1,
+K0057,Snack,3,0,0.0
+K0057,Soft Cheese,3,0,0.0
+K0057,Spicy Food,3,0,0.0
+K0057,Sweet Dessert,3,2,1.0
+K0057,Tomato Dishes,3,0,0.0
+K0057,Vegetarian,3,0,0.0
+K0068,Appetizer,2,0,0.0
+K0068,Beef,2,2,1.0
+K0068,Blue Cheese,2,0,0.0
+K0068,Cured Meat,2,0,0.0
+K0068,Fruit Dessert,2,0,0.0
+K0068,Game Meat,2,0,0.0
+K0068,Grilled/BBQ,2,1,
+K0068,Hard Cheese,2,0,0.0
+K0068,Jeon/Buchim,2,0,0.0
+K0068,Korean Meal,2,0,0.0
+K0068,Lamb,2,0,0.0
+K0068,Lean Fish,2,1,
+K0068,Mushrooms,2,0,0.0
+K0068,Pasta,2,0,0.0
+K0068,Pork,2,2,1.0
+K0068,Poultry,2,1,
+K0068,Rich Fish,2,0,0.0
+K0068,Shellfish,2,1,
+K0068,Snack,2,0,0.0
+K0068,Soft Cheese,2,0,0.0
+K0068,Spicy Food,2,1,
+K0068,Sweet Dessert,2,0,0.0
+K0068,Tomato Dishes,2,0,0.0
+K0068,Vegetarian,2,1,
+K0082,Appetizer,3,0,0.0
+K0082,Beef,3,0,0.0
+K0082,Blue Cheese,3,0,0.0
+K0082,Cured Meat,3,0,0.0
+K0082,Fruit Dessert,3,0,0.0
+K0082,Game Meat,3,1,
+K0082,Grilled/BBQ,3,0,0.0
+K0082,Hard Cheese,3,0,0.0
+K0082,Jeon/Buchim,3,0,0.0
+K0082,Korean Meal,3,0,0.0
+K0082,Lamb,3,0,0.0
+K0082,Lean Fish,3,0,0.0
+K0082,Mushrooms,3,0,0.0
+K0082,Pasta,3,0,0.0
+K0082,Pork,3,1,
+K0082,Poultry,3,0,0.0
+K0082,Rich Fish,3,1,
+K0082,Shellfish,3,0,0.0
+K0082,Snack,3,1,
+K0082,Soft Cheese,3,0,0.0
+K0082,Spicy Food,3,1,
+K0082,Sweet Dessert,3,0,0.0
+K0082,Tomato Dishes,3,0,0.0
+K0082,Vegetarian,3,1,
+K0084,Appetizer,2,0,0.0
+K0084,Beef,2,0,0.0
+K0084,Blue Cheese,2,0,0.0
+K0084,Cured Meat,2,0,0.0
+K0084,Fruit Dessert,2,0,0.0
+K0084,Game Meat,2,0,0.0
+K0084,Grilled/BBQ,2,0,0.0
+K0084,Hard Cheese,2,0,0.0
+K0084,Jeon/Buchim,2,0,0.0
+K0084,Korean Meal,2,0,0.0
+K0084,Lamb,2,0,0.0
+K0084,Lean Fish,2,0,0.0
+K0084,Mushrooms,2,1,
+K0084,Pasta,2,0,0.0
+K0084,Pork,2,0,0.0
+K0084,Poultry,2,1,
+K0084,Rich Fish,2,1,
+K0084,Shellfish,2,2,1.0
+K0084,Snack,2,0,0.0
+K0084,Soft Cheese,2,0,0.0
+K0084,Spicy Food,2,0,0.0
+K0084,Sweet Dessert,2,0,0.0
+K0084,Tomato Dishes,2,0,0.0
+K0084,Vegetarian,2,1,
+K0096,Appetizer,2,0,0.0
+K0096,Beef,2,2,1.0
+K0096,Blue Cheese,2,0,0.0
+K0096,Cured Meat,2,0,0.0
+K0096,Fruit Dessert,2,0,0.0
+K0096,Game Meat,2,0,0.0
+K0096,Grilled/BBQ,2,1,
+K0096,Hard Cheese,2,0,0.0
+K0096,Jeon/Buchim,2,0,0.0
+K0096,Korean Meal,2,0,0.0
+K0096,Lamb,2,0,0.0
+K0096,Lean Fish,2,2,1.0
+K0096,Mushrooms,2,0,0.0
+K0096,Pasta,2,0,0.0
+K0096,Pork,2,1,
+K0096,Poultry,2,0,0.0
+K0096,Rich Fish,2,0,0.0
+K0096,Shellfish,2,1,
+K0096,Snack,2,0,0.0
+K0096,Soft Cheese,2,0,0.0
+K0096,Spicy Food,2,0,0.0
+K0096,Sweet Dessert,2,0,0.0
+K0096,Tomato Dishes,2,0,0.0
+K0096,Vegetarian,2,1,
+K0101,Appetizer,2,0,0.0
+K0101,Beef,2,1,
+K0101,Blue Cheese,2,0,0.0
+K0101,Cured Meat,2,0,0.0
+K0101,Fruit Dessert,2,1,
+K0101,Game Meat,2,0,0.0
+K0101,Grilled/BBQ,2,1,
+K0101,Hard Cheese,2,1,
+K0101,Jeon/Buchim,2,0,0.0
+K0101,Korean Meal,2,0,0.0
+K0101,Lamb,2,0,0.0
+K0101,Lean Fish,2,1,
+K0101,Mushrooms,2,0,0.0
+K0101,Pasta,2,0,0.0
+K0101,Pork,2,1,
+K0101,Poultry,2,0,0.0
+K0101,Rich Fish,2,0,0.0
+K0101,Shellfish,2,1,
+K0101,Snack,2,0,0.0
+K0101,Soft Cheese,2,0,0.0
+K0101,Spicy Food,2,0,0.0
+K0101,Sweet Dessert,2,0,0.0
+K0101,Tomato Dishes,2,1,
+K0101,Vegetarian,2,0,0.0
+K0114,Appetizer,2,0,0.0
+K0114,Beef,2,0,0.0
+K0114,Blue Cheese,2,0,0.0
+K0114,Cured Meat,2,0,0.0
+K0114,Fruit Dessert,2,0,0.0
+K0114,Game Meat,2,0,0.0
+K0114,Grilled/BBQ,2,0,0.0
+K0114,Hard Cheese,2,0,0.0
+K0114,Jeon/Buchim,2,0,0.0
+K0114,Korean Meal,2,2,1.0
+K0114,Lamb,2,0,0.0
+K0114,Lean Fish,2,0,0.0
+K0114,Mushrooms,2,0,0.0
+K0114,Pasta,2,0,0.0
+K0114,Pork,2,0,0.0
+K0114,Poultry,2,1,
+K0114,Rich Fish,2,0,0.0
+K0114,Shellfish,2,0,0.0
+K0114,Snack,2,0,0.0
+K0114,Soft Cheese,2,0,0.0
+K0114,Spicy Food,2,0,0.0
+K0114,Sweet Dessert,2,0,0.0
+K0114,Tomato Dishes,2,0,0.0
+K0114,Vegetarian,2,0,0.0
+K0119,Appetizer,2,0,0.0
+K0119,Beef,2,2,1.0
+K0119,Blue Cheese,2,0,0.0
+K0119,Cured Meat,2,0,0.0
+K0119,Fruit Dessert,2,0,0.0
+K0119,Game Meat,2,0,0.0
+K0119,Grilled/BBQ,2,1,
+K0119,Hard Cheese,2,0,0.0
+K0119,Jeon/Buchim,2,0,0.0
+K0119,Korean Meal,2,0,0.0
+K0119,Lamb,2,0,0.0
+K0119,Lean Fish,2,0,0.0
+K0119,Mushrooms,2,0,0.0
+K0119,Pasta,2,0,0.0
+K0119,Pork,2,1,
+K0119,Poultry,2,1,
+K0119,Rich Fish,2,0,0.0
+K0119,Shellfish,2,0,0.0
+K0119,Snack,2,0,0.0
+K0119,Soft Cheese,2,0,0.0
+K0119,Spicy Food,2,0,0.0
+K0119,Sweet Dessert,2,0,0.0
+K0119,Tomato Dishes,2,0,0.0
+K0119,Vegetarian,2,0,0.0
+K0122,Appetizer,2,0,0.0
+K0122,Beef,2,0,0.0
+K0122,Blue Cheese,2,1,
+K0122,Cured Meat,2,0,0.0
+K0122,Fruit Dessert,2,0,0.0
+K0122,Game Meat,2,0,0.0
+K0122,Grilled/BBQ,2,1,
+K0122,Hard Cheese,2,1,
+K0122,Jeon/Buchim,2,0,0.0
+K0122,Korean Meal,2,0,0.0
+K0122,Lamb,2,0,0.0
+K0122,Lean Fish,2,0,0.0
+K0122,Mushrooms,2,0,0.0
+K0122,Pasta,2,0,0.0
+K0122,Pork,2,0,0.0
+K0122,Poultry,2,1,
+K0122,Rich Fish,2,0,0.0
+K0122,Shellfish,2,1,
+K0122,Snack,2,0,0.0
+K0122,Soft Cheese,2,0,0.0
+K0122,Spicy Food,2,0,0.0
+K0122,Sweet Dessert,2,0,0.0
+K0122,Tomato Dishes,2,1,
+K0122,Vegetarian,2,0,0.0
+K0147,Appetizer,2,0,0.0
+K0147,Beef,2,0,0.0
+K0147,Blue Cheese,2,0,0.0
+K0147,Cured Meat,2,0,0.0
+K0147,Fruit Dessert,2,0,0.0
+K0147,Game Meat,2,0,0.0
+K0147,Grilled/BBQ,2,0,0.0
+K0147,Hard Cheese,2,0,0.0
+K0147,Jeon/Buchim,2,0,0.0
+K0147,Korean Meal,2,0,0.0
+K0147,Lamb,2,0,0.0
+K0147,Lean Fish,2,0,0.0
+K0147,Mushrooms,2,1,
+K0147,Pasta,2,0,0.0
+K0147,Pork,2,0,0.0
+K0147,Poultry,2,1,
+K0147,Rich Fish,2,0,0.0
+K0147,Shellfish,2,0,0.0
+K0147,Snack,2,0,0.0
+K0147,Soft Cheese,2,0,0.0
+K0147,Spicy Food,2,0,0.0
+K0147,Sweet Dessert,2,0,0.0
+K0147,Tomato Dishes,2,0,0.0
+K0147,Vegetarian,2,1,
+K0149,Appetizer,2,0,0.0
+K0149,Beef,2,0,0.0
+K0149,Blue Cheese,2,0,0.0
+K0149,Cured Meat,2,0,0.0
+K0149,Fruit Dessert,2,0,0.0
+K0149,Game Meat,2,0,0.0
+K0149,Grilled/BBQ,2,0,0.0
+K0149,Hard Cheese,2,0,0.0
+K0149,Jeon/Buchim,2,0,0.0
+K0149,Korean Meal,2,0,0.0
+K0149,Lamb,2,0,0.0
+K0149,Lean Fish,2,1,
+K0149,Mushrooms,2,0,0.0
+K0149,Pasta,2,0,0.0
+K0149,Pork,2,1,
+K0149,Poultry,2,0,0.0
+K0149,Rich Fish,2,0,0.0
+K0149,Shellfish,2,1,
+K0149,Snack,2,0,0.0
+K0149,Soft Cheese,2,0,0.0
+K0149,Spicy Food,2,1,
+K0149,Sweet Dessert,2,0,0.0
+K0149,Tomato Dishes,2,0,0.0
+K0149,Vegetarian,2,0,0.0
+K0150,Appetizer,2,0,0.0
+K0150,Beef,2,1,
+K0150,Blue Cheese,2,0,0.0
+K0150,Cured Meat,2,0,0.0
+K0150,Fruit Dessert,2,0,0.0
+K0150,Game Meat,2,0,0.0
+K0150,Grilled/BBQ,2,1,
+K0150,Hard Cheese,2,0,0.0
+K0150,Jeon/Buchim,2,0,0.0
+K0150,Korean Meal,2,0,0.0
+K0150,Lamb,2,0,0.0
+K0150,Lean Fish,2,1,
+K0150,Mushrooms,2,0,0.0
+K0150,Pasta,2,0,0.0
+K0150,Pork,2,0,0.0
+K0150,Poultry,2,0,0.0
+K0150,Rich Fish,2,0,0.0
+K0150,Shellfish,2,0,0.0
+K0150,Snack,2,0,0.0
+K0150,Soft Cheese,2,0,0.0
+K0150,Spicy Food,2,0,0.0
+K0150,Sweet Dessert,2,0,0.0
+K0150,Tomato Dishes,2,0,0.0
+K0150,Vegetarian,2,0,0.0
+K0164,Appetizer,2,0,0.0
+K0164,Beef,2,0,0.0
+K0164,Blue Cheese,2,0,0.0
+K0164,Cured Meat,2,0,0.0
+K0164,Fruit Dessert,2,0,0.0
+K0164,Game Meat,2,0,0.0
+K0164,Grilled/BBQ,2,0,0.0
+K0164,Hard Cheese,2,0,0.0
+K0164,Jeon/Buchim,2,1,
+K0164,Korean Meal,2,0,0.0
+K0164,Lamb,2,0,0.0
+K0164,Lean Fish,2,1,
+K0164,Mushrooms,2,0,0.0
+K0164,Pasta,2,1,
+K0164,Pork,2,0,0.0
+K0164,Poultry,2,0,0.0
+K0164,Rich Fish,2,1,
+K0164,Shellfish,2,1,
+K0164,Snack,2,0,0.0
+K0164,Soft Cheese,2,0,0.0
+K0164,Spicy Food,2,0,0.0
+K0164,Sweet Dessert,2,0,0.0
+K0164,Tomato Dishes,2,0,0.0
+K0164,Vegetarian,2,2,1.0
+K0167,Appetizer,2,1,
+K0167,Beef,2,1,
+K0167,Blue Cheese,2,0,0.0
+K0167,Cured Meat,2,0,0.0
+K0167,Fruit Dessert,2,0,0.0
+K0167,Game Meat,2,0,0.0
+K0167,Grilled/BBQ,2,1,
+K0167,Hard Cheese,2,0,0.0
+K0167,Jeon/Buchim,2,0,0.0
+K0167,Korean Meal,2,0,0.0
+K0167,Lamb,2,0,0.0
+K0167,Lean Fish,2,2,1.0
+K0167,Mushrooms,2,0,0.0
+K0167,Pasta,2,0,0.0
+K0167,Pork,2,1,
+K0167,Poultry,2,0,0.0
+K0167,Rich Fish,2,0,0.0
+K0167,Shellfish,2,1,
+K0167,Snack,2,0,0.0
+K0167,Soft Cheese,2,0,0.0
+K0167,Spicy Food,2,0,0.0
+K0167,Sweet Dessert,2,0,0.0
+K0167,Tomato Dishes,2,0,0.0
+K0167,Vegetarian,2,2,1.0
+K0175,Appetizer,2,0,0.0
+K0175,Beef,2,2,1.0
+K0175,Blue Cheese,2,0,0.0
+K0175,Cured Meat,2,0,0.0
+K0175,Fruit Dessert,2,0,0.0
+K0175,Game Meat,2,0,0.0
+K0175,Grilled/BBQ,2,1,
+K0175,Hard Cheese,2,2,1.0
+K0175,Jeon/Buchim,2,0,0.0
+K0175,Korean Meal,2,0,0.0
+K0175,Lamb,2,1,
+K0175,Lean Fish,2,0,0.0
+K0175,Mushrooms,2,0,0.0
+K0175,Pasta,2,0,0.0
+K0175,Pork,2,1,
+K0175,Poultry,2,0,0.0
+K0175,Rich Fish,2,1,
+K0175,Shellfish,2,1,
+K0175,Snack,2,0,0.0
+K0175,Soft Cheese,2,0,0.0
+K0175,Spicy Food,2,0,0.0
+K0175,Sweet Dessert,2,0,0.0
+K0175,Tomato Dishes,2,0,0.0
+K0175,Vegetarian,2,0,0.0
+K0179,Appetizer,2,0,0.0
+K0179,Beef,2,0,0.0
+K0179,Blue Cheese,2,0,0.0
+K0179,Cured Meat,2,0,0.0
+K0179,Fruit Dessert,2,0,0.0
+K0179,Game Meat,2,0,0.0
+K0179,Grilled/BBQ,2,0,0.0
+K0179,Hard Cheese,2,0,0.0
+K0179,Jeon/Buchim,2,0,0.0
+K0179,Korean Meal,2,0,0.0
+K0179,Lamb,2,0,0.0
+K0179,Lean Fish,2,0,0.0
+K0179,Mushrooms,2,0,0.0
+K0179,Pasta,2,0,0.0
+K0179,Pork,2,0,0.0
+K0179,Poultry,2,0,0.0
+K0179,Rich Fish,2,0,0.0
+K0179,Shellfish,2,0,0.0
+K0179,Snack,2,1,
+K0179,Soft Cheese,2,0,0.0
+K0179,Spicy Food,2,0,0.0
+K0179,Sweet Dessert,2,2,1.0
+K0179,Tomato Dishes,2,0,0.0
+K0179,Vegetarian,2,0,0.0
+K0183,Appetizer,2,0,0.0
+K0183,Beef,2,1,
+K0183,Blue Cheese,2,0,0.0
+K0183,Cured Meat,2,0,0.0
+K0183,Fruit Dessert,2,0,0.0
+K0183,Game Meat,2,0,0.0
+K0183,Grilled/BBQ,2,0,0.0
+K0183,Hard Cheese,2,0,0.0
+K0183,Jeon/Buchim,2,1,
+K0183,Korean Meal,2,0,0.0
+K0183,Lamb,2,0,0.0
+K0183,Lean Fish,2,1,
+K0183,Mushrooms,2,0,0.0
+K0183,Pasta,2,0,0.0
+K0183,Pork,2,1,
+K0183,Poultry,2,1,
+K0183,Rich Fish,2,0,0.0
+K0183,Shellfish,2,1,
+K0183,Snack,2,0,0.0
+K0183,Soft Cheese,2,0,0.0
+K0183,Spicy Food,2,0,0.0
+K0183,Sweet Dessert,2,0,0.0
+K0183,Tomato Dishes,2,0,0.0
+K0183,Vegetarian,2,0,0.0
+K0189,Appetizer,2,0,0.0
+K0189,Beef,2,0,0.0
+K0189,Blue Cheese,2,0,0.0
+K0189,Cured Meat,2,0,0.0
+K0189,Fruit Dessert,2,0,0.0
+K0189,Game Meat,2,0,0.0
+K0189,Grilled/BBQ,2,0,0.0
+K0189,Hard Cheese,2,2,1.0
+K0189,Jeon/Buchim,2,0,0.0
+K0189,Korean Meal,2,0,0.0
+K0189,Lamb,2,0,0.0
+K0189,Lean Fish,2,1,
+K0189,Mushrooms,2,0,0.0
+K0189,Pasta,2,0,0.0
+K0189,Pork,2,1,
+K0189,Poultry,2,1,
+K0189,Rich Fish,2,0,0.0
+K0189,Shellfish,2,1,
+K0189,Snack,2,1,
+K0189,Soft Cheese,2,0,0.0
+K0189,Spicy Food,2,1,
+K0189,Sweet Dessert,2,0,0.0
+K0189,Tomato Dishes,2,0,0.0
+K0189,Vegetarian,2,0,0.0
+K0193,Appetizer,2,0,0.0
+K0193,Beef,2,0,0.0
+K0193,Blue Cheese,2,0,0.0
+K0193,Cured Meat,2,0,0.0
+K0193,Fruit Dessert,2,0,0.0
+K0193,Game Meat,2,0,0.0
+K0193,Grilled/BBQ,2,0,0.0
+K0193,Hard Cheese,2,0,0.0
+K0193,Jeon/Buchim,2,0,0.0
+K0193,Korean Meal,2,0,0.0
+K0193,Lamb,2,0,0.0
+K0193,Lean Fish,2,0,0.0
+K0193,Mushrooms,2,1,
+K0193,Pasta,2,0,0.0
+K0193,Pork,2,0,0.0
+K0193,Poultry,2,2,1.0
+K0193,Rich Fish,2,0,0.0
+K0193,Shellfish,2,1,
+K0193,Snack,2,0,0.0
+K0193,Soft Cheese,2,0,0.0
+K0193,Spicy Food,2,0,0.0
+K0193,Sweet Dessert,2,0,0.0
+K0193,Tomato Dishes,2,0,0.0
+K0193,Vegetarian,2,0,0.0
+K0194,Appetizer,2,0,0.0
+K0194,Beef,2,1,
+K0194,Blue Cheese,2,0,0.0
+K0194,Cured Meat,2,0,0.0
+K0194,Fruit Dessert,2,0,0.0
+K0194,Game Meat,2,0,0.0
+K0194,Grilled/BBQ,2,0,0.0
+K0194,Hard Cheese,2,0,0.0
+K0194,Jeon/Buchim,2,0,0.0
+K0194,Korean Meal,2,0,0.0
+K0194,Lamb,2,0,0.0
+K0194,Lean Fish,2,0,0.0
+K0194,Mushrooms,2,0,0.0
+K0194,Pasta,2,1,
+K0194,Pork,2,0,0.0
+K0194,Poultry,2,0,0.0
+K0194,Rich Fish,2,0,0.0
+K0194,Shellfish,2,1,
+K0194,Snack,2,0,0.0
+K0194,Soft Cheese,2,0,0.0
+K0194,Spicy Food,2,1,
+K0194,Sweet Dessert,2,0,0.0
+K0194,Tomato Dishes,2,0,0.0
+K0194,Vegetarian,2,0,0.0
+K0195,Appetizer,2,0,0.0
+K0195,Beef,2,0,0.0
+K0195,Blue Cheese,2,0,0.0
+K0195,Cured Meat,2,0,0.0
+K0195,Fruit Dessert,2,1,
+K0195,Game Meat,2,0,0.0
+K0195,Grilled/BBQ,2,0,0.0
+K0195,Hard Cheese,2,0,0.0
+K0195,Jeon/Buchim,2,1,
+K0195,Korean Meal,2,0,0.0
+K0195,Lamb,2,0,0.0
+K0195,Lean Fish,2,0,0.0
+K0195,Mushrooms,2,0,0.0
+K0195,Pasta,2,0,0.0
+K0195,Pork,2,1,
+K0195,Poultry,2,0,0.0
+K0195,Rich Fish,2,0,0.0
+K0195,Shellfish,2,0,0.0
+K0195,Snack,2,0,0.0
+K0195,Soft Cheese,2,0,0.0
+K0195,Spicy Food,2,1,
+K0195,Sweet Dessert,2,1,
+K0195,Tomato Dishes,2,0,0.0
+K0195,Vegetarian,2,1,
+K0196,Appetizer,2,0,0.0
+K0196,Beef,2,2,1.0
+K0196,Blue Cheese,2,0,0.0
+K0196,Cured Meat,2,0,0.0
+K0196,Fruit Dessert,2,0,0.0
+K0196,Game Meat,2,0,0.0
+K0196,Grilled/BBQ,2,0,0.0
+K0196,Hard Cheese,2,0,0.0
+K0196,Jeon/Buchim,2,1,
+K0196,Korean Meal,2,0,0.0
+K0196,Lamb,2,0,0.0
+K0196,Lean Fish,2,0,0.0
+K0196,Mushrooms,2,0,0.0
+K0196,Pasta,2,0,0.0
+K0196,Pork,2,0,0.0
+K0196,Poultry,2,1,
+K0196,Rich Fish,2,0,0.0
+K0196,Shellfish,2,1,
+K0196,Snack,2,0,0.0
+K0196,Soft Cheese,2,0,0.0
+K0196,Spicy Food,2,0,0.0
+K0196,Sweet Dessert,2,0,0.0
+K0196,Tomato Dishes,2,0,0.0
+K0196,Vegetarian,2,0,0.0
+K0197,Appetizer,2,0,0.0
+K0197,Beef,2,0,0.0
+K0197,Blue Cheese,2,0,0.0
+K0197,Cured Meat,2,0,0.0
+K0197,Fruit Dessert,2,0,0.0
+K0197,Game Meat,2,1,
+K0197,Grilled/BBQ,2,0,0.0
+K0197,Hard Cheese,2,1,
+K0197,Jeon/Buchim,2,1,
+K0197,Korean Meal,2,0,0.0
+K0197,Lamb,2,0,0.0
+K0197,Lean Fish,2,0,0.0
+K0197,Mushrooms,2,0,0.0
+K0197,Pasta,2,0,0.0
+K0197,Pork,2,0,0.0
+K0197,Poultry,2,0,0.0
+K0197,Rich Fish,2,1,
+K0197,Shellfish,2,1,
+K0197,Snack,2,1,
+K0197,Soft Cheese,2,1,
+K0197,Spicy Food,2,0,0.0
+K0197,Sweet Dessert,2,0,0.0
+K0197,Tomato Dishes,2,0,0.0
+K0197,Vegetarian,2,1,
+K0201,Appetizer,2,1,
+K0201,Beef,2,0,0.0
+K0201,Blue Cheese,2,0,0.0
+K0201,Cured Meat,2,0,0.0
+K0201,Fruit Dessert,2,0,0.0
+K0201,Game Meat,2,0,0.0
+K0201,Grilled/BBQ,2,0,0.0
+K0201,Hard Cheese,2,0,0.0
+K0201,Jeon/Buchim,2,0,0.0
+K0201,Korean Meal,2,1,
+K0201,Lamb,2,0,0.0
+K0201,Lean Fish,2,1,
+K0201,Mushrooms,2,0,0.0
+K0201,Pasta,2,0,0.0
+K0201,Pork,2,0,0.0
+K0201,Poultry,2,0,0.0
+K0201,Rich Fish,2,1,
+K0201,Shellfish,2,1,
+K0201,Snack,2,0,0.0
+K0201,Soft Cheese,2,0,0.0
+K0201,Spicy Food,2,0,0.0
+K0201,Sweet Dessert,2,1,
+K0201,Tomato Dishes,2,0,0.0
+K0201,Vegetarian,2,1,
+K0204,Appetizer,2,0,0.0
+K0204,Beef,2,1,
+K0204,Blue Cheese,2,0,0.0
+K0204,Cured Meat,2,0,0.0
+K0204,Fruit Dessert,2,0,0.0
+K0204,Game Meat,2,0,0.0
+K0204,Grilled/BBQ,2,1,
+K0204,Hard Cheese,2,0,0.0
+K0204,Jeon/Buchim,2,1,
+K0204,Korean Meal,2,0,0.0
+K0204,Lamb,2,0,0.0
+K0204,Lean Fish,2,2,1.0
+K0204,Mushrooms,2,0,0.0
+K0204,Pasta,2,0,0.0
+K0204,Pork,2,1,
+K0204,Poultry,2,0,0.0
+K0204,Rich Fish,2,1,
+K0204,Shellfish,2,0,0.0
+K0204,Snack,2,0,0.0
+K0204,Soft Cheese,2,0,0.0
+K0204,Spicy Food,2,0,0.0
+K0204,Sweet Dessert,2,0,0.0
+K0204,Tomato Dishes,2,0,0.0
+K0204,Vegetarian,2,0,0.0
+K0208,Appetizer,2,0,0.0
+K0208,Beef,2,2,1.0
+K0208,Blue Cheese,2,0,0.0
+K0208,Cured Meat,2,0,0.0
+K0208,Fruit Dessert,2,0,0.0
+K0208,Game Meat,2,1,
+K0208,Grilled/BBQ,2,0,0.0
+K0208,Hard Cheese,2,0,0.0
+K0208,Jeon/Buchim,2,0,0.0
+K0208,Korean Meal,2,1,
+K0208,Lamb,2,0,0.0
+K0208,Lean Fish,2,0,0.0
+K0208,Mushrooms,2,0,0.0
+K0208,Pasta,2,0,0.0
+K0208,Pork,2,2,1.0
+K0208,Poultry,2,1,
+K0208,Rich Fish,2,0,0.0
+K0208,Shellfish,2,0,0.0
+K0208,Snack,2,0,0.0
+K0208,Soft Cheese,2,0,0.0
+K0208,Spicy Food,2,0,0.0
+K0208,Sweet Dessert,2,0,0.0
+K0208,Tomato Dishes,2,0,0.0
+K0208,Vegetarian,2,0,0.0
+K0220,Appetizer,2,0,0.0
+K0220,Beef,2,0,0.0
+K0220,Blue Cheese,2,0,0.0
+K0220,Cured Meat,2,0,0.0
+K0220,Fruit Dessert,2,0,0.0
+K0220,Game Meat,2,0,0.0
+K0220,Grilled/BBQ,2,1,
+K0220,Hard Cheese,2,0,0.0
+K0220,Jeon/Buchim,2,0,0.0
+K0220,Korean Meal,2,0,0.0
+K0220,Lamb,2,0,0.0
+K0220,Lean Fish,2,1,
+K0220,Mushrooms,2,0,0.0
+K0220,Pasta,2,0,0.0
+K0220,Pork,2,0,0.0
+K0220,Poultry,2,0,0.0
+K0220,Rich Fish,2,0,0.0
+K0220,Shellfish,2,2,1.0
+K0220,Snack,2,0,0.0
+K0220,Soft Cheese,2,0,0.0
+K0220,Spicy Food,2,0,0.0
+K0220,Sweet Dessert,2,1,
+K0220,Tomato Dishes,2,0,0.0
+K0220,Vegetarian,2,0,0.0
+K0225,Appetizer,2,0,0.0
+K0225,Beef,2,0,0.0
+K0225,Blue Cheese,2,0,0.0
+K0225,Cured Meat,2,0,0.0
+K0225,Fruit Dessert,2,0,0.0
+K0225,Game Meat,2,0,0.0
+K0225,Grilled/BBQ,2,0,0.0
+K0225,Hard Cheese,2,0,0.0
+K0225,Jeon/Buchim,2,0,0.0
+K0225,Korean Meal,2,1,
+K0225,Lamb,2,0,0.0
+K0225,Lean Fish,2,0,0.0
+K0225,Mushrooms,2,0,0.0
+K0225,Pasta,2,0,0.0
+K0225,Pork,2,1,
+K0225,Poultry,2,0,0.0
+K0225,Rich Fish,2,0,0.0
+K0225,Shellfish,2,0,0.0
+K0225,Snack,2,0,0.0
+K0225,Soft Cheese,2,0,0.0
+K0225,Spicy Food,2,1,
+K0225,Sweet Dessert,2,0,0.0
+K0225,Tomato Dishes,2,0,0.0
+K0225,Vegetarian,2,1,
+K0229,Appetizer,2,0,0.0
+K0229,Beef,2,0,0.0
+K0229,Blue Cheese,2,0,0.0
+K0229,Cured Meat,2,0,0.0
+K0229,Fruit Dessert,2,0,0.0
+K0229,Game Meat,2,0,0.0
+K0229,Grilled/BBQ,2,0,0.0
+K0229,Hard Cheese,2,0,0.0
+K0229,Jeon/Buchim,2,0,0.0
+K0229,Korean Meal,2,0,0.0
+K0229,Lamb,2,0,0.0
+K0229,Lean Fish,2,1,
+K0229,Mushrooms,2,0,0.0
+K0229,Pasta,2,0,0.0
+K0229,Pork,2,1,
+K0229,Poultry,2,0,0.0
+K0229,Rich Fish,2,0,0.0
+K0229,Shellfish,2,2,1.0
+K0229,Snack,2,0,0.0
+K0229,Soft Cheese,2,0,0.0
+K0229,Spicy Food,2,0,0.0
+K0229,Sweet Dessert,2,0,0.0
+K0229,Tomato Dishes,2,0,0.0
+K0229,Vegetarian,2,1,
+K0243,Appetizer,2,0,0.0
+K0243,Beef,2,1,
+K0243,Blue Cheese,2,0,0.0
+K0243,Cured Meat,2,0,0.0
+K0243,Fruit Dessert,2,0,0.0
+K0243,Game Meat,2,0,0.0
+K0243,Grilled/BBQ,2,0,0.0
+K0243,Hard Cheese,2,1,
+K0243,Jeon/Buchim,2,1,
+K0243,Korean Meal,2,1,
+K0243,Lamb,2,0,0.0
+K0243,Lean Fish,2,0,0.0
+K0243,Mushrooms,2,0,0.0
+K0243,Pasta,2,0,0.0
+K0243,Pork,2,0,0.0
+K0243,Poultry,2,0,0.0
+K0243,Rich Fish,2,0,0.0
+K0243,Shellfish,2,2,1.0
+K0243,Snack,2,0,0.0
+K0243,Soft Cheese,2,0,0.0
+K0243,Spicy Food,2,1,
+K0243,Sweet Dessert,2,0,0.0
+K0243,Tomato Dishes,2,0,0.0
+K0243,Vegetarian,2,0,0.0
+K0245,Appetizer,2,0,0.0
+K0245,Beef,2,1,
+K0245,Blue Cheese,2,0,0.0
+K0245,Cured Meat,2,0,0.0
+K0245,Fruit Dessert,2,0,0.0
+K0245,Game Meat,2,0,0.0
+K0245,Grilled/BBQ,2,0,0.0
+K0245,Hard Cheese,2,0,0.0
+K0245,Jeon/Buchim,2,0,0.0
+K0245,Korean Meal,2,0,0.0
+K0245,Lamb,2,0,0.0
+K0245,Lean Fish,2,0,0.0
+K0245,Mushrooms,2,0,0.0
+K0245,Pasta,2,0,0.0
+K0245,Pork,2,1,
+K0245,Poultry,2,0,0.0
+K0245,Rich Fish,2,0,0.0
+K0245,Shellfish,2,1,
+K0245,Snack,2,0,0.0
+K0245,Soft Cheese,2,0,0.0
+K0245,Spicy Food,2,0,0.0
+K0245,Sweet Dessert,2,0,0.0
+K0245,Tomato Dishes,2,0,0.0
+K0245,Vegetarian,2,0,0.0
+K0257,Appetizer,2,0,0.0
+K0257,Beef,2,0,0.0
+K0257,Blue Cheese,2,0,0.0
+K0257,Cured Meat,2,0,0.0
+K0257,Fruit Dessert,2,2,1.0
+K0257,Game Meat,2,0,0.0
+K0257,Grilled/BBQ,2,0,0.0
+K0257,Hard Cheese,2,0,0.0
+K0257,Jeon/Buchim,2,0,0.0
+K0257,Korean Meal,2,0,0.0
+K0257,Lamb,2,0,0.0
+K0257,Lean Fish,2,0,0.0
+K0257,Mushrooms,2,0,0.0
+K0257,Pasta,2,1,
+K0257,Pork,2,0,0.0
+K0257,Poultry,2,0,0.0
+K0257,Rich Fish,2,0,0.0
+K0257,Shellfish,2,0,0.0
+K0257,Snack,2,0,0.0
+K0257,Soft Cheese,2,0,0.0
+K0257,Spicy Food,2,0,0.0
+K0257,Sweet Dessert,2,1,
+K0257,Tomato Dishes,2,0,0.0
+K0257,Vegetarian,2,1,
+K0276,Appetizer,2,0,0.0
+K0276,Beef,2,2,1.0
+K0276,Blue Cheese,2,0,0.0
+K0276,Cured Meat,2,0,0.0
+K0276,Fruit Dessert,2,0,0.0
+K0276,Game Meat,2,0,0.0
+K0276,Grilled/BBQ,2,0,0.0
+K0276,Hard Cheese,2,1,
+K0276,Jeon/Buchim,2,0,0.0
+K0276,Korean Meal,2,0,0.0
+K0276,Lamb,2,2,1.0
+K0276,Lean Fish,2,0,0.0
+K0276,Mushrooms,2,0,0.0
+K0276,Pasta,2,0,0.0
+K0276,Pork,2,0,0.0
+K0276,Poultry,2,0,0.0
+K0276,Rich Fish,2,0,0.0
+K0276,Shellfish,2,0,0.0
+K0276,Snack,2,0,0.0
+K0276,Soft Cheese,2,0,0.0
+K0276,Spicy Food,2,0,0.0
+K0276,Sweet Dessert,2,0,0.0
+K0276,Tomato Dishes,2,0,0.0
+K0276,Vegetarian,2,0,0.0
+K0296,Appetizer,2,0,0.0
+K0296,Beef,2,2,1.0
+K0296,Blue Cheese,2,0,0.0
+K0296,Cured Meat,2,0,0.0
+K0296,Fruit Dessert,2,0,0.0
+K0296,Game Meat,2,0,0.0
+K0296,Grilled/BBQ,2,0,0.0
+K0296,Hard Cheese,2,0,0.0
+K0296,Jeon/Buchim,2,1,
+K0296,Korean Meal,2,1,
+K0296,Lamb,2,0,0.0
+K0296,Lean Fish,2,0,0.0
+K0296,Mushrooms,2,0,0.0
+K0296,Pasta,2,0,0.0
+K0296,Pork,2,1,
+K0296,Poultry,2,0,0.0
+K0296,Rich Fish,2,0,0.0
+K0296,Shellfish,2,0,0.0
+K0296,Snack,2,0,0.0
+K0296,Soft Cheese,2,0,0.0
+K0296,Spicy Food,2,0,0.0
+K0296,Sweet Dessert,2,0,0.0
+K0296,Tomato Dishes,2,0,0.0
+K0296,Vegetarian,2,0,0.0
+K0297,Appetizer,2,0,0.0
+K0297,Beef,2,0,0.0
+K0297,Blue Cheese,2,0,0.0
+K0297,Cured Meat,2,1,
+K0297,Fruit Dessert,2,1,
+K0297,Game Meat,2,0,0.0
+K0297,Grilled/BBQ,2,0,0.0
+K0297,Hard Cheese,2,1,
+K0297,Jeon/Buchim,2,1,
+K0297,Korean Meal,2,0,0.0
+K0297,Lamb,2,0,0.0
+K0297,Lean Fish,2,1,
+K0297,Mushrooms,2,0,0.0
+K0297,Pasta,2,0,0.0
+K0297,Pork,2,0,0.0
+K0297,Poultry,2,0,0.0
+K0297,Rich Fish,2,0,0.0
+K0297,Shellfish,2,2,1.0
+K0297,Snack,2,0,0.0
+K0297,Soft Cheese,2,0,0.0
+K0297,Spicy Food,2,0,0.0
+K0297,Sweet Dessert,2,1,
+K0297,Tomato Dishes,2,0,0.0
+K0297,Vegetarian,2,0,0.0
+K0302,Appetizer,2,0,0.0
+K0302,Beef,2,2,1.0
+K0302,Blue Cheese,2,0,0.0
+K0302,Cured Meat,2,0,0.0
+K0302,Fruit Dessert,2,0,0.0
+K0302,Game Meat,2,0,0.0
+K0302,Grilled/BBQ,2,0,0.0
+K0302,Hard Cheese,2,0,0.0
+K0302,Jeon/Buchim,2,1,
+K0302,Korean Meal,2,0,0.0
+K0302,Lamb,2,1,
+K0302,Lean Fish,2,0,0.0
+K0302,Mushrooms,2,0,0.0
+K0302,Pasta,2,0,0.0
+K0302,Pork,2,1,
+K0302,Poultry,2,1,
+K0302,Rich Fish,2,1,
+K0302,Shellfish,2,0,0.0
+K0302,Snack,2,0,0.0
+K0302,Soft Cheese,2,0,0.0
+K0302,Spicy Food,2,0,0.0
+K0302,Sweet Dessert,2,0,0.0
+K0302,Tomato Dishes,2,0,0.0
+K0302,Vegetarian,2,1,
+K0303,Appetizer,2,0,0.0
+K0303,Beef,2,0,0.0
+K0303,Blue Cheese,2,0,0.0
+K0303,Cured Meat,2,0,0.0
+K0303,Fruit Dessert,2,0,0.0
+K0303,Game Meat,2,0,0.0
+K0303,Grilled/BBQ,2,1,
+K0303,Hard Cheese,2,1,
+K0303,Jeon/Buchim,2,1,
+K0303,Korean Meal,2,1,
+K0303,Lamb,2,0,0.0
+K0303,Lean Fish,2,0,0.0
+K0303,Mushrooms,2,0,0.0
+K0303,Pasta,2,0,0.0
+K0303,Pork,2,1,
+K0303,Poultry,2,0,0.0
+K0303,Rich Fish,2,0,0.0
+K0303,Shellfish,2,0,0.0
+K0303,Snack,2,0,0.0
+K0303,Soft Cheese,2,0,0.0
+K0303,Spicy Food,2,0,0.0
+K0303,Sweet Dessert,2,0,0.0
+K0303,Tomato Dishes,2,0,0.0
+K0303,Vegetarian,2,0,0.0
+K0305,Appetizer,2,1,
+K0305,Beef,2,0,0.0
+K0305,Blue Cheese,2,0,0.0
+K0305,Cured Meat,2,0,0.0
+K0305,Fruit Dessert,2,0,0.0
+K0305,Game Meat,2,0,0.0
+K0305,Grilled/BBQ,2,1,
+K0305,Hard Cheese,2,1,
+K0305,Jeon/Buchim,2,0,0.0
+K0305,Korean Meal,2,0,0.0
+K0305,Lamb,2,0,0.0
+K0305,Lean Fish,2,0,0.0
+K0305,Mushrooms,2,0,0.0
+K0305,Pasta,2,0,0.0
+K0305,Pork,2,1,
+K0305,Poultry,2,0,0.0
+K0305,Rich Fish,2,1,
+K0305,Shellfish,2,0,0.0
+K0305,Snack,2,0,0.0
+K0305,Soft Cheese,2,0,0.0
+K0305,Spicy Food,2,0,0.0
+K0305,Sweet Dessert,2,0,0.0
+K0305,Tomato Dishes,2,0,0.0
+K0305,Vegetarian,2,0,0.0
+K0324,Appetizer,2,0,0.0
+K0324,Beef,2,1,
+K0324,Blue Cheese,2,0,0.0
+K0324,Cured Meat,2,0,0.0
+K0324,Fruit Dessert,2,0,0.0
+K0324,Game Meat,2,0,0.0
+K0324,Grilled/BBQ,2,1,
+K0324,Hard Cheese,2,0,0.0
+K0324,Jeon/Buchim,2,0,0.0
+K0324,Korean Meal,2,0,0.0
+K0324,Lamb,2,0,0.0
+K0324,Lean Fish,2,0,0.0
+K0324,Mushrooms,2,0,0.0
+K0324,Pasta,2,0,0.0
+K0324,Pork,2,0,0.0
+K0324,Poultry,2,1,
+K0324,Rich Fish,2,1,
+K0324,Shellfish,2,1,
+K0324,Snack,2,0,0.0
+K0324,Soft Cheese,2,0,0.0
+K0324,Spicy Food,2,0,0.0
+K0324,Sweet Dessert,2,0,0.0
+K0324,Tomato Dishes,2,0,0.0
+K0324,Vegetarian,2,1,
+K0326,Appetizer,2,0,0.0
+K0326,Beef,2,1,
+K0326,Blue Cheese,2,0,0.0
+K0326,Cured Meat,2,0,0.0
+K0326,Fruit Dessert,2,0,0.0
+K0326,Game Meat,2,0,0.0
+K0326,Grilled/BBQ,2,0,0.0
+K0326,Hard Cheese,2,0,0.0
+K0326,Jeon/Buchim,2,0,0.0
+K0326,Korean Meal,2,0,0.0
+K0326,Lamb,2,0,0.0
+K0326,Lean Fish,2,2,1.0
+K0326,Mushrooms,2,0,0.0
+K0326,Pasta,2,0,0.0
+K0326,Pork,2,0,0.0
+K0326,Poultry,2,0,0.0
+K0326,Rich Fish,2,0,0.0
+K0326,Shellfish,2,1,
+K0326,Snack,2,0,0.0
+K0326,Soft Cheese,2,0,0.0
+K0326,Spicy Food,2,0,0.0
+K0326,Sweet Dessert,2,0,0.0
+K0326,Tomato Dishes,2,0,0.0
+K0326,Vegetarian,2,1,
+K0329,Appetizer,2,0,0.0
+K0329,Beef,2,0,0.0
+K0329,Blue Cheese,2,0,0.0
+K0329,Cured Meat,2,0,0.0
+K0329,Fruit Dessert,2,1,
+K0329,Game Meat,2,0,0.0
+K0329,Grilled/BBQ,2,0,0.0
+K0329,Hard Cheese,2,1,
+K0329,Jeon/Buchim,2,0,0.0
+K0329,Korean Meal,2,0,0.0
+K0329,Lamb,2,0,0.0
+K0329,Lean Fish,2,0,0.0
+K0329,Mushrooms,2,0,0.0
+K0329,Pasta,2,0,0.0
+K0329,Pork,2,2,1.0
+K0329,Poultry,2,1,
+K0329,Rich Fish,2,0,0.0
+K0329,Shellfish,2,1,
+K0329,Snack,2,0,0.0
+K0329,Soft Cheese,2,0,0.0
+K0329,Spicy Food,2,2,1.0
+K0329,Sweet Dessert,2,0,0.0
+K0329,Tomato Dishes,2,1,
+K0329,Vegetarian,2,1,
+K0339,Appetizer,2,1,
+K0339,Beef,2,0,0.0
+K0339,Blue Cheese,2,0,0.0
+K0339,Cured Meat,2,0,0.0
+K0339,Fruit Dessert,2,1,
+K0339,Game Meat,2,0,0.0
+K0339,Grilled/BBQ,2,0,0.0
+K0339,Hard Cheese,2,0,0.0
+K0339,Jeon/Buchim,2,0,0.0
+K0339,Korean Meal,2,0,0.0
+K0339,Lamb,2,0,0.0
+K0339,Lean Fish,2,0,0.0
+K0339,Mushrooms,2,0,0.0
+K0339,Pasta,2,0,0.0
+K0339,Pork,2,1,
+K0339,Poultry,2,1,
+K0339,Rich Fish,2,0,0.0
+K0339,Shellfish,2,0,0.0
+K0339,Snack,2,0,0.0
+K0339,Soft Cheese,2,0,0.0
+K0339,Spicy Food,2,0,0.0
+K0339,Sweet Dessert,2,0,0.0
+K0339,Tomato Dishes,2,0,0.0
+K0339,Vegetarian,2,1,
+K0345,Appetizer,2,0,0.0
+K0345,Beef,2,0,0.0
+K0345,Blue Cheese,2,0,0.0
+K0345,Cured Meat,2,0,0.0
+K0345,Fruit Dessert,2,1,
+K0345,Game Meat,2,0,0.0
+K0345,Grilled/BBQ,2,1,
+K0345,Hard Cheese,2,1,
+K0345,Jeon/Buchim,2,0,0.0
+K0345,Korean Meal,2,0,0.0
+K0345,Lamb,2,0,0.0
+K0345,Lean Fish,2,2,1.0
+K0345,Mushrooms,2,0,0.0
+K0345,Pasta,2,0,0.0
+K0345,Pork,2,0,0.0
+K0345,Poultry,2,0,0.0
+K0345,Rich Fish,2,0,0.0
+K0345,Shellfish,2,0,0.0
+K0345,Snack,2,0,0.0
+K0345,Soft Cheese,2,1,
+K0345,Spicy Food,2,1,
+K0345,Sweet Dessert,2,0,0.0
+K0345,Tomato Dishes,2,0,0.0
+K0345,Vegetarian,2,0,0.0
+K0352,Appetizer,2,0,0.0
+K0352,Beef,2,0,0.0
+K0352,Blue Cheese,2,0,0.0
+K0352,Cured Meat,2,0,0.0
+K0352,Fruit Dessert,2,0,0.0
+K0352,Game Meat,2,0,0.0
+K0352,Grilled/BBQ,2,1,
+K0352,Hard Cheese,2,0,0.0
+K0352,Jeon/Buchim,2,0,0.0
+K0352,Korean Meal,2,1,
+K0352,Lamb,2,0,0.0
+K0352,Lean Fish,2,0,0.0
+K0352,Mushrooms,2,0,0.0
+K0352,Pasta,2,0,0.0
+K0352,Pork,2,1,
+K0352,Poultry,2,0,0.0
+K0352,Rich Fish,2,1,
+K0352,Shellfish,2,0,0.0
+K0352,Snack,2,0,0.0
+K0352,Soft Cheese,2,0,0.0
+K0352,Spicy Food,2,0,0.0
+K0352,Sweet Dessert,2,0,0.0
+K0352,Tomato Dishes,2,0,0.0
+K0352,Vegetarian,2,0,0.0
+K0357,Appetizer,2,0,0.0
+K0357,Beef,2,2,1.0
+K0357,Blue Cheese,2,0,0.0
+K0357,Cured Meat,2,0,0.0
+K0357,Fruit Dessert,2,0,0.0
+K0357,Game Meat,2,0,0.0
+K0357,Grilled/BBQ,2,0,0.0
+K0357,Hard Cheese,2,0,0.0
+K0357,Jeon/Buchim,2,0,0.0
+K0357,Korean Meal,2,0,0.0
+K0357,Lamb,2,0,0.0
+K0357,Lean Fish,2,1,
+K0357,Mushrooms,2,1,
+K0357,Pasta,2,0,0.0
+K0357,Pork,2,1,
+K0357,Poultry,2,1,
+K0357,Rich Fish,2,0,0.0
+K0357,Shellfish,2,0,0.0
+K0357,Snack,2,1,
+K0357,Soft Cheese,2,0,0.0
+K0357,Spicy Food,2,0,0.0
+K0357,Sweet Dessert,2,0,0.0
+K0357,Tomato Dishes,2,0,0.0
+K0357,Vegetarian,2,0,0.0
+K0358,Appetizer,2,0,0.0
+K0358,Beef,2,0,0.0
+K0358,Blue Cheese,2,0,0.0
+K0358,Cured Meat,2,1,
+K0358,Fruit Dessert,2,0,0.0
+K0358,Game Meat,2,0,0.0
+K0358,Grilled/BBQ,2,0,0.0
+K0358,Hard Cheese,2,0,0.0
+K0358,Jeon/Buchim,2,0,0.0
+K0358,Korean Meal,2,1,
+K0358,Lamb,2,0,0.0
+K0358,Lean Fish,2,1,
+K0358,Mushrooms,2,0,0.0
+K0358,Pasta,2,0,0.0
+K0358,Pork,2,0,0.0
+K0358,Poultry,2,0,0.0
+K0358,Rich Fish,2,1,
+K0358,Shellfish,2,1,
+K0358,Snack,2,0,0.0
+K0358,Soft Cheese,2,0,0.0
+K0358,Spicy Food,2,0,0.0
+K0358,Sweet Dessert,2,0,0.0
+K0358,Tomato Dishes,2,0,0.0
+K0358,Vegetarian,2,0,0.0
+K0360,Appetizer,2,0,0.0
+K0360,Beef,2,1,
+K0360,Blue Cheese,2,0,0.0
+K0360,Cured Meat,2,0,0.0
+K0360,Fruit Dessert,2,0,0.0
+K0360,Game Meat,2,0,0.0
+K0360,Grilled/BBQ,2,2,1.0
+K0360,Hard Cheese,2,0,0.0
+K0360,Jeon/Buchim,2,0,0.0
+K0360,Korean Meal,2,0,0.0
+K0360,Lamb,2,0,0.0
+K0360,Lean Fish,2,2,1.0
+K0360,Mushrooms,2,0,0.0
+K0360,Pasta,2,0,0.0
+K0360,Pork,2,1,
+K0360,Poultry,2,0,0.0
+K0360,Rich Fish,2,0,0.0
+K0360,Shellfish,2,1,
+K0360,Snack,2,0,0.0
+K0360,Soft Cheese,2,0,0.0
+K0360,Spicy Food,2,0,0.0
+K0360,Sweet Dessert,2,0,0.0
+K0360,Tomato Dishes,2,0,0.0
+K0360,Vegetarian,2,0,0.0
+K0364,Appetizer,2,0,0.0
+K0364,Beef,2,1,
+K0364,Blue Cheese,2,0,0.0
+K0364,Cured Meat,2,0,0.0
+K0364,Fruit Dessert,2,0,0.0
+K0364,Game Meat,2,0,0.0
+K0364,Grilled/BBQ,2,1,
+K0364,Hard Cheese,2,0,0.0
+K0364,Jeon/Buchim,2,1,
+K0364,Korean Meal,2,0,0.0
+K0364,Lamb,2,0,0.0
+K0364,Lean Fish,2,0,0.0
+K0364,Mushrooms,2,0,0.0
+K0364,Pasta,2,0,0.0
+K0364,Pork,2,0,0.0
+K0364,Poultry,2,0,0.0
+K0364,Rich Fish,2,1,
+K0364,Shellfish,2,0,0.0
+K0364,Snack,2,0,0.0
+K0364,Soft Cheese,2,0,0.0
+K0364,Spicy Food,2,0,0.0
+K0364,Sweet Dessert,2,1,
+K0364,Tomato Dishes,2,0,0.0
+K0364,Vegetarian,2,0,0.0
+K0369,Appetizer,3,0,0.0
+K0369,Beef,3,2,1.0
+K0369,Blue Cheese,3,0,0.0
+K0369,Cured Meat,3,0,0.0
+K0369,Fruit Dessert,3,0,0.0
+K0369,Game Meat,3,0,0.0
+K0369,Grilled/BBQ,3,2,1.0
+K0369,Hard Cheese,3,0,0.0
+K0369,Jeon/Buchim,3,0,0.0
+K0369,Korean Meal,3,0,0.0
+K0369,Lamb,3,0,0.0
+K0369,Lean Fish,3,0,0.0
+K0369,Mushrooms,3,2,1.0
+K0369,Pasta,3,0,0.0
+K0369,Pork,3,1,
+K0369,Poultry,3,0,0.0
+K0369,Rich Fish,3,0,0.0
+K0369,Shellfish,3,0,0.0
+K0369,Snack,3,0,0.0
+K0369,Soft Cheese,3,0,0.0
+K0369,Spicy Food,3,0,0.0
+K0369,Sweet Dessert,3,0,0.0
+K0369,Tomato Dishes,3,0,0.0
+K0369,Vegetarian,3,2,1.0
+K0383,Appetizer,2,0,0.0
+K0383,Beef,2,1,
+K0383,Blue Cheese,2,0,0.0
+K0383,Cured Meat,2,0,0.0
+K0383,Fruit Dessert,2,0,0.0
+K0383,Game Meat,2,1,
+K0383,Grilled/BBQ,2,1,
+K0383,Hard Cheese,2,0,0.0
+K0383,Jeon/Buchim,2,0,0.0
+K0383,Korean Meal,2,0,0.0
+K0383,Lamb,2,0,0.0
+K0383,Lean Fish,2,0,0.0
+K0383,Mushrooms,2,0,0.0
+K0383,Pasta,2,0,0.0
+K0383,Pork,2,2,1.0
+K0383,Poultry,2,0,0.0
+K0383,Rich Fish,2,1,
+K0383,Shellfish,2,0,0.0
+K0383,Snack,2,0,0.0
+K0383,Soft Cheese,2,0,0.0
+K0383,Spicy Food,2,0,0.0
+K0383,Sweet Dessert,2,1,
+K0383,Tomato Dishes,2,0,0.0
+K0383,Vegetarian,2,0,0.0
+K0411,Appetizer,3,0,0.0
+K0411,Beef,3,1,
+K0411,Blue Cheese,3,0,0.0
+K0411,Cured Meat,3,0,0.0
+K0411,Fruit Dessert,3,0,0.0
+K0411,Game Meat,3,0,0.0
+K0411,Grilled/BBQ,3,1,
+K0411,Hard Cheese,3,0,0.0
+K0411,Jeon/Buchim,3,0,0.0
+K0411,Korean Meal,3,0,0.0
+K0411,Lamb,3,0,0.0
+K0411,Lean Fish,3,2,1.0
+K0411,Mushrooms,3,0,0.0
+K0411,Pasta,3,0,0.0
+K0411,Pork,3,1,
+K0411,Poultry,3,0,0.0
+K0411,Rich Fish,3,0,0.0
+K0411,Shellfish,3,2,1.0
+K0411,Snack,3,0,0.0
+K0411,Soft Cheese,3,0,0.0
+K0411,Spicy Food,3,1,
+K0411,Sweet Dessert,3,0,0.0
+K0411,Tomato Dishes,3,0,0.0
+K0411,Vegetarian,3,0,0.0
+K0415,Appetizer,2,0,0.0
+K0415,Beef,2,2,1.0
+K0415,Blue Cheese,2,0,0.0
+K0415,Cured Meat,2,0,0.0
+K0415,Fruit Dessert,2,0,0.0
+K0415,Game Meat,2,0,0.0
+K0415,Grilled/BBQ,2,0,0.0
+K0415,Hard Cheese,2,0,0.0
+K0415,Jeon/Buchim,2,0,0.0
+K0415,Korean Meal,2,0,0.0
+K0415,Lamb,2,0,0.0
+K0415,Lean Fish,2,0,0.0
+K0415,Mushrooms,2,0,0.0
+K0415,Pasta,2,0,0.0
+K0415,Pork,2,0,0.0
+K0415,Poultry,2,0,0.0
+K0415,Rich Fish,2,0,0.0
+K0415,Shellfish,2,0,0.0
+K0415,Snack,2,0,0.0
+K0415,Soft Cheese,2,0,0.0
+K0415,Spicy Food,2,0,0.0
+K0415,Sweet Dessert,2,0,0.0
+K0415,Tomato Dishes,2,0,0.0
+K0415,Vegetarian,2,0,0.0
+K0420,Appetizer,2,0,0.0
+K0420,Beef,2,0,0.0
+K0420,Blue Cheese,2,0,0.0
+K0420,Cured Meat,2,1,
+K0420,Fruit Dessert,2,1,
+K0420,Game Meat,2,0,0.0
+K0420,Grilled/BBQ,2,0,0.0
+K0420,Hard Cheese,2,1,
+K0420,Jeon/Buchim,2,0,0.0
+K0420,Korean Meal,2,0,0.0
+K0420,Lamb,2,0,0.0
+K0420,Lean Fish,2,0,0.0
+K0420,Mushrooms,2,0,0.0
+K0420,Pasta,2,1,
+K0420,Pork,2,0,0.0
+K0420,Poultry,2,1,
+K0420,Rich Fish,2,1,
+K0420,Shellfish,2,1,
+K0420,Snack,2,0,0.0
+K0420,Soft Cheese,2,0,0.0
+K0420,Spicy Food,2,0,0.0
+K0420,Sweet Dessert,2,1,
+K0420,Tomato Dishes,2,0,0.0
+K0420,Vegetarian,2,1,
+K0431,Appetizer,2,0,0.0
+K0431,Beef,2,0,0.0
+K0431,Blue Cheese,2,0,0.0
+K0431,Cured Meat,2,0,0.0
+K0431,Fruit Dessert,2,0,0.0
+K0431,Game Meat,2,0,0.0
+K0431,Grilled/BBQ,2,0,0.0
+K0431,Hard Cheese,2,0,0.0
+K0431,Jeon/Buchim,2,0,0.0
+K0431,Korean Meal,2,0,0.0
+K0431,Lamb,2,0,0.0
+K0431,Lean Fish,2,2,1.0
+K0431,Mushrooms,2,0,0.0
+K0431,Pasta,2,0,0.0
+K0431,Pork,2,0,0.0
+K0431,Poultry,2,0,0.0
+K0431,Rich Fish,2,0,0.0
+K0431,Shellfish,2,0,0.0
+K0431,Snack,2,0,0.0
+K0431,Soft Cheese,2,0,0.0
+K0431,Spicy Food,2,1,
+K0431,Sweet Dessert,2,0,0.0
+K0431,Tomato Dishes,2,0,0.0
+K0431,Vegetarian,2,0,0.0
+K0437,Appetizer,2,0,0.0
+K0437,Beef,2,1,
+K0437,Blue Cheese,2,0,0.0
+K0437,Cured Meat,2,0,0.0
+K0437,Fruit Dessert,2,0,0.0
+K0437,Game Meat,2,0,0.0
+K0437,Grilled/BBQ,2,0,0.0
+K0437,Hard Cheese,2,0,0.0
+K0437,Jeon/Buchim,2,0,0.0
+K0437,Korean Meal,2,0,0.0
+K0437,Lamb,2,0,0.0
+K0437,Lean Fish,2,0,0.0
+K0437,Mushrooms,2,0,0.0
+K0437,Pasta,2,0,0.0
+K0437,Pork,2,0,0.0
+K0437,Poultry,2,0,0.0
+K0437,Rich Fish,2,1,
+K0437,Shellfish,2,1,
+K0437,Snack,2,1,
+K0437,Soft Cheese,2,0,0.0
+K0437,Spicy Food,2,0,0.0
+K0437,Sweet Dessert,2,1,
+K0437,Tomato Dishes,2,0,0.0
+K0437,Vegetarian,2,0,0.0
+K0438,Appetizer,2,0,0.0
+K0438,Beef,2,1,
+K0438,Blue Cheese,2,0,0.0
+K0438,Cured Meat,2,0,0.0
+K0438,Fruit Dessert,2,1,
+K0438,Game Meat,2,0,0.0
+K0438,Grilled/BBQ,2,0,0.0
+K0438,Hard Cheese,2,2,1.0
+K0438,Jeon/Buchim,2,0,0.0
+K0438,Korean Meal,2,0,0.0
+K0438,Lamb,2,0,0.0
+K0438,Lean Fish,2,1,
+K0438,Mushrooms,2,0,0.0
+K0438,Pasta,2,0,0.0
+K0438,Pork,2,0,0.0
+K0438,Poultry,2,0,0.0
+K0438,Rich Fish,2,0,0.0
+K0438,Shellfish,2,1,
+K0438,Snack,2,0,0.0
+K0438,Soft Cheese,2,0,0.0
+K0438,Spicy Food,2,0,0.0
+K0438,Sweet Dessert,2,0,0.0
+K0438,Tomato Dishes,2,0,0.0
+K0438,Vegetarian,2,0,0.0
+K0441,Appetizer,2,0,0.0
+K0441,Beef,2,0,0.0
+K0441,Blue Cheese,2,0,0.0
+K0441,Cured Meat,2,0,0.0
+K0441,Fruit Dessert,2,0,0.0
+K0441,Game Meat,2,0,0.0
+K0441,Grilled/BBQ,2,0,0.0
+K0441,Hard Cheese,2,0,0.0
+K0441,Jeon/Buchim,2,0,0.0
+K0441,Korean Meal,2,0,0.0
+K0441,Lamb,2,0,0.0
+K0441,Lean Fish,2,0,0.0
+K0441,Mushrooms,2,0,0.0
+K0441,Pasta,2,0,0.0
+K0441,Pork,2,0,0.0
+K0441,Poultry,2,2,1.0
+K0441,Rich Fish,2,0,0.0
+K0441,Shellfish,2,0,0.0
+K0441,Snack,2,0,0.0
+K0441,Soft Cheese,2,0,0.0
+K0441,Spicy Food,2,1,
+K0441,Sweet Dessert,2,0,0.0
+K0441,Tomato Dishes,2,1,
+K0441,Vegetarian,2,1,
+K0455,Appetizer,2,0,0.0
+K0455,Beef,2,2,1.0
+K0455,Blue Cheese,2,0,0.0
+K0455,Cured Meat,2,0,0.0
+K0455,Fruit Dessert,2,0,0.0
+K0455,Game Meat,2,0,0.0
+K0455,Grilled/BBQ,2,0,0.0
+K0455,Hard Cheese,2,0,0.0
+K0455,Jeon/Buchim,2,1,
+K0455,Korean Meal,2,0,0.0
+K0455,Lamb,2,0,0.0
+K0455,Lean Fish,2,0,0.0
+K0455,Mushrooms,2,0,0.0
+K0455,Pasta,2,0,0.0
+K0455,Pork,2,0,0.0
+K0455,Poultry,2,0,0.0
+K0455,Rich Fish,2,0,0.0
+K0455,Shellfish,2,0,0.0
+K0455,Snack,2,0,0.0
+K0455,Soft Cheese,2,0,0.0
+K0455,Spicy Food,2,0,0.0
+K0455,Sweet Dessert,2,0,0.0
+K0455,Tomato Dishes,2,0,0.0
+K0455,Vegetarian,2,0,0.0
+K0461,Appetizer,2,2,1.0
+K0461,Beef,2,1,
+K0461,Blue Cheese,2,0,0.0
+K0461,Cured Meat,2,0,0.0
+K0461,Fruit Dessert,2,0,0.0
+K0461,Game Meat,2,0,0.0
+K0461,Grilled/BBQ,2,0,0.0
+K0461,Hard Cheese,2,1,
+K0461,Jeon/Buchim,2,0,0.0
+K0461,Korean Meal,2,0,0.0
+K0461,Lamb,2,0,0.0
+K0461,Lean Fish,2,0,0.0
+K0461,Mushrooms,2,0,0.0
+K0461,Pasta,2,1,
+K0461,Pork,2,1,
+K0461,Poultry,2,0,0.0
+K0461,Rich Fish,2,0,0.0
+K0461,Shellfish,2,0,0.0
+K0461,Snack,2,0,0.0
+K0461,Soft Cheese,2,0,0.0
+K0461,Spicy Food,2,0,0.0
+K0461,Sweet Dessert,2,0,0.0
+K0461,Tomato Dishes,2,0,0.0
+K0461,Vegetarian,2,2,1.0
+K0462,Appetizer,2,0,0.0
+K0462,Beef,2,1,
+K0462,Blue Cheese,2,0,0.0
+K0462,Cured Meat,2,0,0.0
+K0462,Fruit Dessert,2,0,0.0
+K0462,Game Meat,2,0,0.0
+K0462,Grilled/BBQ,2,2,1.0
+K0462,Hard Cheese,2,0,0.0
+K0462,Jeon/Buchim,2,0,0.0
+K0462,Korean Meal,2,0,0.0
+K0462,Lamb,2,0,0.0
+K0462,Lean Fish,2,0,0.0
+K0462,Mushrooms,2,0,0.0
+K0462,Pasta,2,0,0.0
+K0462,Pork,2,0,0.0
+K0462,Poultry,2,0,0.0
+K0462,Rich Fish,2,2,1.0
+K0462,Shellfish,2,0,0.0
+K0462,Snack,2,0,0.0
+K0462,Soft Cheese,2,0,0.0
+K0462,Spicy Food,2,0,0.0
+K0462,Sweet Dessert,2,1,
+K0462,Tomato Dishes,2,0,0.0
+K0462,Vegetarian,2,0,0.0
+K0473,Appetizer,3,0,0.0
+K0473,Beef,3,1,
+K0473,Blue Cheese,3,0,0.0
+K0473,Cured Meat,3,0,0.0
+K0473,Fruit Dessert,3,0,0.0
+K0473,Game Meat,3,0,0.0
+K0473,Grilled/BBQ,3,0,0.0
+K0473,Hard Cheese,3,0,0.0
+K0473,Jeon/Buchim,3,0,0.0
+K0473,Korean Meal,3,0,0.0
+K0473,Lamb,3,0,0.0
+K0473,Lean Fish,3,1,
+K0473,Mushrooms,3,0,0.0
+K0473,Pasta,3,0,0.0
+K0473,Pork,3,2,1.0
+K0473,Poultry,3,1,
+K0473,Rich Fish,3,0,0.0
+K0473,Shellfish,3,1,
+K0473,Snack,3,0,0.0
+K0473,Soft Cheese,3,0,0.0
+K0473,Spicy Food,3,1,
+K0473,Sweet Dessert,3,0,0.0
+K0473,Tomato Dishes,3,0,0.0
+K0473,Vegetarian,3,0,0.0
+K0474,Appetizer,2,0,0.0
+K0474,Beef,2,0,0.0
+K0474,Blue Cheese,2,0,0.0
+K0474,Cured Meat,2,0,0.0
+K0474,Fruit Dessert,2,0,0.0
+K0474,Game Meat,2,0,0.0
+K0474,Grilled/BBQ,2,2,1.0
+K0474,Hard Cheese,2,0,0.0
+K0474,Jeon/Buchim,2,0,0.0
+K0474,Korean Meal,2,0,0.0
+K0474,Lamb,2,0,0.0
+K0474,Lean Fish,2,0,0.0
+K0474,Mushrooms,2,0,0.0
+K0474,Pasta,2,0,0.0
+K0474,Pork,2,1,
+K0474,Poultry,2,0,0.0
+K0474,Rich Fish,2,2,1.0
+K0474,Shellfish,2,0,0.0
+K0474,Snack,2,0,0.0
+K0474,Soft Cheese,2,0,0.0
+K0474,Spicy Food,2,0,0.0
+K0474,Sweet Dessert,2,0,0.0
+K0474,Tomato Dishes,2,0,0.0
+K0474,Vegetarian,2,0,0.0
+K0475,Appetizer,3,0,0.0
+K0475,Beef,3,1,
+K0475,Blue Cheese,3,0,0.0
+K0475,Cured Meat,3,0,0.0
+K0475,Fruit Dessert,3,0,0.0
+K0475,Game Meat,3,0,0.0
+K0475,Grilled/BBQ,3,0,0.0
+K0475,Hard Cheese,3,0,0.0
+K0475,Jeon/Buchim,3,0,0.0
+K0475,Korean Meal,3,0,0.0
+K0475,Lamb,3,0,0.0
+K0475,Lean Fish,3,1,
+K0475,Mushrooms,3,0,0.0
+K0475,Pasta,3,0,0.0
+K0475,Pork,3,2,1.0
+K0475,Poultry,3,0,0.0
+K0475,Rich Fish,3,0,0.0
+K0475,Shellfish,3,2,1.0
+K0475,Snack,3,0,0.0
+K0475,Soft Cheese,3,0,0.0
+K0475,Spicy Food,3,0,0.0
+K0475,Sweet Dessert,3,0,0.0
+K0475,Tomato Dishes,3,0,0.0
+K0475,Vegetarian,3,0,0.0
+K0480,Appetizer,2,0,0.0
+K0480,Beef,2,1,
+K0480,Blue Cheese,2,0,0.0
+K0480,Cured Meat,2,0,0.0
+K0480,Fruit Dessert,2,0,0.0
+K0480,Game Meat,2,0,0.0
+K0480,Grilled/BBQ,2,0,0.0
+K0480,Hard Cheese,2,0,0.0
+K0480,Jeon/Buchim,2,0,0.0
+K0480,Korean Meal,2,0,0.0
+K0480,Lamb,2,0,0.0
+K0480,Lean Fish,2,0,0.0
+K0480,Mushrooms,2,0,0.0
+K0480,Pasta,2,0,0.0
+K0480,Pork,2,0,0.0
+K0480,Poultry,2,2,1.0
+K0480,Rich Fish,2,1,
+K0480,Shellfish,2,1,
+K0480,Snack,2,0,0.0
+K0480,Soft Cheese,2,0,0.0
+K0480,Spicy Food,2,0,0.0
+K0480,Sweet Dessert,2,0,0.0
+K0480,Tomato Dishes,2,0,0.0
+K0480,Vegetarian,2,0,0.0
+K0484,Appetizer,2,0,0.0
+K0484,Beef,2,0,0.0
+K0484,Blue Cheese,2,0,0.0
+K0484,Cured Meat,2,0,0.0
+K0484,Fruit Dessert,2,0,0.0
+K0484,Game Meat,2,0,0.0
+K0484,Grilled/BBQ,2,0,0.0
+K0484,Hard Cheese,2,0,0.0
+K0484,Jeon/Buchim,2,0,0.0
+K0484,Korean Meal,2,1,
+K0484,Lamb,2,0,0.0
+K0484,Lean Fish,2,1,
+K0484,Mushrooms,2,0,0.0
+K0484,Pasta,2,0,0.0
+K0484,Pork,2,0,0.0
+K0484,Poultry,2,0,0.0
+K0484,Rich Fish,2,0,0.0
+K0484,Shellfish,2,0,0.0
+K0484,Snack,2,0,0.0
+K0484,Soft Cheese,2,0,0.0
+K0484,Spicy Food,2,0,0.0
+K0484,Sweet Dessert,2,0,0.0
+K0484,Tomato Dishes,2,0,0.0
+K0484,Vegetarian,2,0,0.0
+K0489,Appetizer,2,0,0.0
+K0489,Beef,2,0,0.0
+K0489,Blue Cheese,2,0,0.0
+K0489,Cured Meat,2,0,0.0
+K0489,Fruit Dessert,2,1,
+K0489,Game Meat,2,0,0.0
+K0489,Grilled/BBQ,2,0,0.0
+K0489,Hard Cheese,2,0,0.0
+K0489,Jeon/Buchim,2,0,0.0
+K0489,Korean Meal,2,0,0.0
+K0489,Lamb,2,0,0.0
+K0489,Lean Fish,2,0,0.0
+K0489,Mushrooms,2,0,0.0
+K0489,Pasta,2,0,0.0
+K0489,Pork,2,0,0.0
+K0489,Poultry,2,0,0.0
+K0489,Rich Fish,2,0,0.0
+K0489,Shellfish,2,0,0.0
+K0489,Snack,2,1,
+K0489,Soft Cheese,2,0,0.0
+K0489,Spicy Food,2,0,0.0
+K0489,Sweet Dessert,2,2,1.0
+K0489,Tomato Dishes,2,0,0.0
+K0489,Vegetarian,2,1,
+K0495,Appetizer,2,0,0.0
+K0495,Beef,2,1,
+K0495,Blue Cheese,2,0,0.0
+K0495,Cured Meat,2,0,0.0
+K0495,Fruit Dessert,2,1,
+K0495,Game Meat,2,0,0.0
+K0495,Grilled/BBQ,2,0,0.0
+K0495,Hard Cheese,2,0,0.0
+K0495,Jeon/Buchim,2,0,0.0
+K0495,Korean Meal,2,0,0.0
+K0495,Lamb,2,0,0.0
+K0495,Lean Fish,2,1,
+K0495,Mushrooms,2,0,0.0
+K0495,Pasta,2,0,0.0
+K0495,Pork,2,0,0.0
+K0495,Poultry,2,0,0.0
+K0495,Rich Fish,2,0,0.0
+K0495,Shellfish,2,1,
+K0495,Snack,2,0,0.0
+K0495,Soft Cheese,2,0,0.0
+K0495,Spicy Food,2,0,0.0
+K0495,Sweet Dessert,2,0,0.0
+K0495,Tomato Dishes,2,0,0.0
+K0495,Vegetarian,2,0,0.0
+K0500,Appetizer,2,0,0.0
+K0500,Beef,2,1,
+K0500,Blue Cheese,2,0,0.0
+K0500,Cured Meat,2,0,0.0
+K0500,Fruit Dessert,2,1,
+K0500,Game Meat,2,0,0.0
+K0500,Grilled/BBQ,2,0,0.0
+K0500,Hard Cheese,2,0,0.0
+K0500,Jeon/Buchim,2,0,0.0
+K0500,Korean Meal,2,0,0.0
+K0500,Lamb,2,0,0.0
+K0500,Lean Fish,2,0,0.0
+K0500,Mushrooms,2,0,0.0
+K0500,Pasta,2,0,0.0
+K0500,Pork,2,0,0.0
+K0500,Poultry,2,0,0.0
+K0500,Rich Fish,2,0,0.0
+K0500,Shellfish,2,1,
+K0500,Snack,2,0,0.0
+K0500,Soft Cheese,2,0,0.0
+K0500,Spicy Food,2,0,0.0
+K0500,Sweet Dessert,2,0,0.0
+K0500,Tomato Dishes,2,0,0.0
+K0500,Vegetarian,2,0,0.0
+K0503,Appetizer,2,0,0.0
+K0503,Beef,2,0,0.0
+K0503,Blue Cheese,2,0,0.0
+K0503,Cured Meat,2,0,0.0
+K0503,Fruit Dessert,2,0,0.0
+K0503,Game Meat,2,0,0.0
+K0503,Grilled/BBQ,2,1,
+K0503,Hard Cheese,2,0,0.0
+K0503,Jeon/Buchim,2,1,
+K0503,Korean Meal,2,0,0.0
+K0503,Lamb,2,0,0.0
+K0503,Lean Fish,2,0,0.0
+K0503,Mushrooms,2,0,0.0
+K0503,Pasta,2,0,0.0
+K0503,Pork,2,1,
+K0503,Poultry,2,1,
+K0503,Rich Fish,2,0,0.0
+K0503,Shellfish,2,1,
+K0503,Snack,2,1,
+K0503,Soft Cheese,2,0,0.0
+K0503,Spicy Food,2,1,
+K0503,Sweet Dessert,2,0,0.0
+K0503,Tomato Dishes,2,0,0.0
+K0503,Vegetarian,2,1,
+K0513,Appetizer,2,0,0.0
+K0513,Beef,2,0,0.0
+K0513,Blue Cheese,2,0,0.0
+K0513,Cured Meat,2,0,0.0
+K0513,Fruit Dessert,2,0,0.0
+K0513,Game Meat,2,0,0.0
+K0513,Grilled/BBQ,2,0,0.0
+K0513,Hard Cheese,2,0,0.0
+K0513,Jeon/Buchim,2,1,
+K0513,Korean Meal,2,0,0.0
+K0513,Lamb,2,0,0.0
+K0513,Lean Fish,2,0,0.0
+K0513,Mushrooms,2,0,0.0
+K0513,Pasta,2,0,0.0
+K0513,Pork,2,0,0.0
+K0513,Poultry,2,0,0.0
+K0513,Rich Fish,2,0,0.0
+K0513,Shellfish,2,0,0.0
+K0513,Snack,2,0,0.0
+K0513,Soft Cheese,2,0,0.0
+K0513,Spicy Food,2,1,
+K0513,Sweet Dessert,2,0,0.0
+K0513,Tomato Dishes,2,0,0.0
+K0513,Vegetarian,2,2,1.0
+K0519,Appetizer,2,0,0.0
+K0519,Beef,2,0,0.0
+K0519,Blue Cheese,2,0,0.0
+K0519,Cured Meat,2,0,0.0
+K0519,Fruit Dessert,2,0,0.0
+K0519,Game Meat,2,0,0.0
+K0519,Grilled/BBQ,2,0,0.0
+K0519,Hard Cheese,2,0,0.0
+K0519,Jeon/Buchim,2,1,
+K0519,Korean Meal,2,1,
+K0519,Lamb,2,0,0.0
+K0519,Lean Fish,2,0,0.0
+K0519,Mushrooms,2,0,0.0
+K0519,Pasta,2,0,0.0
+K0519,Pork,2,0,0.0
+K0519,Poultry,2,0,0.0
+K0519,Rich Fish,2,0,0.0
+K0519,Shellfish,2,0,0.0
+K0519,Snack,2,0,0.0
+K0519,Soft Cheese,2,0,0.0
+K0519,Spicy Food,2,0,0.0
+K0519,Sweet Dessert,2,0,0.0
+K0519,Tomato Dishes,2,0,0.0
+K0519,Vegetarian,2,1,
+K0532,Appetizer,2,0,0.0
+K0532,Beef,2,1,
+K0532,Blue Cheese,2,0,0.0
+K0532,Cured Meat,2,0,0.0
+K0532,Fruit Dessert,2,0,0.0
+K0532,Game Meat,2,0,0.0
+K0532,Grilled/BBQ,2,0,0.0
+K0532,Hard Cheese,2,1,
+K0532,Jeon/Buchim,2,1,
+K0532,Korean Meal,2,0,0.0
+K0532,Lamb,2,0,0.0
+K0532,Lean Fish,2,0,0.0
+K0532,Mushrooms,2,0,0.0
+K0532,Pasta,2,1,
+K0532,Pork,2,1,
+K0532,Poultry,2,1,
+K0532,Rich Fish,2,0,0.0
+K0532,Shellfish,2,1,
+K0532,Snack,2,0,0.0
+K0532,Soft Cheese,2,0,0.0
+K0532,Spicy Food,2,0,0.0
+K0532,Sweet Dessert,2,0,0.0
+K0532,Tomato Dishes,2,0,0.0
+K0532,Vegetarian,2,0,0.0
+K0533,Appetizer,2,0,0.0
+K0533,Beef,2,0,0.0
+K0533,Blue Cheese,2,0,0.0
+K0533,Cured Meat,2,0,0.0
+K0533,Fruit Dessert,2,0,0.0
+K0533,Game Meat,2,0,0.0
+K0533,Grilled/BBQ,2,0,0.0
+K0533,Hard Cheese,2,0,0.0
+K0533,Jeon/Buchim,2,1,
+K0533,Korean Meal,2,0,0.0
+K0533,Lamb,2,0,0.0
+K0533,Lean Fish,2,0,0.0
+K0533,Mushrooms,2,0,0.0
+K0533,Pasta,2,0,0.0
+K0533,Pork,2,2,1.0
+K0533,Poultry,2,0,0.0
+K0533,Rich Fish,2,0,0.0
+K0533,Shellfish,2,0,0.0
+K0533,Snack,2,0,0.0
+K0533,Soft Cheese,2,0,0.0
+K0533,Spicy Food,2,1,
+K0533,Sweet Dessert,2,0,0.0
+K0533,Tomato Dishes,2,0,0.0
+K0533,Vegetarian,2,1,
+K0544,Appetizer,2,0,0.0
+K0544,Beef,2,1,
+K0544,Blue Cheese,2,0,0.0
+K0544,Cured Meat,2,0,0.0
+K0544,Fruit Dessert,2,0,0.0
+K0544,Game Meat,2,0,0.0
+K0544,Grilled/BBQ,2,0,0.0
+K0544,Hard Cheese,2,1,
+K0544,Jeon/Buchim,2,1,
+K0544,Korean Meal,2,0,0.0
+K0544,Lamb,2,0,0.0
+K0544,Lean Fish,2,0,0.0
+K0544,Mushrooms,2,0,0.0
+K0544,Pasta,2,0,0.0
+K0544,Pork,2,0,0.0
+K0544,Poultry,2,1,
+K0544,Rich Fish,2,0,0.0
+K0544,Shellfish,2,1,
+K0544,Snack,2,0,0.0
+K0544,Soft Cheese,2,0,0.0
+K0544,Spicy Food,2,0,0.0
+K0544,Sweet Dessert,2,0,0.0
+K0544,Tomato Dishes,2,0,0.0
+K0544,Vegetarian,2,0,0.0
+K0550,Appetizer,2,0,0.0
+K0550,Beef,2,0,0.0
+K0550,Blue Cheese,2,0,0.0
+K0550,Cured Meat,2,0,0.0
+K0550,Fruit Dessert,2,0,0.0
+K0550,Game Meat,2,0,0.0
+K0550,Grilled/BBQ,2,1,
+K0550,Hard Cheese,2,0,0.0
+K0550,Jeon/Buchim,2,1,
+K0550,Korean Meal,2,0,0.0
+K0550,Lamb,2,0,0.0
+K0550,Lean Fish,2,0,0.0
+K0550,Mushrooms,2,0,0.0
+K0550,Pasta,2,0,0.0
+K0550,Pork,2,0,0.0
+K0550,Poultry,2,0,0.0
+K0550,Rich Fish,2,0,0.0
+K0550,Shellfish,2,2,1.0
+K0550,Snack,2,0,0.0
+K0550,Soft Cheese,2,0,0.0
+K0550,Spicy Food,2,0,0.0
+K0550,Sweet Dessert,2,0,0.0
+K0550,Tomato Dishes,2,0,0.0
+K0550,Vegetarian,2,1,
+K0552,Appetizer,2,0,0.0
+K0552,Beef,2,0,0.0
+K0552,Blue Cheese,2,0,0.0
+K0552,Cured Meat,2,0,0.0
+K0552,Fruit Dessert,2,0,0.0
+K0552,Game Meat,2,0,0.0
+K0552,Grilled/BBQ,2,0,0.0
+K0552,Hard Cheese,2,0,0.0
+K0552,Jeon/Buchim,2,0,0.0
+K0552,Korean Meal,2,1,
+K0552,Lamb,2,0,0.0
+K0552,Lean Fish,2,0,0.0
+K0552,Mushrooms,2,0,0.0
+K0552,Pasta,2,0,0.0
+K0552,Pork,2,0,0.0
+K0552,Poultry,2,0,0.0
+K0552,Rich Fish,2,0,0.0
+K0552,Shellfish,2,0,0.0
+K0552,Snack,2,0,0.0
+K0552,Soft Cheese,2,0,0.0
+K0552,Spicy Food,2,1,
+K0552,Sweet Dessert,2,0,0.0
+K0552,Tomato Dishes,2,0,0.0
+K0552,Vegetarian,2,0,0.0
+K0553,Appetizer,3,0,0.0
+K0553,Beef,3,1,
+K0553,Blue Cheese,3,0,0.0
+K0553,Cured Meat,3,0,0.0
+K0553,Fruit Dessert,3,0,0.0
+K0553,Game Meat,3,0,0.0
+K0553,Grilled/BBQ,3,0,0.0
+K0553,Hard Cheese,3,0,0.0
+K0553,Jeon/Buchim,3,1,
+K0553,Korean Meal,3,0,0.0
+K0553,Lamb,3,0,0.0
+K0553,Lean Fish,3,0,0.0
+K0553,Mushrooms,3,0,0.0
+K0553,Pasta,3,0,0.0
+K0553,Pork,3,2,1.0
+K0553,Poultry,3,1,
+K0553,Rich Fish,3,0,0.0
+K0553,Shellfish,3,2,1.0
+K0553,Snack,3,0,0.0
+K0553,Soft Cheese,3,0,0.0
+K0553,Spicy Food,3,0,0.0
+K0553,Sweet Dessert,3,0,0.0
+K0553,Tomato Dishes,3,0,0.0
+K0553,Vegetarian,3,2,1.0
+K0555,Appetizer,2,0,0.0
+K0555,Beef,2,0,0.0
+K0555,Blue Cheese,2,0,0.0
+K0555,Cured Meat,2,0,0.0
+K0555,Fruit Dessert,2,0,0.0
+K0555,Game Meat,2,0,0.0
+K0555,Grilled/BBQ,2,0,0.0
+K0555,Hard Cheese,2,0,0.0
+K0555,Jeon/Buchim,2,0,0.0
+K0555,Korean Meal,2,0,0.0
+K0555,Lamb,2,0,0.0
+K0555,Lean Fish,2,0,0.0
+K0555,Mushrooms,2,0,0.0
+K0555,Pasta,2,0,0.0
+K0555,Pork,2,0,0.0
+K0555,Poultry,2,0,0.0
+K0555,Rich Fish,2,0,0.0
+K0555,Shellfish,2,0,0.0
+K0555,Snack,2,1,
+K0555,Soft Cheese,2,0,0.0
+K0555,Spicy Food,2,1,
+K0555,Sweet Dessert,2,1,
+K0555,Tomato Dishes,2,0,0.0
+K0555,Vegetarian,2,0,0.0
+K0565,Appetizer,3,0,0.0
+K0565,Beef,3,0,0.0
+K0565,Blue Cheese,3,0,0.0
+K0565,Cured Meat,3,0,0.0
+K0565,Fruit Dessert,3,0,0.0
+K0565,Game Meat,3,0,0.0
+K0565,Grilled/BBQ,3,0,0.0
+K0565,Hard Cheese,3,2,1.0
+K0565,Jeon/Buchim,3,0,0.0
+K0565,Korean Meal,3,0,0.0
+K0565,Lamb,3,0,0.0
+K0565,Lean Fish,3,0,0.0
+K0565,Mushrooms,3,0,0.0
+K0565,Pasta,3,0,0.0
+K0565,Pork,3,3,1.0
+K0565,Poultry,3,1,
+K0565,Rich Fish,3,0,0.0
+K0565,Shellfish,3,0,0.0
+K0565,Snack,3,1,
+K0565,Soft Cheese,3,0,0.0
+K0565,Spicy Food,3,1,
+K0565,Sweet Dessert,3,0,0.0
+K0565,Tomato Dishes,3,0,0.0
+K0565,Vegetarian,3,1,
+K0569,Appetizer,2,0,0.0
+K0569,Beef,2,0,0.0
+K0569,Blue Cheese,2,0,0.0
+K0569,Cured Meat,2,0,0.0
+K0569,Fruit Dessert,2,0,0.0
+K0569,Game Meat,2,0,0.0
+K0569,Grilled/BBQ,2,0,0.0
+K0569,Hard Cheese,2,0,0.0
+K0569,Jeon/Buchim,2,2,1.0
+K0569,Korean Meal,2,0,0.0
+K0569,Lamb,2,0,0.0
+K0569,Lean Fish,2,1,
+K0569,Mushrooms,2,0,0.0
+K0569,Pasta,2,0,0.0
+K0569,Pork,2,2,1.0
+K0569,Poultry,2,1,
+K0569,Rich Fish,2,0,0.0
+K0569,Shellfish,2,1,
+K0569,Snack,2,0,0.0
+K0569,Soft Cheese,2,0,0.0
+K0569,Spicy Food,2,1,
+K0569,Sweet Dessert,2,0,0.0
+K0569,Tomato Dishes,2,0,0.0
+K0569,Vegetarian,2,1,
+K0576,Appetizer,2,0,0.0
+K0576,Beef,2,1,
+K0576,Blue Cheese,2,0,0.0
+K0576,Cured Meat,2,0,0.0
+K0576,Fruit Dessert,2,0,0.0
+K0576,Game Meat,2,0,0.0
+K0576,Grilled/BBQ,2,0,0.0
+K0576,Hard Cheese,2,0,0.0
+K0576,Jeon/Buchim,2,0,0.0
+K0576,Korean Meal,2,1,
+K0576,Lamb,2,0,0.0
+K0576,Lean Fish,2,1,
+K0576,Mushrooms,2,0,0.0
+K0576,Pasta,2,0,0.0
+K0576,Pork,2,2,1.0
+K0576,Poultry,2,1,
+K0576,Rich Fish,2,0,0.0
+K0576,Shellfish,2,0,0.0
+K0576,Snack,2,0,0.0
+K0576,Soft Cheese,2,0,0.0
+K0576,Spicy Food,2,2,1.0
+K0576,Sweet Dessert,2,0,0.0
+K0576,Tomato Dishes,2,0,0.0
+K0576,Vegetarian,2,0,0.0
+K0577,Appetizer,2,0,0.0
+K0577,Beef,2,0,0.0
+K0577,Blue Cheese,2,0,0.0
+K0577,Cured Meat,2,0,0.0
+K0577,Fruit Dessert,2,0,0.0
+K0577,Game Meat,2,0,0.0
+K0577,Grilled/BBQ,2,0,0.0
+K0577,Hard Cheese,2,0,0.0
+K0577,Jeon/Buchim,2,0,0.0
+K0577,Korean Meal,2,0,0.0
+K0577,Lamb,2,0,0.0
+K0577,Lean Fish,2,0,0.0
+K0577,Mushrooms,2,0,0.0
+K0577,Pasta,2,0,0.0
+K0577,Pork,2,0,0.0
+K0577,Poultry,2,2,1.0
+K0577,Rich Fish,2,0,0.0
+K0577,Shellfish,2,0,0.0
+K0577,Snack,2,0,0.0
+K0577,Soft Cheese,2,0,0.0
+K0577,Spicy Food,2,2,1.0
+K0577,Sweet Dessert,2,0,0.0
+K0577,Tomato Dishes,2,0,0.0
+K0577,Vegetarian,2,2,1.0
+K0581,Appetizer,3,0,0.0
+K0581,Beef,3,0,0.0
+K0581,Blue Cheese,3,0,0.0
+K0581,Cured Meat,3,1,
+K0581,Fruit Dessert,3,0,0.0
+K0581,Game Meat,3,0,0.0
+K0581,Grilled/BBQ,3,0,0.0
+K0581,Hard Cheese,3,0,0.0
+K0581,Jeon/Buchim,3,1,
+K0581,Korean Meal,3,0,0.0
+K0581,Lamb,3,0,0.0
+K0581,Lean Fish,3,0,0.0
+K0581,Mushrooms,3,0,0.0
+K0581,Pasta,3,0,0.0
+K0581,Pork,3,0,0.0
+K0581,Poultry,3,0,0.0
+K0581,Rich Fish,3,0,0.0
+K0581,Shellfish,3,0,0.0
+K0581,Snack,3,1,
+K0581,Soft Cheese,3,0,0.0
+K0581,Spicy Food,3,1,
+K0581,Sweet Dessert,3,0,0.0
+K0581,Tomato Dishes,3,0,0.0
+K0581,Vegetarian,3,0,0.0
+K0584,Appetizer,2,0,0.0
+K0584,Beef,2,0,0.0
+K0584,Blue Cheese,2,0,0.0
+K0584,Cured Meat,2,0,0.0
+K0584,Fruit Dessert,2,0,0.0
+K0584,Game Meat,2,0,0.0
+K0584,Grilled/BBQ,2,0,0.0
+K0584,Hard Cheese,2,0,0.0
+K0584,Jeon/Buchim,2,2,1.0
+K0584,Korean Meal,2,0,0.0
+K0584,Lamb,2,0,0.0
+K0584,Lean Fish,2,0,0.0
+K0584,Mushrooms,2,0,0.0
+K0584,Pasta,2,0,0.0
+K0584,Pork,2,2,1.0
+K0584,Poultry,2,1,
+K0584,Rich Fish,2,0,0.0
+K0584,Shellfish,2,2,1.0
+K0584,Snack,2,0,0.0
+K0584,Soft Cheese,2,0,0.0
+K0584,Spicy Food,2,0,0.0
+K0584,Sweet Dessert,2,0,0.0
+K0584,Tomato Dishes,2,0,0.0
+K0584,Vegetarian,2,0,0.0
+K0591,Appetizer,2,0,0.0
+K0591,Beef,2,1,
+K0591,Blue Cheese,2,0,0.0
+K0591,Cured Meat,2,0,0.0
+K0591,Fruit Dessert,2,0,0.0
+K0591,Game Meat,2,0,0.0
+K0591,Grilled/BBQ,2,0,0.0
+K0591,Hard Cheese,2,0,0.0
+K0591,Jeon/Buchim,2,0,0.0
+K0591,Korean Meal,2,0,0.0
+K0591,Lamb,2,0,0.0
+K0591,Lean Fish,2,0,0.0
+K0591,Mushrooms,2,0,0.0
+K0591,Pasta,2,0,0.0
+K0591,Pork,2,0,0.0
+K0591,Poultry,2,0,0.0
+K0591,Rich Fish,2,0,0.0
+K0591,Shellfish,2,0,0.0
+K0591,Snack,2,0,0.0
+K0591,Soft Cheese,2,0,0.0
+K0591,Spicy Food,2,0,0.0
+K0591,Sweet Dessert,2,0,0.0
+K0591,Tomato Dishes,2,0,0.0
+K0591,Vegetarian,2,2,1.0
+K0610,Appetizer,2,0,0.0
+K0610,Beef,2,0,0.0
+K0610,Blue Cheese,2,0,0.0
+K0610,Cured Meat,2,0,0.0
+K0610,Fruit Dessert,2,0,0.0
+K0610,Game Meat,2,0,0.0
+K0610,Grilled/BBQ,2,0,0.0
+K0610,Hard Cheese,2,0,0.0
+K0610,Jeon/Buchim,2,0,0.0
+K0610,Korean Meal,2,0,0.0
+K0610,Lamb,2,0,0.0
+K0610,Lean Fish,2,2,1.0
+K0610,Mushrooms,2,0,0.0
+K0610,Pasta,2,0,0.0
+K0610,Pork,2,0,0.0
+K0610,Poultry,2,0,0.0
+K0610,Rich Fish,2,0,0.0
+K0610,Shellfish,2,1,
+K0610,Snack,2,0,0.0
+K0610,Soft Cheese,2,0,0.0
+K0610,Spicy Food,2,0,0.0
+K0610,Sweet Dessert,2,0,0.0
+K0610,Tomato Dishes,2,0,0.0
+K0610,Vegetarian,2,0,0.0
+K0622,Appetizer,2,0,0.0
+K0622,Beef,2,0,0.0
+K0622,Blue Cheese,2,0,0.0
+K0622,Cured Meat,2,0,0.0
+K0622,Fruit Dessert,2,0,0.0
+K0622,Game Meat,2,0,0.0
+K0622,Grilled/BBQ,2,0,0.0
+K0622,Hard Cheese,2,0,0.0
+K0622,Jeon/Buchim,2,1,
+K0622,Korean Meal,2,0,0.0
+K0622,Lamb,2,0,0.0
+K0622,Lean Fish,2,0,0.0
+K0622,Mushrooms,2,0,0.0
+K0622,Pasta,2,0,0.0
+K0622,Pork,2,0,0.0
+K0622,Poultry,2,0,0.0
+K0622,Rich Fish,2,0,0.0
+K0622,Shellfish,2,2,1.0
+K0622,Snack,2,0,0.0
+K0622,Soft Cheese,2,0,0.0
+K0622,Spicy Food,2,0,0.0
+K0622,Sweet Dessert,2,1,
+K0622,Tomato Dishes,2,0,0.0
+K0622,Vegetarian,2,1,
+K0625,Appetizer,2,0,0.0
+K0625,Beef,2,0,0.0
+K0625,Blue Cheese,2,1,
+K0625,Cured Meat,2,0,0.0
+K0625,Fruit Dessert,2,1,
+K0625,Game Meat,2,0,0.0
+K0625,Grilled/BBQ,2,0,0.0
+K0625,Hard Cheese,2,0,0.0
+K0625,Jeon/Buchim,2,0,0.0
+K0625,Korean Meal,2,0,0.0
+K0625,Lamb,2,0,0.0
+K0625,Lean Fish,2,0,0.0
+K0625,Mushrooms,2,0,0.0
+K0625,Pasta,2,0,0.0
+K0625,Pork,2,0,0.0
+K0625,Poultry,2,0,0.0
+K0625,Rich Fish,2,0,0.0
+K0625,Shellfish,2,0,0.0
+K0625,Snack,2,0,0.0
+K0625,Soft Cheese,2,0,0.0
+K0625,Spicy Food,2,0,0.0
+K0625,Sweet Dessert,2,2,1.0
+K0625,Tomato Dishes,2,1,
+K0625,Vegetarian,2,1,
+K0626,Appetizer,3,2,1.0
+K0626,Beef,3,0,0.0
+K0626,Blue Cheese,3,0,0.0
+K0626,Cured Meat,3,0,0.0
+K0626,Fruit Dessert,3,2,1.0
+K0626,Game Meat,3,0,0.0
+K0626,Grilled/BBQ,3,0,0.0
+K0626,Hard Cheese,3,2,1.0
+K0626,Jeon/Buchim,3,0,0.0
+K0626,Korean Meal,3,0,0.0
+K0626,Lamb,3,0,0.0
+K0626,Lean Fish,3,0,0.0
+K0626,Mushrooms,3,0,0.0
+K0626,Pasta,3,0,0.0
+K0626,Pork,3,0,0.0
+K0626,Poultry,3,0,0.0
+K0626,Rich Fish,3,1,
+K0626,Shellfish,3,0,0.0
+K0626,Snack,3,0,0.0
+K0626,Soft Cheese,3,0,0.0
+K0626,Spicy Food,3,0,0.0
+K0626,Sweet Dessert,3,2,1.0
+K0626,Tomato Dishes,3,0,0.0
+K0626,Vegetarian,3,1,
+K0627,Appetizer,2,0,0.0
+K0627,Beef,2,0,0.0
+K0627,Blue Cheese,2,0,0.0
+K0627,Cured Meat,2,0,0.0
+K0627,Fruit Dessert,2,0,0.0
+K0627,Game Meat,2,0,0.0
+K0627,Grilled/BBQ,2,0,0.0
+K0627,Hard Cheese,2,0,0.0
+K0627,Jeon/Buchim,2,1,
+K0627,Korean Meal,2,0,0.0
+K0627,Lamb,2,0,0.0
+K0627,Lean Fish,2,0,0.0
+K0627,Mushrooms,2,0,0.0
+K0627,Pasta,2,0,0.0
+K0627,Pork,2,1,
+K0627,Poultry,2,2,1.0
+K0627,Rich Fish,2,1,
+K0627,Shellfish,2,0,0.0
+K0627,Snack,2,0,0.0
+K0627,Soft Cheese,2,0,0.0
+K0627,Spicy Food,2,1,
+K0627,Sweet Dessert,2,0,0.0
+K0627,Tomato Dishes,2,0,0.0
+K0627,Vegetarian,2,0,0.0
+K0633,Appetizer,2,0,0.0
+K0633,Beef,2,1,
+K0633,Blue Cheese,2,0,0.0
+K0633,Cured Meat,2,0,0.0
+K0633,Fruit Dessert,2,1,
+K0633,Game Meat,2,0,0.0
+K0633,Grilled/BBQ,2,0,0.0
+K0633,Hard Cheese,2,2,1.0
+K0633,Jeon/Buchim,2,0,0.0
+K0633,Korean Meal,2,0,0.0
+K0633,Lamb,2,0,0.0
+K0633,Lean Fish,2,0,0.0
+K0633,Mushrooms,2,0,0.0
+K0633,Pasta,2,0,0.0
+K0633,Pork,2,1,
+K0633,Poultry,2,0,0.0
+K0633,Rich Fish,2,1,
+K0633,Shellfish,2,1,
+K0633,Snack,2,0,0.0
+K0633,Soft Cheese,2,0,0.0
+K0633,Spicy Food,2,0,0.0
+K0633,Sweet Dessert,2,0,0.0
+K0633,Tomato Dishes,2,0,0.0
+K0633,Vegetarian,2,2,1.0
+K0652,Appetizer,2,0,0.0
+K0652,Beef,2,2,1.0
+K0652,Blue Cheese,2,0,0.0
+K0652,Cured Meat,2,0,0.0
+K0652,Fruit Dessert,2,0,0.0
+K0652,Game Meat,2,0,0.0
+K0652,Grilled/BBQ,2,0,0.0
+K0652,Hard Cheese,2,0,0.0
+K0652,Jeon/Buchim,2,0,0.0
+K0652,Korean Meal,2,0,0.0
+K0652,Lamb,2,0,0.0
+K0652,Lean Fish,2,0,0.0
+K0652,Mushrooms,2,2,1.0
+K0652,Pasta,2,0,0.0
+K0652,Pork,2,0,0.0
+K0652,Poultry,2,0,0.0
+K0652,Rich Fish,2,0,0.0
+K0652,Shellfish,2,0,0.0
+K0652,Snack,2,0,0.0
+K0652,Soft Cheese,2,0,0.0
+K0652,Spicy Food,2,0,0.0
+K0652,Sweet Dessert,2,1,
+K0652,Tomato Dishes,2,0,0.0
+K0652,Vegetarian,2,0,0.0
+K0656,Appetizer,2,0,0.0
+K0656,Beef,2,1,
+K0656,Blue Cheese,2,0,0.0
+K0656,Cured Meat,2,0,0.0
+K0656,Fruit Dessert,2,0,0.0
+K0656,Game Meat,2,0,0.0
+K0656,Grilled/BBQ,2,0,0.0
+K0656,Hard Cheese,2,0,0.0
+K0656,Jeon/Buchim,2,0,0.0
+K0656,Korean Meal,2,0,0.0
+K0656,Lamb,2,0,0.0
+K0656,Lean Fish,2,0,0.0
+K0656,Mushrooms,2,0,0.0
+K0656,Pasta,2,0,0.0
+K0656,Pork,2,1,
+K0656,Poultry,2,2,1.0
+K0656,Rich Fish,2,0,0.0
+K0656,Shellfish,2,0,0.0
+K0656,Snack,2,0,0.0
+K0656,Soft Cheese,2,0,0.0
+K0656,Spicy Food,2,0,0.0
+K0656,Sweet Dessert,2,0,0.0
+K0656,Tomato Dishes,2,0,0.0
+K0656,Vegetarian,2,0,0.0
+K0661,Appetizer,3,0,0.0
+K0661,Beef,3,1,
+K0661,Blue Cheese,3,0,0.0
+K0661,Cured Meat,3,0,0.0
+K0661,Fruit Dessert,3,0,0.0
+K0661,Game Meat,3,0,0.0
+K0661,Grilled/BBQ,3,1,
+K0661,Hard Cheese,3,0,0.0
+K0661,Jeon/Buchim,3,2,1.0
+K0661,Korean Meal,3,0,0.0
+K0661,Lamb,3,0,0.0
+K0661,Lean Fish,3,3,1.0
+K0661,Mushrooms,3,0,0.0
+K0661,Pasta,3,0,0.0
+K0661,Pork,3,0,0.0
+K0661,Poultry,3,0,0.0
+K0661,Rich Fish,3,0,0.0
+K0661,Shellfish,3,1,
+K0661,Snack,3,0,0.0
+K0661,Soft Cheese,3,0,0.0
+K0661,Spicy Food,3,0,0.0
+K0661,Sweet Dessert,3,2,1.0
+K0661,Tomato Dishes,3,0,0.0
+K0661,Vegetarian,3,1,
+K0677,Appetizer,3,0,0.0
+K0677,Beef,3,0,0.0
+K0677,Blue Cheese,3,0,0.0
+K0677,Cured Meat,3,0,0.0
+K0677,Fruit Dessert,3,0,0.0
+K0677,Game Meat,3,0,0.0
+K0677,Grilled/BBQ,3,0,0.0
+K0677,Hard Cheese,3,0,0.0
+K0677,Jeon/Buchim,3,0,0.0
+K0677,Korean Meal,3,0,0.0
+K0677,Lamb,3,0,0.0
+K0677,Lean Fish,3,1,
+K0677,Mushrooms,3,0,0.0
+K0677,Pasta,3,0,0.0
+K0677,Pork,3,2,1.0
+K0677,Poultry,3,0,0.0
+K0677,Rich Fish,3,0,0.0
+K0677,Shellfish,3,1,
+K0677,Snack,3,0,0.0
+K0677,Soft Cheese,3,0,0.0
+K0677,Spicy Food,3,1,
+K0677,Sweet Dessert,3,0,0.0
+K0677,Tomato Dishes,3,0,0.0
+K0677,Vegetarian,3,1,
+K0683,Appetizer,2,0,0.0
+K0683,Beef,2,0,0.0
+K0683,Blue Cheese,2,0,0.0
+K0683,Cured Meat,2,0,0.0
+K0683,Fruit Dessert,2,0,0.0
+K0683,Game Meat,2,1,
+K0683,Grilled/BBQ,2,0,0.0
+K0683,Hard Cheese,2,0,0.0
+K0683,Jeon/Buchim,2,0,0.0
+K0683,Korean Meal,2,0,0.0
+K0683,Lamb,2,0,0.0
+K0683,Lean Fish,2,1,
+K0683,Mushrooms,2,0,0.0
+K0683,Pasta,2,0,0.0
+K0683,Pork,2,0,0.0
+K0683,Poultry,2,0,0.0
+K0683,Rich Fish,2,0,0.0
+K0683,Shellfish,2,1,
+K0683,Snack,2,0,0.0
+K0683,Soft Cheese,2,0,0.0
+K0683,Spicy Food,2,0,0.0
+K0683,Sweet Dessert,2,0,0.0
+K0683,Tomato Dishes,2,0,0.0
+K0683,Vegetarian,2,0,0.0
+K0696,Appetizer,2,1,
+K0696,Beef,2,1,
+K0696,Blue Cheese,2,0,0.0
+K0696,Cured Meat,2,0,0.0
+K0696,Fruit Dessert,2,0,0.0
+K0696,Game Meat,2,0,0.0
+K0696,Grilled/BBQ,2,0,0.0
+K0696,Hard Cheese,2,1,
+K0696,Jeon/Buchim,2,0,0.0
+K0696,Korean Meal,2,0,0.0
+K0696,Lamb,2,0,0.0
+K0696,Lean Fish,2,0,0.0
+K0696,Mushrooms,2,0,0.0
+K0696,Pasta,2,0,0.0
+K0696,Pork,2,0,0.0
+K0696,Poultry,2,1,
+K0696,Rich Fish,2,0,0.0
+K0696,Shellfish,2,0,0.0
+K0696,Snack,2,0,0.0
+K0696,Soft Cheese,2,0,0.0
+K0696,Spicy Food,2,0,0.0
+K0696,Sweet Dessert,2,0,0.0
+K0696,Tomato Dishes,2,0,0.0
+K0696,Vegetarian,2,0,0.0
+K0700,Appetizer,2,0,0.0
+K0700,Beef,2,1,
+K0700,Blue Cheese,2,0,0.0
+K0700,Cured Meat,2,0,0.0
+K0700,Fruit Dessert,2,0,0.0
+K0700,Game Meat,2,0,0.0
+K0700,Grilled/BBQ,2,0,0.0
+K0700,Hard Cheese,2,0,0.0
+K0700,Jeon/Buchim,2,0,0.0
+K0700,Korean Meal,2,0,0.0
+K0700,Lamb,2,0,0.0
+K0700,Lean Fish,2,0,0.0
+K0700,Mushrooms,2,0,0.0
+K0700,Pasta,2,0,0.0
+K0700,Pork,2,2,1.0
+K0700,Poultry,2,0,0.0
+K0700,Rich Fish,2,0,0.0
+K0700,Shellfish,2,0,0.0
+K0700,Snack,2,0,0.0
+K0700,Soft Cheese,2,0,0.0
+K0700,Spicy Food,2,2,1.0
+K0700,Sweet Dessert,2,0,0.0
+K0700,Tomato Dishes,2,0,0.0
+K0700,Vegetarian,2,0,0.0
+K0729,Appetizer,2,0,0.0
+K0729,Beef,2,0,0.0
+K0729,Blue Cheese,2,0,0.0
+K0729,Cured Meat,2,0,0.0
+K0729,Fruit Dessert,2,0,0.0
+K0729,Game Meat,2,0,0.0
+K0729,Grilled/BBQ,2,0,0.0
+K0729,Hard Cheese,2,0,0.0
+K0729,Jeon/Buchim,2,0,0.0
+K0729,Korean Meal,2,0,0.0
+K0729,Lamb,2,0,0.0
+K0729,Lean Fish,2,1,
+K0729,Mushrooms,2,0,0.0
+K0729,Pasta,2,0,0.0
+K0729,Pork,2,0,0.0
+K0729,Poultry,2,1,
+K0729,Rich Fish,2,0,0.0
+K0729,Shellfish,2,0,0.0
+K0729,Snack,2,0,0.0
+K0729,Soft Cheese,2,0,0.0
+K0729,Spicy Food,2,0,0.0
+K0729,Sweet Dessert,2,0,0.0
+K0729,Tomato Dishes,2,0,0.0
+K0729,Vegetarian,2,0,0.0
+K0731,Appetizer,2,0,0.0
+K0731,Beef,2,1,
+K0731,Blue Cheese,2,0,0.0
+K0731,Cured Meat,2,1,
+K0731,Fruit Dessert,2,0,0.0
+K0731,Game Meat,2,0,0.0
+K0731,Grilled/BBQ,2,0,0.0
+K0731,Hard Cheese,2,0,0.0
+K0731,Jeon/Buchim,2,0,0.0
+K0731,Korean Meal,2,0,0.0
+K0731,Lamb,2,0,0.0
+K0731,Lean Fish,2,0,0.0
+K0731,Mushrooms,2,0,0.0
+K0731,Pasta,2,0,0.0
+K0731,Pork,2,0,0.0
+K0731,Poultry,2,0,0.0
+K0731,Rich Fish,2,0,0.0
+K0731,Shellfish,2,0,0.0
+K0731,Snack,2,0,0.0
+K0731,Soft Cheese,2,0,0.0
+K0731,Spicy Food,2,0,0.0
+K0731,Sweet Dessert,2,0,0.0
+K0731,Tomato Dishes,2,0,0.0
+K0731,Vegetarian,2,1,
+K0742,Appetizer,2,1,
+K0742,Beef,2,0,0.0
+K0742,Blue Cheese,2,0,0.0
+K0742,Cured Meat,2,0,0.0
+K0742,Fruit Dessert,2,0,0.0
+K0742,Game Meat,2,0,0.0
+K0742,Grilled/BBQ,2,0,0.0
+K0742,Hard Cheese,2,0,0.0
+K0742,Jeon/Buchim,2,1,
+K0742,Korean Meal,2,0,0.0
+K0742,Lamb,2,0,0.0
+K0742,Lean Fish,2,1,
+K0742,Mushrooms,2,0,0.0
+K0742,Pasta,2,0,0.0
+K0742,Pork,2,0,0.0
+K0742,Poultry,2,0,0.0
+K0742,Rich Fish,2,0,0.0
+K0742,Shellfish,2,1,
+K0742,Snack,2,0,0.0
+K0742,Soft Cheese,2,0,0.0
+K0742,Spicy Food,2,0,0.0
+K0742,Sweet Dessert,2,0,0.0
+K0742,Tomato Dishes,2,0,0.0
+K0742,Vegetarian,2,0,0.0
+K0743,Appetizer,3,0,0.0
+K0743,Beef,3,1,
+K0743,Blue Cheese,3,0,0.0
+K0743,Cured Meat,3,0,0.0
+K0743,Fruit Dessert,3,0,0.0
+K0743,Game Meat,3,0,0.0
+K0743,Grilled/BBQ,3,1,
+K0743,Hard Cheese,3,0,0.0
+K0743,Jeon/Buchim,3,1,
+K0743,Korean Meal,3,0,0.0
+K0743,Lamb,3,0,0.0
+K0743,Lean Fish,3,0,0.0
+K0743,Mushrooms,3,0,0.0
+K0743,Pasta,3,0,0.0
+K0743,Pork,3,1,
+K0743,Poultry,3,0,0.0
+K0743,Rich Fish,3,0,0.0
+K0743,Shellfish,3,0,0.0
+K0743,Snack,3,0,0.0
+K0743,Soft Cheese,3,0,0.0
+K0743,Spicy Food,3,0,0.0
+K0743,Sweet Dessert,3,0,0.0
+K0743,Tomato Dishes,3,0,0.0
+K0743,Vegetarian,3,2,1.0
+K0745,Appetizer,2,0,0.0
+K0745,Beef,2,1,
+K0745,Blue Cheese,2,0,0.0
+K0745,Cured Meat,2,0,0.0
+K0745,Fruit Dessert,2,0,0.0
+K0745,Game Meat,2,0,0.0
+K0745,Grilled/BBQ,2,1,
+K0745,Hard Cheese,2,0,0.0
+K0745,Jeon/Buchim,2,0,0.0
+K0745,Korean Meal,2,0,0.0
+K0745,Lamb,2,0,0.0
+K0745,Lean Fish,2,0,0.0
+K0745,Mushrooms,2,1,
+K0745,Pasta,2,0,0.0
+K0745,Pork,2,0,0.0
+K0745,Poultry,2,0,0.0
+K0745,Rich Fish,2,0,0.0
+K0745,Shellfish,2,0,0.0
+K0745,Snack,2,0,0.0
+K0745,Soft Cheese,2,0,0.0
+K0745,Spicy Food,2,1,
+K0745,Sweet Dessert,2,0,0.0
+K0745,Tomato Dishes,2,0,0.0
+K0745,Vegetarian,2,1,
+K0749,Appetizer,2,0,0.0
+K0749,Beef,2,1,
+K0749,Blue Cheese,2,0,0.0
+K0749,Cured Meat,2,0,0.0
+K0749,Fruit Dessert,2,0,0.0
+K0749,Game Meat,2,0,0.0
+K0749,Grilled/BBQ,2,0,0.0
+K0749,Hard Cheese,2,0,0.0
+K0749,Jeon/Buchim,2,1,
+K0749,Korean Meal,2,0,0.0
+K0749,Lamb,2,0,0.0
+K0749,Lean Fish,2,0,0.0
+K0749,Mushrooms,2,0,0.0
+K0749,Pasta,2,0,0.0
+K0749,Pork,2,0,0.0
+K0749,Poultry,2,1,
+K0749,Rich Fish,2,0,0.0
+K0749,Shellfish,2,0,0.0
+K0749,Snack,2,0,0.0
+K0749,Soft Cheese,2,0,0.0
+K0749,Spicy Food,2,2,1.0
+K0749,Sweet Dessert,2,0,0.0
+K0749,Tomato Dishes,2,0,0.0
+K0749,Vegetarian,2,0,0.0
+K0758,Appetizer,2,0,0.0
+K0758,Beef,2,0,0.0
+K0758,Blue Cheese,2,0,0.0
+K0758,Cured Meat,2,0,0.0
+K0758,Fruit Dessert,2,0,0.0
+K0758,Game Meat,2,0,0.0
+K0758,Grilled/BBQ,2,1,
+K0758,Hard Cheese,2,0,0.0
+K0758,Jeon/Buchim,2,0,0.0
+K0758,Korean Meal,2,0,0.0
+K0758,Lamb,2,0,0.0
+K0758,Lean Fish,2,0,0.0
+K0758,Mushrooms,2,0,0.0
+K0758,Pasta,2,0,0.0
+K0758,Pork,2,0,0.0
+K0758,Poultry,2,1,
+K0758,Rich Fish,2,1,
+K0758,Shellfish,2,1,
+K0758,Snack,2,0,0.0
+K0758,Soft Cheese,2,0,0.0
+K0758,Spicy Food,2,0,0.0
+K0758,Sweet Dessert,2,0,0.0
+K0758,Tomato Dishes,2,0,0.0
+K0758,Vegetarian,2,0,0.0
+K0771,Appetizer,2,1,
+K0771,Beef,2,1,
+K0771,Blue Cheese,2,0,0.0
+K0771,Cured Meat,2,0,0.0
+K0771,Fruit Dessert,2,0,0.0
+K0771,Game Meat,2,0,0.0
+K0771,Grilled/BBQ,2,0,0.0
+K0771,Hard Cheese,2,0,0.0
+K0771,Jeon/Buchim,2,1,
+K0771,Korean Meal,2,1,
+K0771,Lamb,2,0,0.0
+K0771,Lean Fish,2,0,0.0
+K0771,Mushrooms,2,0,0.0
+K0771,Pasta,2,0,0.0
+K0771,Pork,2,1,
+K0771,Poultry,2,0,0.0
+K0771,Rich Fish,2,0,0.0
+K0771,Shellfish,2,0,0.0
+K0771,Snack,2,0,0.0
+K0771,Soft Cheese,2,0,0.0
+K0771,Spicy Food,2,0,0.0
+K0771,Sweet Dessert,2,0,0.0
+K0771,Tomato Dishes,2,0,0.0
+K0771,Vegetarian,2,0,0.0
+K0776,Appetizer,3,0,0.0
+K0776,Beef,3,1,
+K0776,Blue Cheese,3,0,0.0
+K0776,Cured Meat,3,0,0.0
+K0776,Fruit Dessert,3,0,0.0
+K0776,Game Meat,3,0,0.0
+K0776,Grilled/BBQ,3,1,
+K0776,Hard Cheese,3,0,0.0
+K0776,Jeon/Buchim,3,0,0.0
+K0776,Korean Meal,3,1,
+K0776,Lamb,3,0,0.0
+K0776,Lean Fish,3,1,
+K0776,Mushrooms,3,0,0.0
+K0776,Pasta,3,0,0.0
+K0776,Pork,3,0,0.0
+K0776,Poultry,3,0,0.0
+K0776,Rich Fish,3,0,0.0
+K0776,Shellfish,3,0,0.0
+K0776,Snack,3,0,0.0
+K0776,Soft Cheese,3,0,0.0
+K0776,Spicy Food,3,0,0.0
+K0776,Sweet Dessert,3,0,0.0
+K0776,Tomato Dishes,3,0,0.0
+K0776,Vegetarian,3,3,1.0
+K0784,Appetizer,2,0,0.0
+K0784,Beef,2,1,
+K0784,Blue Cheese,2,0,0.0
+K0784,Cured Meat,2,0,0.0
+K0784,Fruit Dessert,2,0,0.0
+K0784,Game Meat,2,0,0.0
+K0784,Grilled/BBQ,2,0,0.0
+K0784,Hard Cheese,2,0,0.0
+K0784,Jeon/Buchim,2,1,
+K0784,Korean Meal,2,0,0.0
+K0784,Lamb,2,0,0.0
+K0784,Lean Fish,2,0,0.0
+K0784,Mushrooms,2,0,0.0
+K0784,Pasta,2,0,0.0
+K0784,Pork,2,2,1.0
+K0784,Poultry,2,0,0.0
+K0784,Rich Fish,2,1,
+K0784,Shellfish,2,0,0.0
+K0784,Snack,2,0,0.0
+K0784,Soft Cheese,2,0,0.0
+K0784,Spicy Food,2,0,0.0
+K0784,Sweet Dessert,2,0,0.0
+K0784,Tomato Dishes,2,0,0.0
+K0784,Vegetarian,2,0,0.0
+K0788,Appetizer,3,1,
+K0788,Beef,3,1,
+K0788,Blue Cheese,3,0,0.0
+K0788,Cured Meat,3,0,0.0
+K0788,Fruit Dessert,3,0,0.0
+K0788,Game Meat,3,0,0.0
+K0788,Grilled/BBQ,3,1,
+K0788,Hard Cheese,3,1,
+K0788,Jeon/Buchim,3,0,0.0
+K0788,Korean Meal,3,0,0.0
+K0788,Lamb,3,0,0.0
+K0788,Lean Fish,3,1,
+K0788,Mushrooms,3,0,0.0
+K0788,Pasta,3,0,0.0
+K0788,Pork,3,0,0.0
+K0788,Poultry,3,0,0.0
+K0788,Rich Fish,3,0,0.0
+K0788,Shellfish,3,1,
+K0788,Snack,3,0,0.0
+K0788,Soft Cheese,3,0,0.0
+K0788,Spicy Food,3,0,0.0
+K0788,Sweet Dessert,3,0,0.0
+K0788,Tomato Dishes,3,0,0.0
+K0788,Vegetarian,3,1,
+K0792,Appetizer,2,0,0.0
+K0792,Beef,2,2,1.0
+K0792,Blue Cheese,2,0,0.0
+K0792,Cured Meat,2,0,0.0
+K0792,Fruit Dessert,2,0,0.0
+K0792,Game Meat,2,0,0.0
+K0792,Grilled/BBQ,2,0,0.0
+K0792,Hard Cheese,2,0,0.0
+K0792,Jeon/Buchim,2,0,0.0
+K0792,Korean Meal,2,1,
+K0792,Lamb,2,0,0.0
+K0792,Lean Fish,2,0,0.0
+K0792,Mushrooms,2,0,0.0
+K0792,Pasta,2,0,0.0
+K0792,Pork,2,2,1.0
+K0792,Poultry,2,0,0.0
+K0792,Rich Fish,2,0,0.0
+K0792,Shellfish,2,0,0.0
+K0792,Snack,2,0,0.0
+K0792,Soft Cheese,2,0,0.0
+K0792,Spicy Food,2,0,0.0
+K0792,Sweet Dessert,2,0,0.0
+K0792,Tomato Dishes,2,0,0.0
+K0792,Vegetarian,2,2,1.0
+K0796,Appetizer,2,0,0.0
+K0796,Beef,2,1,
+K0796,Blue Cheese,2,0,0.0
+K0796,Cured Meat,2,0,0.0
+K0796,Fruit Dessert,2,0,0.0
+K0796,Game Meat,2,1,
+K0796,Grilled/BBQ,2,0,0.0
+K0796,Hard Cheese,2,0,0.0
+K0796,Jeon/Buchim,2,1,
+K0796,Korean Meal,2,0,0.0
+K0796,Lamb,2,0,0.0
+K0796,Lean Fish,2,0,0.0
+K0796,Mushrooms,2,0,0.0
+K0796,Pasta,2,1,
+K0796,Pork,2,0,0.0
+K0796,Poultry,2,0,0.0
+K0796,Rich Fish,2,1,
+K0796,Shellfish,2,1,
+K0796,Snack,2,0,0.0
+K0796,Soft Cheese,2,0,0.0
+K0796,Spicy Food,2,0,0.0
+K0796,Sweet Dessert,2,0,0.0
+K0796,Tomato Dishes,2,1,
+K0796,Vegetarian,2,1,
+K0797,Appetizer,2,0,0.0
+K0797,Beef,2,1,
+K0797,Blue Cheese,2,0,0.0
+K0797,Cured Meat,2,0,0.0
+K0797,Fruit Dessert,2,0,0.0
+K0797,Game Meat,2,0,0.0
+K0797,Grilled/BBQ,2,0,0.0
+K0797,Hard Cheese,2,0,0.0
+K0797,Jeon/Buchim,2,1,
+K0797,Korean Meal,2,0,0.0
+K0797,Lamb,2,0,0.0
+K0797,Lean Fish,2,0,0.0
+K0797,Mushrooms,2,0,0.0
+K0797,Pasta,2,0,0.0
+K0797,Pork,2,0,0.0
+K0797,Poultry,2,0,0.0
+K0797,Rich Fish,2,0,0.0
+K0797,Shellfish,2,1,
+K0797,Snack,2,0,0.0
+K0797,Soft Cheese,2,0,0.0
+K0797,Spicy Food,2,1,
+K0797,Sweet Dessert,2,0,0.0
+K0797,Tomato Dishes,2,0,0.0
+K0797,Vegetarian,2,0,0.0
+K0798,Appetizer,4,0,0.0
+K0798,Beef,4,2,1.0
+K0798,Blue Cheese,4,0,0.0
+K0798,Cured Meat,4,0,0.0
+K0798,Fruit Dessert,4,0,0.0
+K0798,Game Meat,4,0,0.0
+K0798,Grilled/BBQ,4,0,0.0
+K0798,Hard Cheese,4,0,0.0
+K0798,Jeon/Buchim,4,0,0.0
+K0798,Korean Meal,4,0,0.0
+K0798,Lamb,4,0,0.0
+K0798,Lean Fish,4,3,1.0
+K0798,Mushrooms,4,0,0.0
+K0798,Pasta,4,0,0.0
+K0798,Pork,4,1,
+K0798,Poultry,4,0,0.0
+K0798,Rich Fish,4,1,
+K0798,Shellfish,4,3,1.0
+K0798,Snack,4,1,
+K0798,Soft Cheese,4,0,0.0
+K0798,Spicy Food,4,1,
+K0798,Sweet Dessert,4,0,0.0
+K0798,Tomato Dishes,4,0,0.0
+K0798,Vegetarian,4,0,0.0
+K0801,Appetizer,2,0,0.0
+K0801,Beef,2,1,
+K0801,Blue Cheese,2,0,0.0
+K0801,Cured Meat,2,0,0.0
+K0801,Fruit Dessert,2,0,0.0
+K0801,Game Meat,2,0,0.0
+K0801,Grilled/BBQ,2,2,1.0
+K0801,Hard Cheese,2,0,0.0
+K0801,Jeon/Buchim,2,0,0.0
+K0801,Korean Meal,2,0,0.0
+K0801,Lamb,2,0,0.0
+K0801,Lean Fish,2,0,0.0
+K0801,Mushrooms,2,0,0.0
+K0801,Pasta,2,0,0.0
+K0801,Pork,2,0,0.0
+K0801,Poultry,2,2,1.0
+K0801,Rich Fish,2,2,1.0
+K0801,Shellfish,2,0,0.0
+K0801,Snack,2,0,0.0
+K0801,Soft Cheese,2,0,0.0
+K0801,Spicy Food,2,0,0.0
+K0801,Sweet Dessert,2,0,0.0
+K0801,Tomato Dishes,2,0,0.0
+K0801,Vegetarian,2,0,0.0
+K0802,Appetizer,2,0,0.0
+K0802,Beef,2,0,0.0
+K0802,Blue Cheese,2,0,0.0
+K0802,Cured Meat,2,0,0.0
+K0802,Fruit Dessert,2,0,0.0
+K0802,Game Meat,2,0,0.0
+K0802,Grilled/BBQ,2,0,0.0
+K0802,Hard Cheese,2,0,0.0
+K0802,Jeon/Buchim,2,0,0.0
+K0802,Korean Meal,2,0,0.0
+K0802,Lamb,2,0,0.0
+K0802,Lean Fish,2,1,
+K0802,Mushrooms,2,0,0.0
+K0802,Pasta,2,0,0.0
+K0802,Pork,2,1,
+K0802,Poultry,2,0,0.0
+K0802,Rich Fish,2,1,
+K0802,Shellfish,2,1,
+K0802,Snack,2,0,0.0
+K0802,Soft Cheese,2,0,0.0
+K0802,Spicy Food,2,0,0.0
+K0802,Sweet Dessert,2,0,0.0
+K0802,Tomato Dishes,2,0,0.0
+K0802,Vegetarian,2,0,0.0
+K0805,Appetizer,2,0,0.0
+K0805,Beef,2,0,0.0
+K0805,Blue Cheese,2,0,0.0
+K0805,Cured Meat,2,0,0.0
+K0805,Fruit Dessert,2,1,
+K0805,Game Meat,2,0,0.0
+K0805,Grilled/BBQ,2,0,0.0
+K0805,Hard Cheese,2,1,
+K0805,Jeon/Buchim,2,0,0.0
+K0805,Korean Meal,2,0,0.0
+K0805,Lamb,2,0,0.0
+K0805,Lean Fish,2,1,
+K0805,Mushrooms,2,0,0.0
+K0805,Pasta,2,0,0.0
+K0805,Pork,2,0,0.0
+K0805,Poultry,2,0,0.0
+K0805,Rich Fish,2,2,1.0
+K0805,Shellfish,2,1,
+K0805,Snack,2,0,0.0
+K0805,Soft Cheese,2,0,0.0
+K0805,Spicy Food,2,0,0.0
+K0805,Sweet Dessert,2,0,0.0
+K0805,Tomato Dishes,2,0,0.0
+K0805,Vegetarian,2,1,
+K0808,Appetizer,2,0,0.0
+K0808,Beef,2,0,0.0
+K0808,Blue Cheese,2,0,0.0
+K0808,Cured Meat,2,0,0.0
+K0808,Fruit Dessert,2,0,0.0
+K0808,Game Meat,2,0,0.0
+K0808,Grilled/BBQ,2,0,0.0
+K0808,Hard Cheese,2,0,0.0
+K0808,Jeon/Buchim,2,1,
+K0808,Korean Meal,2,1,
+K0808,Lamb,2,0,0.0
+K0808,Lean Fish,2,1,
+K0808,Mushrooms,2,0,0.0
+K0808,Pasta,2,0,0.0
+K0808,Pork,2,0,0.0
+K0808,Poultry,2,0,0.0
+K0808,Rich Fish,2,0,0.0
+K0808,Shellfish,2,1,
+K0808,Snack,2,0,0.0
+K0808,Soft Cheese,2,0,0.0
+K0808,Spicy Food,2,0,0.0
+K0808,Sweet Dessert,2,0,0.0
+K0808,Tomato Dishes,2,0,0.0
+K0808,Vegetarian,2,0,0.0
+K0809,Appetizer,2,0,0.0
+K0809,Beef,2,0,0.0
+K0809,Blue Cheese,2,0,0.0
+K0809,Cured Meat,2,0,0.0
+K0809,Fruit Dessert,2,0,0.0
+K0809,Game Meat,2,0,0.0
+K0809,Grilled/BBQ,2,0,0.0
+K0809,Hard Cheese,2,0,0.0
+K0809,Jeon/Buchim,2,0,0.0
+K0809,Korean Meal,2,0,0.0
+K0809,Lamb,2,0,0.0
+K0809,Lean Fish,2,1,
+K0809,Mushrooms,2,0,0.0
+K0809,Pasta,2,0,0.0
+K0809,Pork,2,1,
+K0809,Poultry,2,0,0.0
+K0809,Rich Fish,2,1,
+K0809,Shellfish,2,0,0.0
+K0809,Snack,2,0,0.0
+K0809,Soft Cheese,2,0,0.0
+K0809,Spicy Food,2,0,0.0
+K0809,Sweet Dessert,2,0,0.0
+K0809,Tomato Dishes,2,0,0.0
+K0809,Vegetarian,2,0,0.0
+K0813,Appetizer,2,1,
+K0813,Beef,2,0,0.0
+K0813,Blue Cheese,2,0,0.0
+K0813,Cured Meat,2,2,1.0
+K0813,Fruit Dessert,2,0,0.0
+K0813,Game Meat,2,0,0.0
+K0813,Grilled/BBQ,2,1,
+K0813,Hard Cheese,2,0,0.0
+K0813,Jeon/Buchim,2,0,0.0
+K0813,Korean Meal,2,0,0.0
+K0813,Lamb,2,0,0.0
+K0813,Lean Fish,2,0,0.0
+K0813,Mushrooms,2,1,
+K0813,Pasta,2,0,0.0
+K0813,Pork,2,1,
+K0813,Poultry,2,0,0.0
+K0813,Rich Fish,2,0,0.0
+K0813,Shellfish,2,0,0.0
+K0813,Snack,2,0,0.0
+K0813,Soft Cheese,2,0,0.0
+K0813,Spicy Food,2,0,0.0
+K0813,Sweet Dessert,2,2,1.0
+K0813,Tomato Dishes,2,0,0.0
+K0813,Vegetarian,2,0,0.0
+K0814,Appetizer,2,2,1.0
+K0814,Beef,2,0,0.0
+K0814,Blue Cheese,2,0,0.0
+K0814,Cured Meat,2,1,
+K0814,Fruit Dessert,2,1,
+K0814,Game Meat,2,0,0.0
+K0814,Grilled/BBQ,2,0,0.0
+K0814,Hard Cheese,2,0,0.0
+K0814,Jeon/Buchim,2,0,0.0
+K0814,Korean Meal,2,0,0.0
+K0814,Lamb,2,0,0.0
+K0814,Lean Fish,2,0,0.0
+K0814,Mushrooms,2,0,0.0
+K0814,Pasta,2,0,0.0
+K0814,Pork,2,0,0.0
+K0814,Poultry,2,0,0.0
+K0814,Rich Fish,2,0,0.0
+K0814,Shellfish,2,0,0.0
+K0814,Snack,2,0,0.0
+K0814,Soft Cheese,2,0,0.0
+K0814,Spicy Food,2,0,0.0
+K0814,Sweet Dessert,2,1,
+K0814,Tomato Dishes,2,0,0.0
+K0814,Vegetarian,2,1,
+K0818,Appetizer,2,1,
+K0818,Beef,2,0,0.0
+K0818,Blue Cheese,2,0,0.0
+K0818,Cured Meat,2,0,0.0
+K0818,Fruit Dessert,2,0,0.0
+K0818,Game Meat,2,0,0.0
+K0818,Grilled/BBQ,2,1,
+K0818,Hard Cheese,2,1,
+K0818,Jeon/Buchim,2,0,0.0
+K0818,Korean Meal,2,0,0.0
+K0818,Lamb,2,0,0.0
+K0818,Lean Fish,2,0,0.0
+K0818,Mushrooms,2,0,0.0
+K0818,Pasta,2,0,0.0
+K0818,Pork,2,0,0.0
+K0818,Poultry,2,1,
+K0818,Rich Fish,2,0,0.0
+K0818,Shellfish,2,1,
+K0818,Snack,2,0,0.0
+K0818,Soft Cheese,2,0,0.0
+K0818,Spicy Food,2,0,0.0
+K0818,Sweet Dessert,2,0,0.0
+K0818,Tomato Dishes,2,0,0.0
+K0818,Vegetarian,2,0,0.0
+K0824,Appetizer,2,0,0.0
+K0824,Beef,2,1,
+K0824,Blue Cheese,2,0,0.0
+K0824,Cured Meat,2,0,0.0
+K0824,Fruit Dessert,2,0,0.0
+K0824,Game Meat,2,0,0.0
+K0824,Grilled/BBQ,2,1,
+K0824,Hard Cheese,2,0,0.0
+K0824,Jeon/Buchim,2,1,
+K0824,Korean Meal,2,0,0.0
+K0824,Lamb,2,0,0.0
+K0824,Lean Fish,2,1,
+K0824,Mushrooms,2,0,0.0
+K0824,Pasta,2,0,0.0
+K0824,Pork,2,0,0.0
+K0824,Poultry,2,0,0.0
+K0824,Rich Fish,2,1,
+K0824,Shellfish,2,2,1.0
+K0824,Snack,2,0,0.0
+K0824,Soft Cheese,2,0,0.0
+K0824,Spicy Food,2,0,0.0
+K0824,Sweet Dessert,2,0,0.0
+K0824,Tomato Dishes,2,0,0.0
+K0824,Vegetarian,2,0,0.0
+K0825,Appetizer,3,0,0.0
+K0825,Beef,3,2,1.0
+K0825,Blue Cheese,3,0,0.0
+K0825,Cured Meat,3,0,0.0
+K0825,Fruit Dessert,3,0,0.0
+K0825,Game Meat,3,0,0.0
+K0825,Grilled/BBQ,3,2,1.0
+K0825,Hard Cheese,3,0,0.0
+K0825,Jeon/Buchim,3,0,0.0
+K0825,Korean Meal,3,0,0.0
+K0825,Lamb,3,0,0.0
+K0825,Lean Fish,3,1,
+K0825,Mushrooms,3,0,0.0
+K0825,Pasta,3,0,0.0
+K0825,Pork,3,0,0.0
+K0825,Poultry,3,1,
+K0825,Rich Fish,3,2,1.0
+K0825,Shellfish,3,0,0.0
+K0825,Snack,3,0,0.0
+K0825,Soft Cheese,3,0,0.0
+K0825,Spicy Food,3,0,0.0
+K0825,Sweet Dessert,3,0,0.0
+K0825,Tomato Dishes,3,0,0.0
+K0825,Vegetarian,3,0,0.0
+K0826,Appetizer,3,0,0.0
+K0826,Beef,3,3,1.0
+K0826,Blue Cheese,3,0,0.0
+K0826,Cured Meat,3,0,0.0
+K0826,Fruit Dessert,3,0,0.0
+K0826,Game Meat,3,0,0.0
+K0826,Grilled/BBQ,3,0,0.0
+K0826,Hard Cheese,3,0,0.0
+K0826,Jeon/Buchim,3,0,0.0
+K0826,Korean Meal,3,1,
+K0826,Lamb,3,0,0.0
+K0826,Lean Fish,3,2,1.0
+K0826,Mushrooms,3,0,0.0
+K0826,Pasta,3,0,0.0
+K0826,Pork,3,0,0.0
+K0826,Poultry,3,0,0.0
+K0826,Rich Fish,3,1,
+K0826,Shellfish,3,0,0.0
+K0826,Snack,3,0,0.0
+K0826,Soft Cheese,3,0,0.0
+K0826,Spicy Food,3,0,0.0
+K0826,Sweet Dessert,3,0,0.0
+K0826,Tomato Dishes,3,0,0.0
+K0826,Vegetarian,3,0,0.0
+K0827,Appetizer,2,0,0.0
+K0827,Beef,2,2,1.0
+K0827,Blue Cheese,2,0,0.0
+K0827,Cured Meat,2,0,0.0
+K0827,Fruit Dessert,2,0,0.0
+K0827,Game Meat,2,0,0.0
+K0827,Grilled/BBQ,2,0,0.0
+K0827,Hard Cheese,2,0,0.0
+K0827,Jeon/Buchim,2,0,0.0
+K0827,Korean Meal,2,0,0.0
+K0827,Lamb,2,0,0.0
+K0827,Lean Fish,2,2,1.0
+K0827,Mushrooms,2,0,0.0
+K0827,Pasta,2,0,0.0
+K0827,Pork,2,0,0.0
+K0827,Poultry,2,0,0.0
+K0827,Rich Fish,2,0,0.0
+K0827,Shellfish,2,0,0.0
+K0827,Snack,2,0,0.0
+K0827,Soft Cheese,2,0,0.0
+K0827,Spicy Food,2,0,0.0
+K0827,Sweet Dessert,2,0,0.0
+K0827,Tomato Dishes,2,0,0.0
+K0827,Vegetarian,2,0,0.0
+K0829,Appetizer,2,0,0.0
+K0829,Beef,2,0,0.0
+K0829,Blue Cheese,2,0,0.0
+K0829,Cured Meat,2,0,0.0
+K0829,Fruit Dessert,2,0,0.0
+K0829,Game Meat,2,0,0.0
+K0829,Grilled/BBQ,2,0,0.0
+K0829,Hard Cheese,2,0,0.0
+K0829,Jeon/Buchim,2,0,0.0
+K0829,Korean Meal,2,0,0.0
+K0829,Lamb,2,0,0.0
+K0829,Lean Fish,2,0,0.0
+K0829,Mushrooms,2,0,0.0
+K0829,Pasta,2,0,0.0
+K0829,Pork,2,2,1.0
+K0829,Poultry,2,0,0.0
+K0829,Rich Fish,2,0,0.0
+K0829,Shellfish,2,1,
+K0829,Snack,2,0,0.0
+K0829,Soft Cheese,2,0,0.0
+K0829,Spicy Food,2,1,
+K0829,Sweet Dessert,2,0,0.0
+K0829,Tomato Dishes,2,0,0.0
+K0829,Vegetarian,2,0,0.0
+K0833,Appetizer,2,0,0.0
+K0833,Beef,2,1,
+K0833,Blue Cheese,2,0,0.0
+K0833,Cured Meat,2,0,0.0
+K0833,Fruit Dessert,2,0,0.0
+K0833,Game Meat,2,0,0.0
+K0833,Grilled/BBQ,2,1,
+K0833,Hard Cheese,2,0,0.0
+K0833,Jeon/Buchim,2,0,0.0
+K0833,Korean Meal,2,0,0.0
+K0833,Lamb,2,0,0.0
+K0833,Lean Fish,2,0,0.0
+K0833,Mushrooms,2,0,0.0
+K0833,Pasta,2,0,0.0
+K0833,Pork,2,2,1.0
+K0833,Poultry,2,0,0.0
+K0833,Rich Fish,2,0,0.0
+K0833,Shellfish,2,0,0.0
+K0833,Snack,2,0,0.0
+K0833,Soft Cheese,2,0,0.0
+K0833,Spicy Food,2,0,0.0
+K0833,Sweet Dessert,2,0,0.0
+K0833,Tomato Dishes,2,0,0.0
+K0833,Vegetarian,2,1,
+K0838,Appetizer,2,0,0.0
+K0838,Beef,2,2,1.0
+K0838,Blue Cheese,2,0,0.0
+K0838,Cured Meat,2,0,0.0
+K0838,Fruit Dessert,2,0,0.0
+K0838,Game Meat,2,0,0.0
+K0838,Grilled/BBQ,2,1,
+K0838,Hard Cheese,2,0,0.0
+K0838,Jeon/Buchim,2,0,0.0
+K0838,Korean Meal,2,0,0.0
+K0838,Lamb,2,0,0.0
+K0838,Lean Fish,2,0,0.0
+K0838,Mushrooms,2,1,
+K0838,Pasta,2,0,0.0
+K0838,Pork,2,0,0.0
+K0838,Poultry,2,0,0.0
+K0838,Rich Fish,2,0,0.0
+K0838,Shellfish,2,0,0.0
+K0838,Snack,2,0,0.0
+K0838,Soft Cheese,2,0,0.0
+K0838,Spicy Food,2,0,0.0
+K0838,Sweet Dessert,2,0,0.0
+K0838,Tomato Dishes,2,0,0.0
+K0838,Vegetarian,2,1,
+K0843,Appetizer,2,0,0.0
+K0843,Beef,2,0,0.0
+K0843,Blue Cheese,2,0,0.0
+K0843,Cured Meat,2,0,0.0
+K0843,Fruit Dessert,2,0,0.0
+K0843,Game Meat,2,0,0.0
+K0843,Grilled/BBQ,2,0,0.0
+K0843,Hard Cheese,2,0,0.0
+K0843,Jeon/Buchim,2,0,0.0
+K0843,Korean Meal,2,0,0.0
+K0843,Lamb,2,0,0.0
+K0843,Lean Fish,2,1,
+K0843,Mushrooms,2,0,0.0
+K0843,Pasta,2,0,0.0
+K0843,Pork,2,0,0.0
+K0843,Poultry,2,0,0.0
+K0843,Rich Fish,2,0,0.0
+K0843,Shellfish,2,0,0.0
+K0843,Snack,2,1,
+K0843,Soft Cheese,2,0,0.0
+K0843,Spicy Food,2,1,
+K0843,Sweet Dessert,2,0,0.0
+K0843,Tomato Dishes,2,0,0.0
+K0843,Vegetarian,2,1,
+K0852,Appetizer,3,1,
+K0852,Beef,3,0,0.0
+K0852,Blue Cheese,3,0,0.0
+K0852,Cured Meat,3,0,0.0
+K0852,Fruit Dessert,3,1,
+K0852,Game Meat,3,0,0.0
+K0852,Grilled/BBQ,3,1,
+K0852,Hard Cheese,3,1,
+K0852,Jeon/Buchim,3,0,0.0
+K0852,Korean Meal,3,0,0.0
+K0852,Lamb,3,0,0.0
+K0852,Lean Fish,3,0,0.0
+K0852,Mushrooms,3,0,0.0
+K0852,Pasta,3,0,0.0
+K0852,Pork,3,0,0.0
+K0852,Poultry,3,0,0.0
+K0852,Rich Fish,3,0,0.0
+K0852,Shellfish,3,0,0.0
+K0852,Snack,3,1,
+K0852,Soft Cheese,3,0,0.0
+K0852,Spicy Food,3,0,0.0
+K0852,Sweet Dessert,3,1,
+K0852,Tomato Dishes,3,0,0.0
+K0852,Vegetarian,3,0,0.0
+K0859,Appetizer,3,0,0.0
+K0859,Beef,3,1,
+K0859,Blue Cheese,3,0,0.0
+K0859,Cured Meat,3,0,0.0
+K0859,Fruit Dessert,3,1,
+K0859,Game Meat,3,0,0.0
+K0859,Grilled/BBQ,3,0,0.0
+K0859,Hard Cheese,3,1,
+K0859,Jeon/Buchim,3,0,0.0
+K0859,Korean Meal,3,0,0.0
+K0859,Lamb,3,0,0.0
+K0859,Lean Fish,3,0,0.0
+K0859,Mushrooms,3,0,0.0
+K0859,Pasta,3,0,0.0
+K0859,Pork,3,1,
+K0859,Poultry,3,1,
+K0859,Rich Fish,3,0,0.0
+K0859,Shellfish,3,0,0.0
+K0859,Snack,3,1,
+K0859,Soft Cheese,3,0,0.0
+K0859,Spicy Food,3,0,0.0
+K0859,Sweet Dessert,3,0,0.0
+K0859,Tomato Dishes,3,0,0.0
+K0859,Vegetarian,3,0,0.0
+K0863,Appetizer,2,0,0.0
+K0863,Beef,2,1,
+K0863,Blue Cheese,2,0,0.0
+K0863,Cured Meat,2,0,0.0
+K0863,Fruit Dessert,2,0,0.0
+K0863,Game Meat,2,0,0.0
+K0863,Grilled/BBQ,2,0,0.0
+K0863,Hard Cheese,2,0,0.0
+K0863,Jeon/Buchim,2,1,
+K0863,Korean Meal,2,0,0.0
+K0863,Lamb,2,0,0.0
+K0863,Lean Fish,2,0,0.0
+K0863,Mushrooms,2,0,0.0
+K0863,Pasta,2,0,0.0
+K0863,Pork,2,0,0.0
+K0863,Poultry,2,0,0.0
+K0863,Rich Fish,2,0,0.0
+K0863,Shellfish,2,0,0.0
+K0863,Snack,2,0,0.0
+K0863,Soft Cheese,2,0,0.0
+K0863,Spicy Food,2,0,0.0
+K0863,Sweet Dessert,2,0,0.0
+K0863,Tomato Dishes,2,0,0.0
+K0863,Vegetarian,2,2,1.0
+K0871,Appetizer,2,0,0.0
+K0871,Beef,2,0,0.0
+K0871,Blue Cheese,2,0,0.0
+K0871,Cured Meat,2,0,0.0
+K0871,Fruit Dessert,2,0,0.0
+K0871,Game Meat,2,0,0.0
+K0871,Grilled/BBQ,2,2,1.0
+K0871,Hard Cheese,2,0,0.0
+K0871,Jeon/Buchim,2,0,0.0
+K0871,Korean Meal,2,0,0.0
+K0871,Lamb,2,0,0.0
+K0871,Lean Fish,2,0,0.0
+K0871,Mushrooms,2,0,0.0
+K0871,Pasta,2,0,0.0
+K0871,Pork,2,0,0.0
+K0871,Poultry,2,1,
+K0871,Rich Fish,2,2,1.0
+K0871,Shellfish,2,1,
+K0871,Snack,2,0,0.0
+K0871,Soft Cheese,2,0,0.0
+K0871,Spicy Food,2,0,0.0
+K0871,Sweet Dessert,2,0,0.0
+K0871,Tomato Dishes,2,0,0.0
+K0871,Vegetarian,2,0,0.0
+K0874,Appetizer,2,0,0.0
+K0874,Beef,2,0,0.0
+K0874,Blue Cheese,2,0,0.0
+K0874,Cured Meat,2,0,0.0
+K0874,Fruit Dessert,2,0,0.0
+K0874,Game Meat,2,0,0.0
+K0874,Grilled/BBQ,2,0,0.0
+K0874,Hard Cheese,2,0,0.0
+K0874,Jeon/Buchim,2,2,1.0
+K0874,Korean Meal,2,0,0.0
+K0874,Lamb,2,0,0.0
+K0874,Lean Fish,2,0,0.0
+K0874,Mushrooms,2,0,0.0
+K0874,Pasta,2,0,0.0
+K0874,Pork,2,2,1.0
+K0874,Poultry,2,0,0.0
+K0874,Rich Fish,2,0,0.0
+K0874,Shellfish,2,2,1.0
+K0874,Snack,2,0,0.0
+K0874,Soft Cheese,2,0,0.0
+K0874,Spicy Food,2,0,0.0
+K0874,Sweet Dessert,2,0,0.0
+K0874,Tomato Dishes,2,0,0.0
+K0874,Vegetarian,2,2,1.0
+K0894,Appetizer,3,0,0.0
+K0894,Beef,3,1,
+K0894,Blue Cheese,3,0,0.0
+K0894,Cured Meat,3,0,0.0
+K0894,Fruit Dessert,3,1,
+K0894,Game Meat,3,0,0.0
+K0894,Grilled/BBQ,3,1,
+K0894,Hard Cheese,3,0,0.0
+K0894,Jeon/Buchim,3,0,0.0
+K0894,Korean Meal,3,0,0.0
+K0894,Lamb,3,0,0.0
+K0894,Lean Fish,3,2,1.0
+K0894,Mushrooms,3,0,0.0
+K0894,Pasta,3,0,0.0
+K0894,Pork,3,2,1.0
+K0894,Poultry,3,0,0.0
+K0894,Rich Fish,3,0,0.0
+K0894,Shellfish,3,2,1.0
+K0894,Snack,3,0,0.0
+K0894,Soft Cheese,3,0,0.0
+K0894,Spicy Food,3,0,0.0
+K0894,Sweet Dessert,3,0,0.0
+K0894,Tomato Dishes,3,0,0.0
+K0894,Vegetarian,3,1,
+K0895,Appetizer,3,0,0.0
+K0895,Beef,3,1,
+K0895,Blue Cheese,3,0,0.0
+K0895,Cured Meat,3,0,0.0
+K0895,Fruit Dessert,3,0,0.0
+K0895,Game Meat,3,0,0.0
+K0895,Grilled/BBQ,3,1,
+K0895,Hard Cheese,3,0,0.0
+K0895,Jeon/Buchim,3,0,0.0
+K0895,Korean Meal,3,0,0.0
+K0895,Lamb,3,0,0.0
+K0895,Lean Fish,3,1,
+K0895,Mushrooms,3,0,0.0
+K0895,Pasta,3,0,0.0
+K0895,Pork,3,2,1.0
+K0895,Poultry,3,0,0.0
+K0895,Rich Fish,3,1,
+K0895,Shellfish,3,0,0.0
+K0895,Snack,3,0,0.0
+K0895,Soft Cheese,3,0,0.0
+K0895,Spicy Food,3,0,0.0
+K0895,Sweet Dessert,3,1,
+K0895,Tomato Dishes,3,0,0.0
+K0895,Vegetarian,3,2,1.0
+K0896,Appetizer,2,0,0.0
+K0896,Beef,2,0,0.0
+K0896,Blue Cheese,2,0,0.0
+K0896,Cured Meat,2,0,0.0
+K0896,Fruit Dessert,2,0,0.0
+K0896,Game Meat,2,0,0.0
+K0896,Grilled/BBQ,2,0,0.0
+K0896,Hard Cheese,2,0,0.0
+K0896,Jeon/Buchim,2,0,0.0
+K0896,Korean Meal,2,0,0.0
+K0896,Lamb,2,0,0.0
+K0896,Lean Fish,2,0,0.0
+K0896,Mushrooms,2,0,0.0
+K0896,Pasta,2,0,0.0
+K0896,Pork,2,0,0.0
+K0896,Poultry,2,0,0.0
+K0896,Rich Fish,2,0,0.0
+K0896,Shellfish,2,2,1.0
+K0896,Snack,2,0,0.0
+K0896,Soft Cheese,2,0,0.0
+K0896,Spicy Food,2,0,0.0
+K0896,Sweet Dessert,2,0,0.0
+K0896,Tomato Dishes,2,0,0.0
+K0896,Vegetarian,2,0,0.0
+K0897,Appetizer,2,1,
+K0897,Beef,2,0,0.0
+K0897,Blue Cheese,2,0,0.0
+K0897,Cured Meat,2,0,0.0
+K0897,Fruit Dessert,2,0,0.0
+K0897,Game Meat,2,0,0.0
+K0897,Grilled/BBQ,2,1,
+K0897,Hard Cheese,2,1,
+K0897,Jeon/Buchim,2,0,0.0
+K0897,Korean Meal,2,0,0.0
+K0897,Lamb,2,0,0.0
+K0897,Lean Fish,2,0,0.0
+K0897,Mushrooms,2,0,0.0
+K0897,Pasta,2,0,0.0
+K0897,Pork,2,0,0.0
+K0897,Poultry,2,0,0.0
+K0897,Rich Fish,2,0,0.0
+K0897,Shellfish,2,1,
+K0897,Snack,2,0,0.0
+K0897,Soft Cheese,2,1,
+K0897,Spicy Food,2,0,0.0
+K0897,Sweet Dessert,2,0,0.0
+K0897,Tomato Dishes,2,0,0.0
+K0897,Vegetarian,2,0,0.0
+K0898,Appetizer,2,0,0.0
+K0898,Beef,2,1,
+K0898,Blue Cheese,2,0,0.0
+K0898,Cured Meat,2,0,0.0
+K0898,Fruit Dessert,2,0,0.0
+K0898,Game Meat,2,0,0.0
+K0898,Grilled/BBQ,2,0,0.0
+K0898,Hard Cheese,2,0,0.0
+K0898,Jeon/Buchim,2,0,0.0
+K0898,Korean Meal,2,0,0.0
+K0898,Lamb,2,0,0.0
+K0898,Lean Fish,2,1,
+K0898,Mushrooms,2,0,0.0
+K0898,Pasta,2,0,0.0
+K0898,Pork,2,0,0.0
+K0898,Poultry,2,1,
+K0898,Rich Fish,2,1,
+K0898,Shellfish,2,0,0.0
+K0898,Snack,2,0,0.0
+K0898,Soft Cheese,2,0,0.0
+K0898,Spicy Food,2,0,0.0
+K0898,Sweet Dessert,2,0,0.0
+K0898,Tomato Dishes,2,0,0.0
+K0898,Vegetarian,2,0,0.0
+K0902,Appetizer,2,0,0.0
+K0902,Beef,2,1,
+K0902,Blue Cheese,2,0,0.0
+K0902,Cured Meat,2,0,0.0
+K0902,Fruit Dessert,2,0,0.0
+K0902,Game Meat,2,0,0.0
+K0902,Grilled/BBQ,2,0,0.0
+K0902,Hard Cheese,2,0,0.0
+K0902,Jeon/Buchim,2,0,0.0
+K0902,Korean Meal,2,0,0.0
+K0902,Lamb,2,0,0.0
+K0902,Lean Fish,2,0,0.0
+K0902,Mushrooms,2,0,0.0
+K0902,Pasta,2,0,0.0
+K0902,Pork,2,0,0.0
+K0902,Poultry,2,2,1.0
+K0902,Rich Fish,2,0,0.0
+K0902,Shellfish,2,0,0.0
+K0902,Snack,2,0,0.0
+K0902,Soft Cheese,2,0,0.0
+K0902,Spicy Food,2,0,0.0
+K0902,Sweet Dessert,2,0,0.0
+K0902,Tomato Dishes,2,0,0.0
+K0902,Vegetarian,2,0,0.0
+K0913,Appetizer,3,0,0.0
+K0913,Beef,3,3,1.0
+K0913,Blue Cheese,3,0,0.0
+K0913,Cured Meat,3,0,0.0
+K0913,Fruit Dessert,3,0,0.0
+K0913,Game Meat,3,0,0.0
+K0913,Grilled/BBQ,3,0,0.0
+K0913,Hard Cheese,3,1,
+K0913,Jeon/Buchim,3,1,
+K0913,Korean Meal,3,0,0.0
+K0913,Lamb,3,0,0.0
+K0913,Lean Fish,3,0,0.0
+K0913,Mushrooms,3,0,0.0
+K0913,Pasta,3,0,0.0
+K0913,Pork,3,0,0.0
+K0913,Poultry,3,0,0.0
+K0913,Rich Fish,3,0,0.0
+K0913,Shellfish,3,2,1.0
+K0913,Snack,3,1,
+K0913,Soft Cheese,3,0,0.0
+K0913,Spicy Food,3,0,0.0
+K0913,Sweet Dessert,3,2,1.0
+K0913,Tomato Dishes,3,0,0.0
+K0913,Vegetarian,3,0,0.0
+K0915,Appetizer,2,0,0.0
+K0915,Beef,2,1,
+K0915,Blue Cheese,2,0,0.0
+K0915,Cured Meat,2,0,0.0
+K0915,Fruit Dessert,2,0,0.0
+K0915,Game Meat,2,0,0.0
+K0915,Grilled/BBQ,2,0,0.0
+K0915,Hard Cheese,2,0,0.0
+K0915,Jeon/Buchim,2,0,0.0
+K0915,Korean Meal,2,0,0.0
+K0915,Lamb,2,0,0.0
+K0915,Lean Fish,2,0,0.0
+K0915,Mushrooms,2,0,0.0
+K0915,Pasta,2,0,0.0
+K0915,Pork,2,1,
+K0915,Poultry,2,0,0.0
+K0915,Rich Fish,2,1,
+K0915,Shellfish,2,0,0.0
+K0915,Snack,2,0,0.0
+K0915,Soft Cheese,2,0,0.0
+K0915,Spicy Food,2,0,0.0
+K0915,Sweet Dessert,2,0,0.0
+K0915,Tomato Dishes,2,0,0.0
+K0915,Vegetarian,2,0,0.0
+K0916,Appetizer,2,0,0.0
+K0916,Beef,2,0,0.0
+K0916,Blue Cheese,2,0,0.0
+K0916,Cured Meat,2,0,0.0
+K0916,Fruit Dessert,2,0,0.0
+K0916,Game Meat,2,0,0.0
+K0916,Grilled/BBQ,2,0,0.0
+K0916,Hard Cheese,2,0,0.0
+K0916,Jeon/Buchim,2,0,0.0
+K0916,Korean Meal,2,0,0.0
+K0916,Lamb,2,0,0.0
+K0916,Lean Fish,2,0,0.0
+K0916,Mushrooms,2,0,0.0
+K0916,Pasta,2,0,0.0
+K0916,Pork,2,1,
+K0916,Poultry,2,0,0.0
+K0916,Rich Fish,2,0,0.0
+K0916,Shellfish,2,0,0.0
+K0916,Snack,2,0,0.0
+K0916,Soft Cheese,2,0,0.0
+K0916,Spicy Food,2,0,0.0
+K0916,Sweet Dessert,2,1,
+K0916,Tomato Dishes,2,0,0.0
+K0916,Vegetarian,2,2,1.0
+K0918,Appetizer,3,0,0.0
+K0918,Beef,3,1,
+K0918,Blue Cheese,3,0,0.0
+K0918,Cured Meat,3,0,0.0
+K0918,Fruit Dessert,3,0,0.0
+K0918,Game Meat,3,0,0.0
+K0918,Grilled/BBQ,3,0,0.0
+K0918,Hard Cheese,3,0,0.0
+K0918,Jeon/Buchim,3,0,0.0
+K0918,Korean Meal,3,0,0.0
+K0918,Lamb,3,0,0.0
+K0918,Lean Fish,3,0,0.0
+K0918,Mushrooms,3,0,0.0
+K0918,Pasta,3,0,0.0
+K0918,Pork,3,1,
+K0918,Poultry,3,0,0.0
+K0918,Rich Fish,3,0,0.0
+K0918,Shellfish,3,1,
+K0918,Snack,3,0,0.0
+K0918,Soft Cheese,3,0,0.0
+K0918,Spicy Food,3,1,
+K0918,Sweet Dessert,3,3,1.0
+K0918,Tomato Dishes,3,0,0.0
+K0918,Vegetarian,3,1,
+K0919,Appetizer,3,0,0.0
+K0919,Beef,3,0,0.0
+K0919,Blue Cheese,3,0,0.0
+K0919,Cured Meat,3,0,0.0
+K0919,Fruit Dessert,3,0,0.0
+K0919,Game Meat,3,0,0.0
+K0919,Grilled/BBQ,3,0,0.0
+K0919,Hard Cheese,3,0,0.0
+K0919,Jeon/Buchim,3,0,0.0
+K0919,Korean Meal,3,1,
+K0919,Lamb,3,0,0.0
+K0919,Lean Fish,3,0,0.0
+K0919,Mushrooms,3,0,0.0
+K0919,Pasta,3,0,0.0
+K0919,Pork,3,2,1.0
+K0919,Poultry,3,0,0.0
+K0919,Rich Fish,3,0,0.0
+K0919,Shellfish,3,0,0.0
+K0919,Snack,3,0,0.0
+K0919,Soft Cheese,3,0,0.0
+K0919,Spicy Food,3,1,
+K0919,Sweet Dessert,3,0,0.0
+K0919,Tomato Dishes,3,0,0.0
+K0919,Vegetarian,3,0,0.0
+K0922,Appetizer,2,0,0.0
+K0922,Beef,2,0,0.0
+K0922,Blue Cheese,2,0,0.0
+K0922,Cured Meat,2,0,0.0
+K0922,Fruit Dessert,2,0,0.0
+K0922,Game Meat,2,0,0.0
+K0922,Grilled/BBQ,2,0,0.0
+K0922,Hard Cheese,2,0,0.0
+K0922,Jeon/Buchim,2,0,0.0
+K0922,Korean Meal,2,1,
+K0922,Lamb,2,0,0.0
+K0922,Lean Fish,2,0,0.0
+K0922,Mushrooms,2,0,0.0
+K0922,Pasta,2,0,0.0
+K0922,Pork,2,0,0.0
+K0922,Poultry,2,1,
+K0922,Rich Fish,2,0,0.0
+K0922,Shellfish,2,0,0.0
+K0922,Snack,2,0,0.0
+K0922,Soft Cheese,2,0,0.0
+K0922,Spicy Food,2,0,0.0
+K0922,Sweet Dessert,2,0,0.0
+K0922,Tomato Dishes,2,0,0.0
+K0922,Vegetarian,2,0,0.0
+K0924,Appetizer,2,0,0.0
+K0924,Beef,2,0,0.0
+K0924,Blue Cheese,2,0,0.0
+K0924,Cured Meat,2,0,0.0
+K0924,Fruit Dessert,2,0,0.0
+K0924,Game Meat,2,0,0.0
+K0924,Grilled/BBQ,2,0,0.0
+K0924,Hard Cheese,2,0,0.0
+K0924,Jeon/Buchim,2,0,0.0
+K0924,Korean Meal,2,0,0.0
+K0924,Lamb,2,0,0.0
+K0924,Lean Fish,2,0,0.0
+K0924,Mushrooms,2,1,
+K0924,Pasta,2,0,0.0
+K0924,Pork,2,1,
+K0924,Poultry,2,0,0.0
+K0924,Rich Fish,2,0,0.0
+K0924,Shellfish,2,0,0.0
+K0924,Snack,2,0,0.0
+K0924,Soft Cheese,2,0,0.0
+K0924,Spicy Food,2,0,0.0
+K0924,Sweet Dessert,2,0,0.0
+K0924,Tomato Dishes,2,0,0.0
+K0924,Vegetarian,2,0,0.0
+K0930,Appetizer,2,0,0.0
+K0930,Beef,2,1,
+K0930,Blue Cheese,2,0,0.0
+K0930,Cured Meat,2,0,0.0
+K0930,Fruit Dessert,2,0,0.0
+K0930,Game Meat,2,0,0.0
+K0930,Grilled/BBQ,2,2,1.0
+K0930,Hard Cheese,2,0,0.0
+K0930,Jeon/Buchim,2,0,0.0
+K0930,Korean Meal,2,0,0.0
+K0930,Lamb,2,0,0.0
+K0930,Lean Fish,2,0,0.0
+K0930,Mushrooms,2,1,
+K0930,Pasta,2,0,0.0
+K0930,Pork,2,0,0.0
+K0930,Poultry,2,0,0.0
+K0930,Rich Fish,2,1,
+K0930,Shellfish,2,0,0.0
+K0930,Snack,2,0,0.0
+K0930,Soft Cheese,2,0,0.0
+K0930,Spicy Food,2,0,0.0
+K0930,Sweet Dessert,2,0,0.0
+K0930,Tomato Dishes,2,0,0.0
+K0930,Vegetarian,2,0,0.0
+K0931,Appetizer,2,0,0.0
+K0931,Beef,2,0,0.0
+K0931,Blue Cheese,2,0,0.0
+K0931,Cured Meat,2,0,0.0
+K0931,Fruit Dessert,2,0,0.0
+K0931,Game Meat,2,0,0.0
+K0931,Grilled/BBQ,2,0,0.0
+K0931,Hard Cheese,2,0,0.0
+K0931,Jeon/Buchim,2,0,0.0
+K0931,Korean Meal,2,0,0.0
+K0931,Lamb,2,0,0.0
+K0931,Lean Fish,2,1,
+K0931,Mushrooms,2,0,0.0
+K0931,Pasta,2,0,0.0
+K0931,Pork,2,2,1.0
+K0931,Poultry,2,1,
+K0931,Rich Fish,2,1,
+K0931,Shellfish,2,1,
+K0931,Snack,2,0,0.0
+K0931,Soft Cheese,2,0,0.0
+K0931,Spicy Food,2,0,0.0
+K0931,Sweet Dessert,2,0,0.0
+K0931,Tomato Dishes,2,0,0.0
+K0931,Vegetarian,2,0,0.0
+K0933,Appetizer,2,0,0.0
+K0933,Beef,2,1,
+K0933,Blue Cheese,2,0,0.0
+K0933,Cured Meat,2,0,0.0
+K0933,Fruit Dessert,2,1,
+K0933,Game Meat,2,0,0.0
+K0933,Grilled/BBQ,2,0,0.0
+K0933,Hard Cheese,2,0,0.0
+K0933,Jeon/Buchim,2,0,0.0
+K0933,Korean Meal,2,0,0.0
+K0933,Lamb,2,0,0.0
+K0933,Lean Fish,2,0,0.0
+K0933,Mushrooms,2,0,0.0
+K0933,Pasta,2,0,0.0
+K0933,Pork,2,0,0.0
+K0933,Poultry,2,0,0.0
+K0933,Rich Fish,2,0,0.0
+K0933,Shellfish,2,0,0.0
+K0933,Snack,2,0,0.0
+K0933,Soft Cheese,2,0,0.0
+K0933,Spicy Food,2,0,0.0
+K0933,Sweet Dessert,2,0,0.0
+K0933,Tomato Dishes,2,0,0.0
+K0933,Vegetarian,2,0,0.0
+K0935,Appetizer,2,0,0.0
+K0935,Beef,2,1,
+K0935,Blue Cheese,2,0,0.0
+K0935,Cured Meat,2,0,0.0
+K0935,Fruit Dessert,2,0,0.0
+K0935,Game Meat,2,1,
+K0935,Grilled/BBQ,2,1,
+K0935,Hard Cheese,2,0,0.0
+K0935,Jeon/Buchim,2,1,
+K0935,Korean Meal,2,0,0.0
+K0935,Lamb,2,0,0.0
+K0935,Lean Fish,2,0,0.0
+K0935,Mushrooms,2,0,0.0
+K0935,Pasta,2,0,0.0
+K0935,Pork,2,0,0.0
+K0935,Poultry,2,0,0.0
+K0935,Rich Fish,2,1,
+K0935,Shellfish,2,0,0.0
+K0935,Snack,2,0,0.0
+K0935,Soft Cheese,2,0,0.0
+K0935,Spicy Food,2,0,0.0
+K0935,Sweet Dessert,2,0,0.0
+K0935,Tomato Dishes,2,0,0.0
+K0935,Vegetarian,2,2,1.0
+K0939,Appetizer,2,0,0.0
+K0939,Beef,2,1,
+K0939,Blue Cheese,2,0,0.0
+K0939,Cured Meat,2,0,0.0
+K0939,Fruit Dessert,2,0,0.0
+K0939,Game Meat,2,0,0.0
+K0939,Grilled/BBQ,2,0,0.0
+K0939,Hard Cheese,2,0,0.0
+K0939,Jeon/Buchim,2,0,0.0
+K0939,Korean Meal,2,0,0.0
+K0939,Lamb,2,0,0.0
+K0939,Lean Fish,2,0,0.0
+K0939,Mushrooms,2,0,0.0
+K0939,Pasta,2,0,0.0
+K0939,Pork,2,1,
+K0939,Poultry,2,0,0.0
+K0939,Rich Fish,2,0,0.0
+K0939,Shellfish,2,1,
+K0939,Snack,2,1,
+K0939,Soft Cheese,2,0,0.0
+K0939,Spicy Food,2,0,0.0
+K0939,Sweet Dessert,2,0,0.0
+K0939,Tomato Dishes,2,0,0.0
+K0939,Vegetarian,2,0,0.0
+K0954,Appetizer,2,1,
+K0954,Beef,2,0,0.0
+K0954,Blue Cheese,2,0,0.0
+K0954,Cured Meat,2,0,0.0
+K0954,Fruit Dessert,2,0,0.0
+K0954,Game Meat,2,0,0.0
+K0954,Grilled/BBQ,2,0,0.0
+K0954,Hard Cheese,2,0,0.0
+K0954,Jeon/Buchim,2,0,0.0
+K0954,Korean Meal,2,0,0.0
+K0954,Lamb,2,0,0.0
+K0954,Lean Fish,2,0,0.0
+K0954,Mushrooms,2,1,
+K0954,Pasta,2,0,0.0
+K0954,Pork,2,1,
+K0954,Poultry,2,0,0.0
+K0954,Rich Fish,2,0,0.0
+K0954,Shellfish,2,1,
+K0954,Snack,2,1,
+K0954,Soft Cheese,2,0,0.0
+K0954,Spicy Food,2,0,0.0
+K0954,Sweet Dessert,2,0,0.0
+K0954,Tomato Dishes,2,0,0.0
+K0954,Vegetarian,2,0,0.0
+K0959,Appetizer,2,0,0.0
+K0959,Beef,2,0,0.0
+K0959,Blue Cheese,2,0,0.0
+K0959,Cured Meat,2,0,0.0
+K0959,Fruit Dessert,2,0,0.0
+K0959,Game Meat,2,0,0.0
+K0959,Grilled/BBQ,2,0,0.0
+K0959,Hard Cheese,2,0,0.0
+K0959,Jeon/Buchim,2,0,0.0
+K0959,Korean Meal,2,1,
+K0959,Lamb,2,0,0.0
+K0959,Lean Fish,2,1,
+K0959,Mushrooms,2,0,0.0
+K0959,Pasta,2,0,0.0
+K0959,Pork,2,0,0.0
+K0959,Poultry,2,0,0.0
+K0959,Rich Fish,2,0,0.0
+K0959,Shellfish,2,1,
+K0959,Snack,2,0,0.0
+K0959,Soft Cheese,2,0,0.0
+K0959,Spicy Food,2,0,0.0
+K0959,Sweet Dessert,2,0,0.0
+K0959,Tomato Dishes,2,0,0.0
+K0959,Vegetarian,2,0,0.0
+K0964,Appetizer,2,0,0.0
+K0964,Beef,2,2,1.0
+K0964,Blue Cheese,2,0,0.0
+K0964,Cured Meat,2,0,0.0
+K0964,Fruit Dessert,2,0,0.0
+K0964,Game Meat,2,0,0.0
+K0964,Grilled/BBQ,2,0,0.0
+K0964,Hard Cheese,2,1,
+K0964,Jeon/Buchim,2,0,0.0
+K0964,Korean Meal,2,0,0.0
+K0964,Lamb,2,0,0.0
+K0964,Lean Fish,2,0,0.0
+K0964,Mushrooms,2,0,0.0
+K0964,Pasta,2,0,0.0
+K0964,Pork,2,1,
+K0964,Poultry,2,1,
+K0964,Rich Fish,2,0,0.0
+K0964,Shellfish,2,0,0.0
+K0964,Snack,2,0,0.0
+K0964,Soft Cheese,2,0,0.0
+K0964,Spicy Food,2,1,
+K0964,Sweet Dessert,2,0,0.0
+K0964,Tomato Dishes,2,0,0.0
+K0964,Vegetarian,2,1,
+K0982,Appetizer,2,0,0.0
+K0982,Beef,2,0,0.0
+K0982,Blue Cheese,2,0,0.0
+K0982,Cured Meat,2,0,0.0
+K0982,Fruit Dessert,2,0,0.0
+K0982,Game Meat,2,0,0.0
+K0982,Grilled/BBQ,2,1,
+K0982,Hard Cheese,2,0,0.0
+K0982,Jeon/Buchim,2,2,1.0
+K0982,Korean Meal,2,0,0.0
+K0982,Lamb,2,0,0.0
+K0982,Lean Fish,2,0,0.0
+K0982,Mushrooms,2,0,0.0
+K0982,Pasta,2,0,0.0
+K0982,Pork,2,0,0.0
+K0982,Poultry,2,1,
+K0982,Rich Fish,2,0,0.0
+K0982,Shellfish,2,1,
+K0982,Snack,2,1,
+K0982,Soft Cheese,2,0,0.0
+K0982,Spicy Food,2,2,1.0
+K0982,Sweet Dessert,2,0,0.0
+K0982,Tomato Dishes,2,0,0.0
+K0982,Vegetarian,2,0,0.0
+K0986,Appetizer,2,0,0.0
+K0986,Beef,2,0,0.0
+K0986,Blue Cheese,2,0,0.0
+K0986,Cured Meat,2,0,0.0
+K0986,Fruit Dessert,2,0,0.0
+K0986,Game Meat,2,0,0.0
+K0986,Grilled/BBQ,2,0,0.0
+K0986,Hard Cheese,2,0,0.0
+K0986,Jeon/Buchim,2,0,0.0
+K0986,Korean Meal,2,0,0.0
+K0986,Lamb,2,0,0.0
+K0986,Lean Fish,2,1,
+K0986,Mushrooms,2,0,0.0
+K0986,Pasta,2,0,0.0
+K0986,Pork,2,1,
+K0986,Poultry,2,0,0.0
+K0986,Rich Fish,2,0,0.0
+K0986,Shellfish,2,1,
+K0986,Snack,2,0,0.0
+K0986,Soft Cheese,2,0,0.0
+K0986,Spicy Food,2,0,0.0
+K0986,Sweet Dessert,2,0,0.0
+K0986,Tomato Dishes,2,0,0.0
+K0986,Vegetarian,2,1,
+K0988,Appetizer,2,0,0.0
+K0988,Beef,2,1,
+K0988,Blue Cheese,2,0,0.0
+K0988,Cured Meat,2,0,0.0
+K0988,Fruit Dessert,2,0,0.0
+K0988,Game Meat,2,0,0.0
+K0988,Grilled/BBQ,2,0,0.0
+K0988,Hard Cheese,2,0,0.0
+K0988,Jeon/Buchim,2,1,
+K0988,Korean Meal,2,0,0.0
+K0988,Lamb,2,0,0.0
+K0988,Lean Fish,2,0,0.0
+K0988,Mushrooms,2,0,0.0
+K0988,Pasta,2,0,0.0
+K0988,Pork,2,1,
+K0988,Poultry,2,0,0.0
+K0988,Rich Fish,2,0,0.0
+K0988,Shellfish,2,0,0.0
+K0988,Snack,2,0,0.0
+K0988,Soft Cheese,2,0,0.0
+K0988,Spicy Food,2,0,0.0
+K0988,Sweet Dessert,2,0,0.0
+K0988,Tomato Dishes,2,0,0.0
+K0988,Vegetarian,2,2,1.0
+K0998,Appetizer,2,0,0.0
+K0998,Beef,2,0,0.0
+K0998,Blue Cheese,2,0,0.0
+K0998,Cured Meat,2,0,0.0
+K0998,Fruit Dessert,2,1,
+K0998,Game Meat,2,0,0.0
+K0998,Grilled/BBQ,2,0,0.0
+K0998,Hard Cheese,2,0,0.0
+K0998,Jeon/Buchim,2,0,0.0
+K0998,Korean Meal,2,0,0.0
+K0998,Lamb,2,0,0.0
+K0998,Lean Fish,2,0,0.0
+K0998,Mushrooms,2,0,0.0
+K0998,Pasta,2,0,0.0
+K0998,Pork,2,0,0.0
+K0998,Poultry,2,1,
+K0998,Rich Fish,2,0,0.0
+K0998,Shellfish,2,0,0.0
+K0998,Snack,2,0,0.0
+K0998,Soft Cheese,2,0,0.0
+K0998,Spicy Food,2,1,
+K0998,Sweet Dessert,2,0,0.0
+K0998,Tomato Dishes,2,0,0.0
+K0998,Vegetarian,2,0,0.0
+K1026,Appetizer,2,0,0.0
+K1026,Beef,2,2,1.0
+K1026,Blue Cheese,2,0,0.0
+K1026,Cured Meat,2,0,0.0
+K1026,Fruit Dessert,2,0,0.0
+K1026,Game Meat,2,0,0.0
+K1026,Grilled/BBQ,2,0,0.0
+K1026,Hard Cheese,2,1,
+K1026,Jeon/Buchim,2,0,0.0
+K1026,Korean Meal,2,0,0.0
+K1026,Lamb,2,0,0.0
+K1026,Lean Fish,2,0,0.0
+K1026,Mushrooms,2,0,0.0
+K1026,Pasta,2,0,0.0
+K1026,Pork,2,2,1.0
+K1026,Poultry,2,0,0.0
+K1026,Rich Fish,2,0,0.0
+K1026,Shellfish,2,2,1.0
+K1026,Snack,2,0,0.0
+K1026,Soft Cheese,2,0,0.0
+K1026,Spicy Food,2,0,0.0
+K1026,Sweet Dessert,2,0,0.0
+K1026,Tomato Dishes,2,0,0.0
+K1026,Vegetarian,2,0,0.0
+K1033,Appetizer,2,0,0.0
+K1033,Beef,2,1,
+K1033,Blue Cheese,2,0,0.0
+K1033,Cured Meat,2,0,0.0
+K1033,Fruit Dessert,2,0,0.0
+K1033,Game Meat,2,0,0.0
+K1033,Grilled/BBQ,2,0,0.0
+K1033,Hard Cheese,2,0,0.0
+K1033,Jeon/Buchim,2,0,0.0
+K1033,Korean Meal,2,0,0.0
+K1033,Lamb,2,0,0.0
+K1033,Lean Fish,2,0,0.0
+K1033,Mushrooms,2,0,0.0
+K1033,Pasta,2,0,0.0
+K1033,Pork,2,1,
+K1033,Poultry,2,0,0.0
+K1033,Rich Fish,2,0,0.0
+K1033,Shellfish,2,0,0.0
+K1033,Snack,2,0,0.0
+K1033,Soft Cheese,2,0,0.0
+K1033,Spicy Food,2,0,0.0
+K1033,Sweet Dessert,2,1,
+K1033,Tomato Dishes,2,0,0.0
+K1033,Vegetarian,2,0,0.0
+K1046,Appetizer,2,0,0.0
+K1046,Beef,2,0,0.0
+K1046,Blue Cheese,2,0,0.0
+K1046,Cured Meat,2,0,0.0
+K1046,Fruit Dessert,2,0,0.0
+K1046,Game Meat,2,0,0.0
+K1046,Grilled/BBQ,2,0,0.0
+K1046,Hard Cheese,2,0,0.0
+K1046,Jeon/Buchim,2,1,
+K1046,Korean Meal,2,0,0.0
+K1046,Lamb,2,0,0.0
+K1046,Lean Fish,2,0,0.0
+K1046,Mushrooms,2,0,0.0
+K1046,Pasta,2,0,0.0
+K1046,Pork,2,0,0.0
+K1046,Poultry,2,1,
+K1046,Rich Fish,2,0,0.0
+K1046,Shellfish,2,0,0.0
+K1046,Snack,2,0,0.0
+K1046,Soft Cheese,2,0,0.0
+K1046,Spicy Food,2,0,0.0
+K1046,Sweet Dessert,2,0,0.0
+K1046,Tomato Dishes,2,0,0.0
+K1046,Vegetarian,2,0,0.0
+K1064,Appetizer,2,0,0.0
+K1064,Beef,2,0,0.0
+K1064,Blue Cheese,2,0,0.0
+K1064,Cured Meat,2,0,0.0
+K1064,Fruit Dessert,2,0,0.0
+K1064,Game Meat,2,0,0.0
+K1064,Grilled/BBQ,2,0,0.0
+K1064,Hard Cheese,2,0,0.0
+K1064,Jeon/Buchim,2,0,0.0
+K1064,Korean Meal,2,0,0.0
+K1064,Lamb,2,0,0.0
+K1064,Lean Fish,2,1,
+K1064,Mushrooms,2,0,0.0
+K1064,Pasta,2,0,0.0
+K1064,Pork,2,1,
+K1064,Poultry,2,0,0.0
+K1064,Rich Fish,2,0,0.0
+K1064,Shellfish,2,2,1.0
+K1064,Snack,2,0,0.0
+K1064,Soft Cheese,2,0,0.0
+K1064,Spicy Food,2,1,
+K1064,Sweet Dessert,2,0,0.0
+K1064,Tomato Dishes,2,0,0.0
+K1064,Vegetarian,2,0,0.0
+K1065,Appetizer,2,1,
+K1065,Beef,2,1,
+K1065,Blue Cheese,2,0,0.0
+K1065,Cured Meat,2,0,0.0
+K1065,Fruit Dessert,2,0,0.0
+K1065,Game Meat,2,0,0.0
+K1065,Grilled/BBQ,2,0,0.0
+K1065,Hard Cheese,2,1,
+K1065,Jeon/Buchim,2,0,0.0
+K1065,Korean Meal,2,0,0.0
+K1065,Lamb,2,0,0.0
+K1065,Lean Fish,2,0,0.0
+K1065,Mushrooms,2,0,0.0
+K1065,Pasta,2,0,0.0
+K1065,Pork,2,1,
+K1065,Poultry,2,1,
+K1065,Rich Fish,2,0,0.0
+K1065,Shellfish,2,0,0.0
+K1065,Snack,2,0,0.0
+K1065,Soft Cheese,2,0,0.0
+K1065,Spicy Food,2,2,1.0
+K1065,Sweet Dessert,2,0,0.0
+K1065,Tomato Dishes,2,0,0.0
+K1065,Vegetarian,2,0,0.0
+K1085,Appetizer,2,0,0.0
+K1085,Beef,2,0,0.0
+K1085,Blue Cheese,2,0,0.0
+K1085,Cured Meat,2,0,0.0
+K1085,Fruit Dessert,2,0,0.0
+K1085,Game Meat,2,0,0.0
+K1085,Grilled/BBQ,2,0,0.0
+K1085,Hard Cheese,2,1,
+K1085,Jeon/Buchim,2,0,0.0
+K1085,Korean Meal,2,0,0.0
+K1085,Lamb,2,0,0.0
+K1085,Lean Fish,2,1,
+K1085,Mushrooms,2,0,0.0
+K1085,Pasta,2,1,
+K1085,Pork,2,0,0.0
+K1085,Poultry,2,0,0.0
+K1085,Rich Fish,2,0,0.0
+K1085,Shellfish,2,2,1.0
+K1085,Snack,2,0,0.0
+K1085,Soft Cheese,2,0,0.0
+K1085,Spicy Food,2,0,0.0
+K1085,Sweet Dessert,2,0,0.0
+K1085,Tomato Dishes,2,1,
+K1085,Vegetarian,2,1,
+K1095,Appetizer,2,0,0.0
+K1095,Beef,2,0,0.0
+K1095,Blue Cheese,2,0,0.0
+K1095,Cured Meat,2,0,0.0
+K1095,Fruit Dessert,2,0,0.0
+K1095,Game Meat,2,0,0.0
+K1095,Grilled/BBQ,2,0,0.0
+K1095,Hard Cheese,2,0,0.0
+K1095,Jeon/Buchim,2,0,0.0
+K1095,Korean Meal,2,0,0.0
+K1095,Lamb,2,0,0.0
+K1095,Lean Fish,2,0,0.0
+K1095,Mushrooms,2,0,0.0
+K1095,Pasta,2,0,0.0
+K1095,Pork,2,0,0.0
+K1095,Poultry,2,1,
+K1095,Rich Fish,2,0,0.0
+K1095,Shellfish,2,0,0.0
+K1095,Snack,2,0,0.0
+K1095,Soft Cheese,2,0,0.0
+K1095,Spicy Food,2,2,1.0
+K1095,Sweet Dessert,2,0,0.0
+K1095,Tomato Dishes,2,0,0.0
+K1095,Vegetarian,2,0,0.0
+K1122,Appetizer,3,0,0.0
+K1122,Beef,3,2,1.0
+K1122,Blue Cheese,3,0,0.0
+K1122,Cured Meat,3,0,0.0
+K1122,Fruit Dessert,3,0,0.0
+K1122,Game Meat,3,0,0.0
+K1122,Grilled/BBQ,3,0,0.0
+K1122,Hard Cheese,3,0,0.0
+K1122,Jeon/Buchim,3,0,0.0
+K1122,Korean Meal,3,0,0.0
+K1122,Lamb,3,0,0.0
+K1122,Lean Fish,3,2,1.0
+K1122,Mushrooms,3,0,0.0
+K1122,Pasta,3,0,0.0
+K1122,Pork,3,1,
+K1122,Poultry,3,0,0.0
+K1122,Rich Fish,3,0,0.0
+K1122,Shellfish,3,1,
+K1122,Snack,3,0,0.0
+K1122,Soft Cheese,3,0,0.0
+K1122,Spicy Food,3,0,0.0
+K1122,Sweet Dessert,3,0,0.0
+K1122,Tomato Dishes,3,0,0.0
+K1122,Vegetarian,3,1,
+K1126,Appetizer,2,0,0.0
+K1126,Beef,2,0,0.0
+K1126,Blue Cheese,2,0,0.0
+K1126,Cured Meat,2,0,0.0
+K1126,Fruit Dessert,2,0,0.0
+K1126,Game Meat,2,0,0.0
+K1126,Grilled/BBQ,2,0,0.0
+K1126,Hard Cheese,2,0,0.0
+K1126,Jeon/Buchim,2,1,
+K1126,Korean Meal,2,1,
+K1126,Lamb,2,0,0.0
+K1126,Lean Fish,2,0,0.0
+K1126,Mushrooms,2,0,0.0
+K1126,Pasta,2,0,0.0
+K1126,Pork,2,1,
+K1126,Poultry,2,0,0.0
+K1126,Rich Fish,2,0,0.0
+K1126,Shellfish,2,1,
+K1126,Snack,2,0,0.0
+K1126,Soft Cheese,2,0,0.0
+K1126,Spicy Food,2,0,0.0
+K1126,Sweet Dessert,2,0,0.0
+K1126,Tomato Dishes,2,0,0.0
+K1126,Vegetarian,2,1,
+K1127,Appetizer,2,0,0.0
+K1127,Beef,2,0,0.0
+K1127,Blue Cheese,2,0,0.0
+K1127,Cured Meat,2,0,0.0
+K1127,Fruit Dessert,2,0,0.0
+K1127,Game Meat,2,0,0.0
+K1127,Grilled/BBQ,2,1,
+K1127,Hard Cheese,2,0,0.0
+K1127,Jeon/Buchim,2,0,0.0
+K1127,Korean Meal,2,0,0.0
+K1127,Lamb,2,0,0.0
+K1127,Lean Fish,2,0,0.0
+K1127,Mushrooms,2,1,
+K1127,Pasta,2,0,0.0
+K1127,Pork,2,1,
+K1127,Poultry,2,0,0.0
+K1127,Rich Fish,2,0,0.0
+K1127,Shellfish,2,0,0.0
+K1127,Snack,2,0,0.0
+K1127,Soft Cheese,2,0,0.0
+K1127,Spicy Food,2,1,
+K1127,Sweet Dessert,2,0,0.0
+K1127,Tomato Dishes,2,0,0.0
+K1127,Vegetarian,2,0,0.0
+K1135,Appetizer,2,0,0.0
+K1135,Beef,2,1,
+K1135,Blue Cheese,2,0,0.0
+K1135,Cured Meat,2,0,0.0
+K1135,Fruit Dessert,2,0,0.0
+K1135,Game Meat,2,0,0.0
+K1135,Grilled/BBQ,2,1,
+K1135,Hard Cheese,2,0,0.0
+K1135,Jeon/Buchim,2,0,0.0
+K1135,Korean Meal,2,1,
+K1135,Lamb,2,0,0.0
+K1135,Lean Fish,2,0,0.0
+K1135,Mushrooms,2,0,0.0
+K1135,Pasta,2,0,0.0
+K1135,Pork,2,0,0.0
+K1135,Poultry,2,1,
+K1135,Rich Fish,2,0,0.0
+K1135,Shellfish,2,0,0.0
+K1135,Snack,2,0,0.0
+K1135,Soft Cheese,2,0,0.0
+K1135,Spicy Food,2,1,
+K1135,Sweet Dessert,2,0,0.0
+K1135,Tomato Dishes,2,0,0.0
+K1135,Vegetarian,2,0,0.0
+K1201,Appetizer,2,0,0.0
+K1201,Beef,2,2,1.0
+K1201,Blue Cheese,2,0,0.0
+K1201,Cured Meat,2,0,0.0
+K1201,Fruit Dessert,2,0,0.0
+K1201,Game Meat,2,0,0.0
+K1201,Grilled/BBQ,2,0,0.0
+K1201,Hard Cheese,2,0,0.0
+K1201,Jeon/Buchim,2,0,0.0
+K1201,Korean Meal,2,0,0.0
+K1201,Lamb,2,0,0.0
+K1201,Lean Fish,2,0,0.0
+K1201,Mushrooms,2,0,0.0
+K1201,Pasta,2,0,0.0
+K1201,Pork,2,0,0.0
+K1201,Poultry,2,0,0.0
+K1201,Rich Fish,2,0,0.0
+K1201,Shellfish,2,0,0.0
+K1201,Snack,2,0,0.0
+K1201,Soft Cheese,2,0,0.0
+K1201,Spicy Food,2,0,0.0
+K1201,Sweet Dessert,2,0,0.0
+K1201,Tomato Dishes,2,0,0.0
+K1201,Vegetarian,2,0,0.0
+K1211,Appetizer,2,0,0.0
+K1211,Beef,2,1,
+K1211,Blue Cheese,2,0,0.0
+K1211,Cured Meat,2,0,0.0
+K1211,Fruit Dessert,2,0,0.0
+K1211,Game Meat,2,0,0.0
+K1211,Grilled/BBQ,2,1,
+K1211,Hard Cheese,2,1,
+K1211,Jeon/Buchim,2,0,0.0
+K1211,Korean Meal,2,0,0.0
+K1211,Lamb,2,0,0.0
+K1211,Lean Fish,2,1,
+K1211,Mushrooms,2,1,
+K1211,Pasta,2,1,
+K1211,Pork,2,0,0.0
+K1211,Poultry,2,0,0.0
+K1211,Rich Fish,2,1,
+K1211,Shellfish,2,1,
+K1211,Snack,2,0,0.0
+K1211,Soft Cheese,2,1,
+K1211,Spicy Food,2,0,0.0
+K1211,Sweet Dessert,2,0,0.0
+K1211,Tomato Dishes,2,0,0.0
+K1211,Vegetarian,2,0,0.0
+K1242,Appetizer,3,0,0.0
+K1242,Beef,3,0,0.0
+K1242,Blue Cheese,3,0,0.0
+K1242,Cured Meat,3,0,0.0
+K1242,Fruit Dessert,3,1,
+K1242,Game Meat,3,0,0.0
+K1242,Grilled/BBQ,3,0,0.0
+K1242,Hard Cheese,3,1,
+K1242,Jeon/Buchim,3,0,0.0
+K1242,Korean Meal,3,0,0.0
+K1242,Lamb,3,0,0.0
+K1242,Lean Fish,3,2,1.0
+K1242,Mushrooms,3,0,0.0
+K1242,Pasta,3,0,0.0
+K1242,Pork,3,0,0.0
+K1242,Poultry,3,0,0.0
+K1242,Rich Fish,3,0,0.0
+K1242,Shellfish,3,0,0.0
+K1242,Snack,3,0,0.0
+K1242,Soft Cheese,3,0,0.0
+K1242,Spicy Food,3,0,0.0
+K1242,Sweet Dessert,3,1,
+K1242,Tomato Dishes,3,0,0.0
+K1242,Vegetarian,3,0,0.0
+K1246,Appetizer,2,0,0.0
+K1246,Beef,2,1,
+K1246,Blue Cheese,2,0,0.0
+K1246,Cured Meat,2,1,
+K1246,Fruit Dessert,2,1,
+K1246,Game Meat,2,0,0.0
+K1246,Grilled/BBQ,2,0,0.0
+K1246,Hard Cheese,2,0,0.0
+K1246,Jeon/Buchim,2,0,0.0
+K1246,Korean Meal,2,0,0.0
+K1246,Lamb,2,0,0.0
+K1246,Lean Fish,2,0,0.0
+K1246,Mushrooms,2,0,0.0
+K1246,Pasta,2,0,0.0
+K1246,Pork,2,0,0.0
+K1246,Poultry,2,0,0.0
+K1246,Rich Fish,2,1,
+K1246,Shellfish,2,0,0.0
+K1246,Snack,2,0,0.0
+K1246,Soft Cheese,2,0,0.0
+K1246,Spicy Food,2,0,0.0
+K1246,Sweet Dessert,2,0,0.0
+K1246,Tomato Dishes,2,0,0.0
+K1246,Vegetarian,2,0,0.0
+S0081,Appetizer,2,1,
+S0081,Beef,2,0,0.0
+S0081,Blue Cheese,2,0,0.0
+S0081,Cured Meat,2,1,
+S0081,Fruit Dessert,2,0,0.0
+S0081,Game Meat,2,0,0.0
+S0081,Grilled/BBQ,2,1,
+S0081,Hard Cheese,2,0,0.0
+S0081,Jeon/Buchim,2,0,0.0
+S0081,Korean Meal,2,0,0.0
+S0081,Lamb,2,0,0.0
+S0081,Lean Fish,2,0,0.0
+S0081,Mushrooms,2,0,0.0
+S0081,Pasta,2,0,0.0
+S0081,Pork,2,0,0.0
+S0081,Poultry,2,1,
+S0081,Rich Fish,2,0,0.0
+S0081,Shellfish,2,0,0.0
+S0081,Snack,2,1,
+S0081,Soft Cheese,2,0,0.0
+S0081,Spicy Food,2,0,0.0
+S0081,Sweet Dessert,2,0,0.0
+S0081,Tomato Dishes,2,0,0.0
+S0081,Vegetarian,2,0,0.0
+S0113,Appetizer,2,0,0.0
+S0113,Beef,2,1,
+S0113,Blue Cheese,2,0,0.0
+S0113,Cured Meat,2,0,0.0
+S0113,Fruit Dessert,2,1,
+S0113,Game Meat,2,0,0.0
+S0113,Grilled/BBQ,2,0,0.0
+S0113,Hard Cheese,2,2,1.0
+S0113,Jeon/Buchim,2,0,0.0
+S0113,Korean Meal,2,0,0.0
+S0113,Lamb,2,0,0.0
+S0113,Lean Fish,2,1,
+S0113,Mushrooms,2,0,0.0
+S0113,Pasta,2,0,0.0
+S0113,Pork,2,1,
+S0113,Poultry,2,0,0.0
+S0113,Rich Fish,2,1,
+S0113,Shellfish,2,0,0.0
+S0113,Snack,2,0,0.0
+S0113,Soft Cheese,2,1,
+S0113,Spicy Food,2,0,0.0
+S0113,Sweet Dessert,2,0,0.0
+S0113,Tomato Dishes,2,0,0.0
+S0113,Vegetarian,2,0,0.0
+S0141,Appetizer,2,0,0.0
+S0141,Beef,2,0,0.0
+S0141,Blue Cheese,2,0,0.0
+S0141,Cured Meat,2,0,0.0
+S0141,Fruit Dessert,2,0,0.0
+S0141,Game Meat,2,0,0.0
+S0141,Grilled/BBQ,2,0,0.0
+S0141,Hard Cheese,2,0,0.0
+S0141,Jeon/Buchim,2,1,
+S0141,Korean Meal,2,0,0.0
+S0141,Lamb,2,0,0.0
+S0141,Lean Fish,2,0,0.0
+S0141,Mushrooms,2,0,0.0
+S0141,Pasta,2,0,0.0
+S0141,Pork,2,0,0.0
+S0141,Poultry,2,1,
+S0141,Rich Fish,2,0,0.0
+S0141,Shellfish,2,1,
+S0141,Snack,2,0,0.0
+S0141,Soft Cheese,2,0,0.0
+S0141,Spicy Food,2,1,
+S0141,Sweet Dessert,2,0,0.0
+S0141,Tomato Dishes,2,0,0.0
+S0141,Vegetarian,2,1,
+S0202,Appetizer,2,0,0.0
+S0202,Beef,2,0,0.0
+S0202,Blue Cheese,2,0,0.0
+S0202,Cured Meat,2,0,0.0
+S0202,Fruit Dessert,2,0,0.0
+S0202,Game Meat,2,0,0.0
+S0202,Grilled/BBQ,2,1,
+S0202,Hard Cheese,2,0,0.0
+S0202,Jeon/Buchim,2,0,0.0
+S0202,Korean Meal,2,1,
+S0202,Lamb,2,0,0.0
+S0202,Lean Fish,2,0,0.0
+S0202,Mushrooms,2,0,0.0
+S0202,Pasta,2,0,0.0
+S0202,Pork,2,1,
+S0202,Poultry,2,1,
+S0202,Rich Fish,2,0,0.0
+S0202,Shellfish,2,0,0.0
+S0202,Snack,2,0,0.0
+S0202,Soft Cheese,2,0,0.0
+S0202,Spicy Food,2,1,
+S0202,Sweet Dessert,2,0,0.0
+S0202,Tomato Dishes,2,0,0.0
+S0202,Vegetarian,2,0,0.0
+S0327,Appetizer,2,0,0.0
+S0327,Beef,2,0,0.0
+S0327,Blue Cheese,2,0,0.0
+S0327,Cured Meat,2,0,0.0
+S0327,Fruit Dessert,2,0,0.0
+S0327,Game Meat,2,0,0.0
+S0327,Grilled/BBQ,2,0,0.0
+S0327,Hard Cheese,2,1,
+S0327,Jeon/Buchim,2,0,0.0
+S0327,Korean Meal,2,0,0.0
+S0327,Lamb,2,0,0.0
+S0327,Lean Fish,2,1,
+S0327,Mushrooms,2,0,0.0
+S0327,Pasta,2,0,0.0
+S0327,Pork,2,2,1.0
+S0327,Poultry,2,0,0.0
+S0327,Rich Fish,2,0,0.0
+S0327,Shellfish,2,1,
+S0327,Snack,2,0,0.0
+S0327,Soft Cheese,2,0,0.0
+S0327,Spicy Food,2,0,0.0
+S0327,Sweet Dessert,2,0,0.0
+S0327,Tomato Dishes,2,0,0.0
+S0327,Vegetarian,2,0,0.0
+S0340,Appetizer,2,0,0.0
+S0340,Beef,2,0,0.0
+S0340,Blue Cheese,2,0,0.0
+S0340,Cured Meat,2,0,0.0
+S0340,Fruit Dessert,2,0,0.0
+S0340,Game Meat,2,0,0.0
+S0340,Grilled/BBQ,2,1,
+S0340,Hard Cheese,2,0,0.0
+S0340,Jeon/Buchim,2,0,0.0
+S0340,Korean Meal,2,0,0.0
+S0340,Lamb,2,0,0.0
+S0340,Lean Fish,2,0,0.0
+S0340,Mushrooms,2,0,0.0
+S0340,Pasta,2,0,0.0
+S0340,Pork,2,1,
+S0340,Poultry,2,2,1.0
+S0340,Rich Fish,2,2,1.0
+S0340,Shellfish,2,0,0.0
+S0340,Snack,2,0,0.0
+S0340,Soft Cheese,2,0,0.0
+S0340,Spicy Food,2,0,0.0
+S0340,Sweet Dessert,2,0,0.0
+S0340,Tomato Dishes,2,0,0.0
+S0340,Vegetarian,2,0,0.0
+S1051,Appetizer,2,0,0.0
+S1051,Beef,2,1,
+S1051,Blue Cheese,2,0,0.0
+S1051,Cured Meat,2,0,0.0
+S1051,Fruit Dessert,2,0,0.0
+S1051,Game Meat,2,0,0.0
+S1051,Grilled/BBQ,2,0,0.0
+S1051,Hard Cheese,2,0,0.0
+S1051,Jeon/Buchim,2,0,0.0
+S1051,Korean Meal,2,0,0.0
+S1051,Lamb,2,0,0.0
+S1051,Lean Fish,2,1,
+S1051,Mushrooms,2,0,0.0
+S1051,Pasta,2,0,0.0
+S1051,Pork,2,0,0.0
+S1051,Poultry,2,1,
+S1051,Rich Fish,2,0,0.0
+S1051,Shellfish,2,0,0.0
+S1051,Snack,2,0,0.0
+S1051,Soft Cheese,2,0,0.0
+S1051,Spicy Food,2,0,0.0
+S1051,Sweet Dessert,2,0,0.0
+S1051,Tomato Dishes,2,0,0.0
+S1051,Vegetarian,2,0,0.0
+S1112,Appetizer,2,0,0.0
+S1112,Beef,2,1,
+S1112,Blue Cheese,2,0,0.0
+S1112,Cured Meat,2,0,0.0
+S1112,Fruit Dessert,2,1,
+S1112,Game Meat,2,0,0.0
+S1112,Grilled/BBQ,2,0,0.0
+S1112,Hard Cheese,2,0,0.0
+S1112,Jeon/Buchim,2,0,0.0
+S1112,Korean Meal,2,0,0.0
+S1112,Lamb,2,0,0.0
+S1112,Lean Fish,2,1,
+S1112,Mushrooms,2,0,0.0
+S1112,Pasta,2,0,0.0
+S1112,Pork,2,1,
+S1112,Poultry,2,0,0.0
+S1112,Rich Fish,2,0,0.0
+S1112,Shellfish,2,0,0.0
+S1112,Snack,2,0,0.0
+S1112,Soft Cheese,2,0,0.0
+S1112,Spicy Food,2,0,0.0
+S1112,Sweet Dessert,2,0,0.0
+S1112,Tomato Dishes,2,0,0.0
+S1112,Vegetarian,2,2,1.0
+S1196,Appetizer,2,0,0.0
+S1196,Beef,2,2,1.0
+S1196,Blue Cheese,2,0,0.0
+S1196,Cured Meat,2,0,0.0
+S1196,Fruit Dessert,2,0,0.0
+S1196,Game Meat,2,0,0.0
+S1196,Grilled/BBQ,2,0,0.0
+S1196,Hard Cheese,2,0,0.0
+S1196,Jeon/Buchim,2,0,0.0
+S1196,Korean Meal,2,0,0.0
+S1196,Lamb,2,0,0.0
+S1196,Lean Fish,2,1,
+S1196,Mushrooms,2,0,0.0
+S1196,Pasta,2,0,0.0
+S1196,Pork,2,1,
+S1196,Poultry,2,1,
+S1196,Rich Fish,2,0,0.0
+S1196,Shellfish,2,0,0.0
+S1196,Snack,2,0,0.0
+S1196,Soft Cheese,2,0,0.0
+S1196,Spicy Food,2,0,0.0
+S1196,Sweet Dessert,2,0,0.0
+S1196,Tomato Dishes,2,0,0.0
+S1196,Vegetarian,2,1,
+S1236,Appetizer,2,0,0.0
+S1236,Beef,2,1,
+S1236,Blue Cheese,2,0,0.0
+S1236,Cured Meat,2,0,0.0
+S1236,Fruit Dessert,2,0,0.0
+S1236,Game Meat,2,0,0.0
+S1236,Grilled/BBQ,2,0,0.0
+S1236,Hard Cheese,2,1,
+S1236,Jeon/Buchim,2,0,0.0
+S1236,Korean Meal,2,0,0.0
+S1236,Lamb,2,0,0.0
+S1236,Lean Fish,2,1,
+S1236,Mushrooms,2,0,0.0
+S1236,Pasta,2,0,0.0
+S1236,Pork,2,0,0.0
+S1236,Poultry,2,0,0.0
+S1236,Rich Fish,2,1,
+S1236,Shellfish,2,2,1.0
+S1236,Snack,2,1,
+S1236,Soft Cheese,2,0,0.0
+S1236,Spicy Food,2,0,0.0
+S1236,Sweet Dessert,2,0,0.0
+S1236,Tomato Dishes,2,0,0.0
+S1236,Vegetarian,2,0,0.0
+S1250,Appetizer,2,0,0.0
+S1250,Beef,2,2,1.0
+S1250,Blue Cheese,2,0,0.0
+S1250,Cured Meat,2,0,0.0
+S1250,Fruit Dessert,2,0,0.0
+S1250,Game Meat,2,0,0.0
+S1250,Grilled/BBQ,2,0,0.0
+S1250,Hard Cheese,2,0,0.0
+S1250,Jeon/Buchim,2,1,
+S1250,Korean Meal,2,0,0.0
+S1250,Lamb,2,0,0.0
+S1250,Lean Fish,2,1,
+S1250,Mushrooms,2,0,0.0
+S1250,Pasta,2,0,0.0
+S1250,Pork,2,0,0.0
+S1250,Poultry,2,1,
+S1250,Rich Fish,2,0,0.0
+S1250,Shellfish,2,0,0.0
+S1250,Snack,2,0,0.0
+S1250,Soft Cheese,2,0,0.0
+S1250,Spicy Food,2,0,0.0
+S1250,Sweet Dessert,2,0,0.0
+S1250,Tomato Dishes,2,0,0.0
+S1250,Vegetarian,2,0,0.0
+S1326,Appetizer,2,0,0.0
+S1326,Beef,2,0,0.0
+S1326,Blue Cheese,2,0,0.0
+S1326,Cured Meat,2,0,0.0
+S1326,Fruit Dessert,2,0,0.0
+S1326,Game Meat,2,0,0.0
+S1326,Grilled/BBQ,2,0,0.0
+S1326,Hard Cheese,2,0,0.0
+S1326,Jeon/Buchim,2,0,0.0
+S1326,Korean Meal,2,0,0.0
+S1326,Lamb,2,0,0.0
+S1326,Lean Fish,2,1,
+S1326,Mushrooms,2,0,0.0
+S1326,Pasta,2,0,0.0
+S1326,Pork,2,0,0.0
+S1326,Poultry,2,0,0.0
+S1326,Rich Fish,2,0,0.0
+S1326,Shellfish,2,1,
+S1326,Snack,2,0,0.0
+S1326,Soft Cheese,2,0,0.0
+S1326,Spicy Food,2,1,
+S1326,Sweet Dessert,2,0,0.0
+S1326,Tomato Dishes,2,0,0.0
+S1326,Vegetarian,2,0,0.0
+S1415,Appetizer,2,0,0.0
+S1415,Beef,2,1,
+S1415,Blue Cheese,2,0,0.0
+S1415,Cured Meat,2,0,0.0
+S1415,Fruit Dessert,2,0,0.0
+S1415,Game Meat,2,1,
+S1415,Grilled/BBQ,2,0,0.0
+S1415,Hard Cheese,2,0,0.0
+S1415,Jeon/Buchim,2,0,0.0
+S1415,Korean Meal,2,0,0.0
+S1415,Lamb,2,0,0.0
+S1415,Lean Fish,2,0,0.0
+S1415,Mushrooms,2,0,0.0
+S1415,Pasta,2,1,
+S1415,Pork,2,1,
+S1415,Poultry,2,0,0.0
+S1415,Rich Fish,2,0,0.0
+S1415,Shellfish,2,1,
+S1415,Snack,2,0,0.0
+S1415,Soft Cheese,2,0,0.0
+S1415,Spicy Food,2,0,0.0
+S1415,Sweet Dessert,2,0,0.0
+S1415,Tomato Dishes,2,0,0.0
+S1415,Vegetarian,2,0,0.0
+S1431,Appetizer,2,0,0.0
+S1431,Beef,2,0,0.0
+S1431,Blue Cheese,2,0,0.0
+S1431,Cured Meat,2,0,0.0
+S1431,Fruit Dessert,2,0,0.0
+S1431,Game Meat,2,0,0.0
+S1431,Grilled/BBQ,2,0,0.0
+S1431,Hard Cheese,2,1,
+S1431,Jeon/Buchim,2,0,0.0
+S1431,Korean Meal,2,0,0.0
+S1431,Lamb,2,0,0.0
+S1431,Lean Fish,2,0,0.0
+S1431,Mushrooms,2,0,0.0
+S1431,Pasta,2,1,
+S1431,Pork,2,0,0.0
+S1431,Poultry,2,0,0.0
+S1431,Rich Fish,2,0,0.0
+S1431,Shellfish,2,0,0.0
+S1431,Snack,2,0,0.0
+S1431,Soft Cheese,2,1,
+S1431,Spicy Food,2,0,0.0
+S1431,Sweet Dessert,2,1,
+S1431,Tomato Dishes,2,0,0.0
+S1431,Vegetarian,2,0,0.0
+S1463,Appetizer,2,0,0.0
+S1463,Beef,2,0,0.0
+S1463,Blue Cheese,2,0,0.0
+S1463,Cured Meat,2,0,0.0
+S1463,Fruit Dessert,2,0,0.0
+S1463,Game Meat,2,0,0.0
+S1463,Grilled/BBQ,2,2,1.0
+S1463,Hard Cheese,2,0,0.0
+S1463,Jeon/Buchim,2,0,0.0
+S1463,Korean Meal,2,0,0.0
+S1463,Lamb,2,0,0.0
+S1463,Lean Fish,2,2,1.0
+S1463,Mushrooms,2,0,0.0
+S1463,Pasta,2,0,0.0
+S1463,Pork,2,0,0.0
+S1463,Poultry,2,0,0.0
+S1463,Rich Fish,2,1,
+S1463,Shellfish,2,0,0.0
+S1463,Snack,2,0,0.0
+S1463,Soft Cheese,2,0,0.0
+S1463,Spicy Food,2,0,0.0
+S1463,Sweet Dessert,2,0,0.0
+S1463,Tomato Dishes,2,0,0.0
+S1463,Vegetarian,2,1,
+S1493,Appetizer,2,0,0.0
+S1493,Beef,2,0,0.0
+S1493,Blue Cheese,2,1,
+S1493,Cured Meat,2,0,0.0
+S1493,Fruit Dessert,2,0,0.0
+S1493,Game Meat,2,0,0.0
+S1493,Grilled/BBQ,2,0,0.0
+S1493,Hard Cheese,2,1,
+S1493,Jeon/Buchim,2,0,0.0
+S1493,Korean Meal,2,0,0.0
+S1493,Lamb,2,0,0.0
+S1493,Lean Fish,2,0,0.0
+S1493,Mushrooms,2,0,0.0
+S1493,Pasta,2,0,0.0
+S1493,Pork,2,0,0.0
+S1493,Poultry,2,0,0.0
+S1493,Rich Fish,2,0,0.0
+S1493,Shellfish,2,0,0.0
+S1493,Snack,2,0,0.0
+S1493,Soft Cheese,2,0,0.0
+S1493,Spicy Food,2,1,
+S1493,Sweet Dessert,2,2,1.0
+S1493,Tomato Dishes,2,0,0.0
+S1493,Vegetarian,2,0,0.0
+S1556,Appetizer,2,0,0.0
+S1556,Beef,2,1,
+S1556,Blue Cheese,2,0,0.0
+S1556,Cured Meat,2,0,0.0
+S1556,Fruit Dessert,2,0,0.0
+S1556,Game Meat,2,0,0.0
+S1556,Grilled/BBQ,2,2,1.0
+S1556,Hard Cheese,2,0,0.0
+S1556,Jeon/Buchim,2,0,0.0
+S1556,Korean Meal,2,0,0.0
+S1556,Lamb,2,0,0.0
+S1556,Lean Fish,2,0,0.0
+S1556,Mushrooms,2,0,0.0
+S1556,Pasta,2,0,0.0
+S1556,Pork,2,1,
+S1556,Poultry,2,1,
+S1556,Rich Fish,2,2,1.0
+S1556,Shellfish,2,0,0.0
+S1556,Snack,2,0,0.0
+S1556,Soft Cheese,2,0,0.0
+S1556,Spicy Food,2,0,0.0
+S1556,Sweet Dessert,2,0,0.0
+S1556,Tomato Dishes,2,0,0.0
+S1556,Vegetarian,2,0,0.0

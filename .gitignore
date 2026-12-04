@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.claude/
+*.zip
+data_v2/
+external/*/raw/
+external/dailyshot/raw_reviews/
+data_pairing/liquor_food_pairs_all.csv
+models/oof.csv
+bottletab_ml_submission/

@@ -1,0 +1,2026 @@
+﻿liquor_id,food_category,label
+BS01,Beef,0
+BS01,Lamb,0
+BS01,Veal,0
+BS01,Game Meat,0
+BS01,Pork,0
+BS01,Poultry,0
+BS01,Cured Meat,0
+BS01,Shellfish,0
+BS01,Rich Fish,0
+BS01,Lean Fish,0
+BS01,Spicy Food,0
+BS01,Pasta,0
+BS01,Tomato Dishes,1
+BS01,Mushrooms,0
+BS01,Vegetarian,0
+BS01,Appetizer,1
+BS01,Snack,0
+BS01,Hard Cheese,0
+BS01,Maturated Cheese,0
+BS01,Soft Cheese,1
+BS01,Goat Cheese,0
+BS01,Blue Cheese,0
+BS01,Sweet Dessert,1
+BS01,Fruit Dessert,1
+BS01,Grilled/BBQ,0
+BS01,Jeon/Buchim,0
+BS01,Korean Meal,0
+BS02,Beef,1
+BS02,Lamb,0
+BS02,Veal,0
+BS02,Game Meat,0
+BS02,Pork,0
+BS02,Poultry,0
+BS02,Cured Meat,0
+BS02,Shellfish,0
+BS02,Rich Fish,0
+BS02,Lean Fish,0
+BS02,Spicy Food,0
+BS02,Pasta,0
+BS02,Tomato Dishes,0
+BS02,Mushrooms,0
+BS02,Vegetarian,0
+BS02,Appetizer,0
+BS02,Snack,0
+BS02,Hard Cheese,0
+BS02,Maturated Cheese,0
+BS02,Soft Cheese,0
+BS02,Goat Cheese,1
+BS02,Blue Cheese,0
+BS02,Sweet Dessert,1
+BS02,Fruit Dessert,0
+BS02,Grilled/BBQ,1
+BS02,Jeon/Buchim,0
+BS02,Korean Meal,0
+BS03,Beef,0
+BS03,Lamb,0
+BS03,Veal,0
+BS03,Game Meat,0
+BS03,Pork,0
+BS03,Poultry,0
+BS03,Cured Meat,0
+BS03,Shellfish,0
+BS03,Rich Fish,1
+BS03,Lean Fish,0
+BS03,Spicy Food,0
+BS03,Pasta,0
+BS03,Tomato Dishes,0
+BS03,Mushrooms,0
+BS03,Vegetarian,0
+BS03,Appetizer,0
+BS03,Snack,0
+BS03,Hard Cheese,1
+BS03,Maturated Cheese,0
+BS03,Soft Cheese,0
+BS03,Goat Cheese,0
+BS03,Blue Cheese,0
+BS03,Sweet Dessert,0
+BS03,Fruit Dessert,1
+BS03,Grilled/BBQ,1
+BS03,Jeon/Buchim,0
+BS03,Korean Meal,0
+BS04,Beef,0
+BS04,Lamb,0
+BS04,Veal,0
+BS04,Game Meat,0
+BS04,Pork,0
+BS04,Poultry,1
+BS04,Cured Meat,0
+BS04,Shellfish,0
+BS04,Rich Fish,0
+BS04,Lean Fish,0
+BS04,Spicy Food,0
+BS04,Pasta,0
+BS04,Tomato Dishes,0
+BS04,Mushrooms,0
+BS04,Vegetarian,0
+BS04,Appetizer,0
+BS04,Snack,0
+BS04,Hard Cheese,1
+BS04,Maturated Cheese,0
+BS04,Soft Cheese,0
+BS04,Goat Cheese,0
+BS04,Blue Cheese,0
+BS04,Sweet Dessert,0
+BS04,Fruit Dessert,1
+BS04,Grilled/BBQ,0
+BS04,Jeon/Buchim,0
+BS04,Korean Meal,0
+BS05,Beef,0
+BS05,Lamb,0
+BS05,Veal,0
+BS05,Game Meat,0
+BS05,Pork,0
+BS05,Poultry,1
+BS05,Cured Meat,0
+BS05,Shellfish,0
+BS05,Rich Fish,0
+BS05,Lean Fish,0
+BS05,Spicy Food,0
+BS05,Pasta,0
+BS05,Tomato Dishes,0
+BS05,Mushrooms,0
+BS05,Vegetarian,0
+BS05,Appetizer,0
+BS05,Snack,0
+BS05,Hard Cheese,0
+BS05,Maturated Cheese,0
+BS05,Soft Cheese,1
+BS05,Goat Cheese,0
+BS05,Blue Cheese,0
+BS05,Sweet Dessert,1
+BS05,Fruit Dessert,0
+BS05,Grilled/BBQ,0
+BS05,Jeon/Buchim,0
+BS05,Korean Meal,0
+BS06,Beef,0
+BS06,Lamb,0
+BS06,Veal,0
+BS06,Game Meat,0
+BS06,Pork,0
+BS06,Poultry,0
+BS06,Cured Meat,1
+BS06,Shellfish,0
+BS06,Rich Fish,0
+BS06,Lean Fish,0
+BS06,Spicy Food,0
+BS06,Pasta,0
+BS06,Tomato Dishes,0
+BS06,Mushrooms,0
+BS06,Vegetarian,0
+BS06,Appetizer,0
+BS06,Snack,0
+BS06,Hard Cheese,0
+BS06,Maturated Cheese,0
+BS06,Soft Cheese,1
+BS06,Goat Cheese,0
+BS06,Blue Cheese,0
+BS06,Sweet Dessert,1
+BS06,Fruit Dessert,1
+BS06,Grilled/BBQ,0
+BS06,Jeon/Buchim,0
+BS06,Korean Meal,0
+BS07,Beef,0
+BS07,Lamb,0
+BS07,Veal,0
+BS07,Game Meat,0
+BS07,Pork,0
+BS07,Poultry,0
+BS07,Cured Meat,1
+BS07,Shellfish,0
+BS07,Rich Fish,0
+BS07,Lean Fish,0
+BS07,Spicy Food,0
+BS07,Pasta,0
+BS07,Tomato Dishes,0
+BS07,Mushrooms,0
+BS07,Vegetarian,0
+BS07,Appetizer,0
+BS07,Snack,0
+BS07,Hard Cheese,1
+BS07,Maturated Cheese,0
+BS07,Soft Cheese,0
+BS07,Goat Cheese,0
+BS07,Blue Cheese,0
+BS07,Sweet Dessert,1
+BS07,Fruit Dessert,0
+BS07,Grilled/BBQ,0
+BS07,Jeon/Buchim,0
+BS07,Korean Meal,0
+BS08,Beef,0
+BS08,Lamb,0
+BS08,Veal,0
+BS08,Game Meat,0
+BS08,Pork,0
+BS08,Poultry,0
+BS08,Cured Meat,0
+BS08,Shellfish,0
+BS08,Rich Fish,0
+BS08,Lean Fish,0
+BS08,Spicy Food,0
+BS08,Pasta,0
+BS08,Tomato Dishes,0
+BS08,Mushrooms,0
+BS08,Vegetarian,0
+BS08,Appetizer,0
+BS08,Snack,0
+BS08,Hard Cheese,1
+BS08,Maturated Cheese,0
+BS08,Soft Cheese,0
+BS08,Goat Cheese,0
+BS08,Blue Cheese,0
+BS08,Sweet Dessert,1
+BS08,Fruit Dessert,0
+BS08,Grilled/BBQ,1
+BS08,Jeon/Buchim,0
+BS08,Korean Meal,0
+BS09,Beef,0
+BS09,Lamb,0
+BS09,Veal,0
+BS09,Game Meat,1
+BS09,Pork,0
+BS09,Poultry,0
+BS09,Cured Meat,0
+BS09,Shellfish,0
+BS09,Rich Fish,0
+BS09,Lean Fish,0
+BS09,Spicy Food,0
+BS09,Pasta,0
+BS09,Tomato Dishes,0
+BS09,Mushrooms,0
+BS09,Vegetarian,0
+BS09,Appetizer,0
+BS09,Snack,0
+BS09,Hard Cheese,0
+BS09,Maturated Cheese,1
+BS09,Soft Cheese,0
+BS09,Goat Cheese,0
+BS09,Blue Cheese,0
+BS09,Sweet Dessert,1
+BS09,Fruit Dessert,1
+BS09,Grilled/BBQ,0
+BS09,Jeon/Buchim,0
+BS09,Korean Meal,0
+BS10,Beef,0
+BS10,Lamb,0
+BS10,Veal,0
+BS10,Game Meat,0
+BS10,Pork,0
+BS10,Poultry,0
+BS10,Cured Meat,1
+BS10,Shellfish,1
+BS10,Rich Fish,0
+BS10,Lean Fish,0
+BS10,Spicy Food,0
+BS10,Pasta,0
+BS10,Tomato Dishes,0
+BS10,Mushrooms,0
+BS10,Vegetarian,0
+BS10,Appetizer,0
+BS10,Snack,0
+BS10,Hard Cheese,1
+BS10,Maturated Cheese,0
+BS10,Soft Cheese,0
+BS10,Goat Cheese,0
+BS10,Blue Cheese,0
+BS10,Sweet Dessert,1
+BS10,Fruit Dessert,0
+BS10,Grilled/BBQ,0
+BS10,Jeon/Buchim,0
+BS10,Korean Meal,0
+BS11,Beef,0
+BS11,Lamb,0
+BS11,Veal,0
+BS11,Game Meat,0
+BS11,Pork,0
+BS11,Poultry,1
+BS11,Cured Meat,0
+BS11,Shellfish,0
+BS11,Rich Fish,0
+BS11,Lean Fish,0
+BS11,Spicy Food,1
+BS11,Pasta,0
+BS11,Tomato Dishes,0
+BS11,Mushrooms,0
+BS11,Vegetarian,0
+BS11,Appetizer,0
+BS11,Snack,0
+BS11,Hard Cheese,1
+BS11,Maturated Cheese,1
+BS11,Soft Cheese,0
+BS11,Goat Cheese,0
+BS11,Blue Cheese,0
+BS11,Sweet Dessert,1
+BS11,Fruit Dessert,0
+BS11,Grilled/BBQ,0
+BS11,Jeon/Buchim,0
+BS11,Korean Meal,0
+BS12,Beef,0
+BS12,Lamb,0
+BS12,Veal,0
+BS12,Game Meat,0
+BS12,Pork,0
+BS12,Poultry,0
+BS12,Cured Meat,0
+BS12,Shellfish,0
+BS12,Rich Fish,0
+BS12,Lean Fish,0
+BS12,Spicy Food,1
+BS12,Pasta,0
+BS12,Tomato Dishes,0
+BS12,Mushrooms,0
+BS12,Vegetarian,0
+BS12,Appetizer,0
+BS12,Snack,0
+BS12,Hard Cheese,1
+BS12,Maturated Cheese,0
+BS12,Soft Cheese,0
+BS12,Goat Cheese,0
+BS12,Blue Cheese,0
+BS12,Sweet Dessert,1
+BS12,Fruit Dessert,0
+BS12,Grilled/BBQ,1
+BS12,Jeon/Buchim,0
+BS12,Korean Meal,0
+BS13,Beef,0
+BS13,Lamb,0
+BS13,Veal,0
+BS13,Game Meat,0
+BS13,Pork,0
+BS13,Poultry,0
+BS13,Cured Meat,0
+BS13,Shellfish,0
+BS13,Rich Fish,0
+BS13,Lean Fish,0
+BS13,Spicy Food,0
+BS13,Pasta,0
+BS13,Tomato Dishes,0
+BS13,Mushrooms,0
+BS13,Vegetarian,1
+BS13,Appetizer,0
+BS13,Snack,0
+BS13,Hard Cheese,0
+BS13,Maturated Cheese,0
+BS13,Soft Cheese,1
+BS13,Goat Cheese,0
+BS13,Blue Cheese,0
+BS13,Sweet Dessert,1
+BS13,Fruit Dessert,0
+BS13,Grilled/BBQ,0
+BS13,Jeon/Buchim,0
+BS13,Korean Meal,0
+BS14,Beef,1
+BS14,Lamb,0
+BS14,Veal,0
+BS14,Game Meat,0
+BS14,Pork,0
+BS14,Poultry,0
+BS14,Cured Meat,0
+BS14,Shellfish,0
+BS14,Rich Fish,0
+BS14,Lean Fish,0
+BS14,Spicy Food,0
+BS14,Pasta,0
+BS14,Tomato Dishes,0
+BS14,Mushrooms,0
+BS14,Vegetarian,0
+BS14,Appetizer,0
+BS14,Snack,0
+BS14,Hard Cheese,1
+BS14,Maturated Cheese,1
+BS14,Soft Cheese,0
+BS14,Goat Cheese,0
+BS14,Blue Cheese,0
+BS14,Sweet Dessert,1
+BS14,Fruit Dessert,0
+BS14,Grilled/BBQ,1
+BS14,Jeon/Buchim,0
+BS14,Korean Meal,0
+BS15,Beef,0
+BS15,Lamb,0
+BS15,Veal,0
+BS15,Game Meat,0
+BS15,Pork,0
+BS15,Poultry,0
+BS15,Cured Meat,1
+BS15,Shellfish,0
+BS15,Rich Fish,0
+BS15,Lean Fish,0
+BS15,Spicy Food,0
+BS15,Pasta,0
+BS15,Tomato Dishes,0
+BS15,Mushrooms,0
+BS15,Vegetarian,0
+BS15,Appetizer,0
+BS15,Snack,0
+BS15,Hard Cheese,0
+BS15,Maturated Cheese,1
+BS15,Soft Cheese,0
+BS15,Goat Cheese,0
+BS15,Blue Cheese,0
+BS15,Sweet Dessert,1
+BS15,Fruit Dessert,1
+BS15,Grilled/BBQ,1
+BS15,Jeon/Buchim,0
+BS15,Korean Meal,0
+BS16,Beef,0
+BS16,Lamb,0
+BS16,Veal,0
+BS16,Game Meat,0
+BS16,Pork,0
+BS16,Poultry,0
+BS16,Cured Meat,0
+BS16,Shellfish,1
+BS16,Rich Fish,0
+BS16,Lean Fish,0
+BS16,Spicy Food,0
+BS16,Pasta,0
+BS16,Tomato Dishes,0
+BS16,Mushrooms,0
+BS16,Vegetarian,0
+BS16,Appetizer,0
+BS16,Snack,1
+BS16,Hard Cheese,0
+BS16,Maturated Cheese,0
+BS16,Soft Cheese,1
+BS16,Goat Cheese,0
+BS16,Blue Cheese,0
+BS16,Sweet Dessert,1
+BS16,Fruit Dessert,0
+BS16,Grilled/BBQ,0
+BS16,Jeon/Buchim,0
+BS16,Korean Meal,0
+BS17,Beef,1
+BS17,Lamb,0
+BS17,Veal,0
+BS17,Game Meat,0
+BS17,Pork,0
+BS17,Poultry,0
+BS17,Cured Meat,0
+BS17,Shellfish,0
+BS17,Rich Fish,0
+BS17,Lean Fish,0
+BS17,Spicy Food,0
+BS17,Pasta,0
+BS17,Tomato Dishes,0
+BS17,Mushrooms,0
+BS17,Vegetarian,0
+BS17,Appetizer,0
+BS17,Snack,0
+BS17,Hard Cheese,1
+BS17,Maturated Cheese,1
+BS17,Soft Cheese,0
+BS17,Goat Cheese,0
+BS17,Blue Cheese,0
+BS17,Sweet Dessert,1
+BS17,Fruit Dessert,0
+BS17,Grilled/BBQ,0
+BS17,Jeon/Buchim,0
+BS17,Korean Meal,0
+BS18,Beef,0
+BS18,Lamb,0
+BS18,Veal,0
+BS18,Game Meat,0
+BS18,Pork,0
+BS18,Poultry,1
+BS18,Cured Meat,0
+BS18,Shellfish,0
+BS18,Rich Fish,0
+BS18,Lean Fish,0
+BS18,Spicy Food,1
+BS18,Pasta,0
+BS18,Tomato Dishes,0
+BS18,Mushrooms,0
+BS18,Vegetarian,0
+BS18,Appetizer,0
+BS18,Snack,0
+BS18,Hard Cheese,1
+BS18,Maturated Cheese,0
+BS18,Soft Cheese,0
+BS18,Goat Cheese,0
+BS18,Blue Cheese,0
+BS18,Sweet Dessert,1
+BS18,Fruit Dessert,0
+BS18,Grilled/BBQ,1
+BS18,Jeon/Buchim,0
+BS18,Korean Meal,0
+BS19,Beef,1
+BS19,Lamb,0
+BS19,Veal,0
+BS19,Game Meat,0
+BS19,Pork,0
+BS19,Poultry,0
+BS19,Cured Meat,0
+BS19,Shellfish,0
+BS19,Rich Fish,0
+BS19,Lean Fish,0
+BS19,Spicy Food,0
+BS19,Pasta,1
+BS19,Tomato Dishes,1
+BS19,Mushrooms,0
+BS19,Vegetarian,0
+BS19,Appetizer,0
+BS19,Snack,0
+BS19,Hard Cheese,1
+BS19,Maturated Cheese,0
+BS19,Soft Cheese,0
+BS19,Goat Cheese,0
+BS19,Blue Cheese,0
+BS19,Sweet Dessert,1
+BS19,Fruit Dessert,0
+BS19,Grilled/BBQ,0
+BS19,Jeon/Buchim,0
+BS19,Korean Meal,0
+BS20,Beef,0
+BS20,Lamb,0
+BS20,Veal,0
+BS20,Game Meat,1
+BS20,Pork,0
+BS20,Poultry,0
+BS20,Cured Meat,0
+BS20,Shellfish,0
+BS20,Rich Fish,0
+BS20,Lean Fish,0
+BS20,Spicy Food,0
+BS20,Pasta,0
+BS20,Tomato Dishes,0
+BS20,Mushrooms,1
+BS20,Vegetarian,0
+BS20,Appetizer,0
+BS20,Snack,0
+BS20,Hard Cheese,1
+BS20,Maturated Cheese,0
+BS20,Soft Cheese,0
+BS20,Goat Cheese,0
+BS20,Blue Cheese,0
+BS20,Sweet Dessert,1
+BS20,Fruit Dessert,1
+BS20,Grilled/BBQ,0
+BS20,Jeon/Buchim,0
+BS20,Korean Meal,0
+BS21,Beef,0
+BS21,Lamb,0
+BS21,Veal,0
+BS21,Game Meat,1
+BS21,Pork,0
+BS21,Poultry,0
+BS21,Cured Meat,0
+BS21,Shellfish,0
+BS21,Rich Fish,0
+BS21,Lean Fish,0
+BS21,Spicy Food,0
+BS21,Pasta,0
+BS21,Tomato Dishes,0
+BS21,Mushrooms,0
+BS21,Vegetarian,0
+BS21,Appetizer,0
+BS21,Snack,0
+BS21,Hard Cheese,0
+BS21,Maturated Cheese,1
+BS21,Soft Cheese,0
+BS21,Goat Cheese,0
+BS21,Blue Cheese,0
+BS21,Sweet Dessert,1
+BS21,Fruit Dessert,0
+BS21,Grilled/BBQ,0
+BS21,Jeon/Buchim,0
+BS21,Korean Meal,0
+BS22,Beef,0
+BS22,Lamb,0
+BS22,Veal,0
+BS22,Game Meat,0
+BS22,Pork,0
+BS22,Poultry,0
+BS22,Cured Meat,0
+BS22,Shellfish,0
+BS22,Rich Fish,0
+BS22,Lean Fish,0
+BS22,Spicy Food,0
+BS22,Pasta,0
+BS22,Tomato Dishes,0
+BS22,Mushrooms,0
+BS22,Vegetarian,1
+BS22,Appetizer,0
+BS22,Snack,0
+BS22,Hard Cheese,0
+BS22,Maturated Cheese,0
+BS22,Soft Cheese,1
+BS22,Goat Cheese,0
+BS22,Blue Cheese,0
+BS22,Sweet Dessert,1
+BS22,Fruit Dessert,0
+BS22,Grilled/BBQ,1
+BS22,Jeon/Buchim,0
+BS22,Korean Meal,0
+BS23,Beef,0
+BS23,Lamb,0
+BS23,Veal,0
+BS23,Game Meat,0
+BS23,Pork,0
+BS23,Poultry,1
+BS23,Cured Meat,0
+BS23,Shellfish,0
+BS23,Rich Fish,0
+BS23,Lean Fish,0
+BS23,Spicy Food,0
+BS23,Pasta,0
+BS23,Tomato Dishes,0
+BS23,Mushrooms,0
+BS23,Vegetarian,0
+BS23,Appetizer,0
+BS23,Snack,0
+BS23,Hard Cheese,1
+BS23,Maturated Cheese,0
+BS23,Soft Cheese,0
+BS23,Goat Cheese,0
+BS23,Blue Cheese,0
+BS23,Sweet Dessert,1
+BS23,Fruit Dessert,1
+BS23,Grilled/BBQ,1
+BS23,Jeon/Buchim,0
+BS23,Korean Meal,0
+BS24,Beef,0
+BS24,Lamb,0
+BS24,Veal,0
+BS24,Game Meat,0
+BS24,Pork,0
+BS24,Poultry,0
+BS24,Cured Meat,0
+BS24,Shellfish,0
+BS24,Rich Fish,0
+BS24,Lean Fish,0
+BS24,Spicy Food,0
+BS24,Pasta,0
+BS24,Tomato Dishes,0
+BS24,Mushrooms,0
+BS24,Vegetarian,1
+BS24,Appetizer,0
+BS24,Snack,0
+BS24,Hard Cheese,1
+BS24,Maturated Cheese,0
+BS24,Soft Cheese,0
+BS24,Goat Cheese,0
+BS24,Blue Cheese,0
+BS24,Sweet Dessert,0
+BS24,Fruit Dessert,1
+BS24,Grilled/BBQ,1
+BS24,Jeon/Buchim,0
+BS24,Korean Meal,0
+BS25,Beef,0
+BS25,Lamb,0
+BS25,Veal,0
+BS25,Game Meat,0
+BS25,Pork,0
+BS25,Poultry,0
+BS25,Cured Meat,0
+BS25,Shellfish,0
+BS25,Rich Fish,0
+BS25,Lean Fish,0
+BS25,Spicy Food,0
+BS25,Pasta,0
+BS25,Tomato Dishes,0
+BS25,Mushrooms,0
+BS25,Vegetarian,0
+BS25,Appetizer,0
+BS25,Snack,0
+BS25,Hard Cheese,1
+BS25,Maturated Cheese,0
+BS25,Soft Cheese,0
+BS25,Goat Cheese,0
+BS25,Blue Cheese,0
+BS25,Sweet Dessert,1
+BS25,Fruit Dessert,0
+BS25,Grilled/BBQ,1
+BS25,Jeon/Buchim,0
+BS25,Korean Meal,0
+BS26,Beef,0
+BS26,Lamb,0
+BS26,Veal,0
+BS26,Game Meat,0
+BS26,Pork,0
+BS26,Poultry,0
+BS26,Cured Meat,0
+BS26,Shellfish,0
+BS26,Rich Fish,1
+BS26,Lean Fish,0
+BS26,Spicy Food,1
+BS26,Pasta,0
+BS26,Tomato Dishes,0
+BS26,Mushrooms,0
+BS26,Vegetarian,0
+BS26,Appetizer,0
+BS26,Snack,0
+BS26,Hard Cheese,0
+BS26,Maturated Cheese,0
+BS26,Soft Cheese,0
+BS26,Goat Cheese,0
+BS26,Blue Cheese,1
+BS26,Sweet Dessert,1
+BS26,Fruit Dessert,1
+BS26,Grilled/BBQ,0
+BS26,Jeon/Buchim,0
+BS26,Korean Meal,0
+BS27,Beef,0
+BS27,Lamb,0
+BS27,Veal,0
+BS27,Game Meat,0
+BS27,Pork,0
+BS27,Poultry,0
+BS27,Cured Meat,0
+BS27,Shellfish,0
+BS27,Rich Fish,0
+BS27,Lean Fish,0
+BS27,Spicy Food,0
+BS27,Pasta,0
+BS27,Tomato Dishes,0
+BS27,Mushrooms,0
+BS27,Vegetarian,0
+BS27,Appetizer,0
+BS27,Snack,1
+BS27,Hard Cheese,0
+BS27,Maturated Cheese,1
+BS27,Soft Cheese,0
+BS27,Goat Cheese,0
+BS27,Blue Cheese,0
+BS27,Sweet Dessert,0
+BS27,Fruit Dessert,0
+BS27,Grilled/BBQ,0
+BS27,Jeon/Buchim,0
+BS27,Korean Meal,0
+BS28,Beef,0
+BS28,Lamb,0
+BS28,Veal,0
+BS28,Game Meat,0
+BS28,Pork,0
+BS28,Poultry,1
+BS28,Cured Meat,0
+BS28,Shellfish,0
+BS28,Rich Fish,0
+BS28,Lean Fish,0
+BS28,Spicy Food,1
+BS28,Pasta,0
+BS28,Tomato Dishes,0
+BS28,Mushrooms,0
+BS28,Vegetarian,0
+BS28,Appetizer,0
+BS28,Snack,0
+BS28,Hard Cheese,1
+BS28,Maturated Cheese,0
+BS28,Soft Cheese,0
+BS28,Goat Cheese,0
+BS28,Blue Cheese,0
+BS28,Sweet Dessert,1
+BS28,Fruit Dessert,0
+BS28,Grilled/BBQ,0
+BS28,Jeon/Buchim,0
+BS28,Korean Meal,0
+BS29,Beef,0
+BS29,Lamb,0
+BS29,Veal,0
+BS29,Game Meat,0
+BS29,Pork,0
+BS29,Poultry,0
+BS29,Cured Meat,1
+BS29,Shellfish,0
+BS29,Rich Fish,0
+BS29,Lean Fish,0
+BS29,Spicy Food,0
+BS29,Pasta,0
+BS29,Tomato Dishes,0
+BS29,Mushrooms,0
+BS29,Vegetarian,0
+BS29,Appetizer,0
+BS29,Snack,0
+BS29,Hard Cheese,1
+BS29,Maturated Cheese,0
+BS29,Soft Cheese,0
+BS29,Goat Cheese,0
+BS29,Blue Cheese,0
+BS29,Sweet Dessert,1
+BS29,Fruit Dessert,0
+BS29,Grilled/BBQ,1
+BS29,Jeon/Buchim,0
+BS29,Korean Meal,0
+BS30,Beef,0
+BS30,Lamb,0
+BS30,Veal,0
+BS30,Game Meat,0
+BS30,Pork,0
+BS30,Poultry,0
+BS30,Cured Meat,0
+BS30,Shellfish,0
+BS30,Rich Fish,0
+BS30,Lean Fish,0
+BS30,Spicy Food,0
+BS30,Pasta,0
+BS30,Tomato Dishes,0
+BS30,Mushrooms,0
+BS30,Vegetarian,1
+BS30,Appetizer,0
+BS30,Snack,0
+BS30,Hard Cheese,0
+BS30,Maturated Cheese,1
+BS30,Soft Cheese,0
+BS30,Goat Cheese,0
+BS30,Blue Cheese,0
+BS30,Sweet Dessert,1
+BS30,Fruit Dessert,0
+BS30,Grilled/BBQ,1
+BS30,Jeon/Buchim,0
+BS30,Korean Meal,0
+BS31,Beef,0
+BS31,Lamb,0
+BS31,Veal,0
+BS31,Game Meat,0
+BS31,Pork,0
+BS31,Poultry,1
+BS31,Cured Meat,0
+BS31,Shellfish,0
+BS31,Rich Fish,0
+BS31,Lean Fish,0
+BS31,Spicy Food,0
+BS31,Pasta,0
+BS31,Tomato Dishes,0
+BS31,Mushrooms,0
+BS31,Vegetarian,0
+BS31,Appetizer,0
+BS31,Snack,0
+BS31,Hard Cheese,0
+BS31,Maturated Cheese,0
+BS31,Soft Cheese,1
+BS31,Goat Cheese,0
+BS31,Blue Cheese,0
+BS31,Sweet Dessert,1
+BS31,Fruit Dessert,0
+BS31,Grilled/BBQ,1
+BS31,Jeon/Buchim,0
+BS31,Korean Meal,0
+BS32,Beef,0
+BS32,Lamb,0
+BS32,Veal,0
+BS32,Game Meat,0
+BS32,Pork,0
+BS32,Poultry,0
+BS32,Cured Meat,0
+BS32,Shellfish,1
+BS32,Rich Fish,0
+BS32,Lean Fish,0
+BS32,Spicy Food,0
+BS32,Pasta,0
+BS32,Tomato Dishes,0
+BS32,Mushrooms,0
+BS32,Vegetarian,1
+BS32,Appetizer,0
+BS32,Snack,0
+BS32,Hard Cheese,1
+BS32,Maturated Cheese,0
+BS32,Soft Cheese,0
+BS32,Goat Cheese,0
+BS32,Blue Cheese,0
+BS32,Sweet Dessert,1
+BS32,Fruit Dessert,1
+BS32,Grilled/BBQ,0
+BS32,Jeon/Buchim,0
+BS32,Korean Meal,0
+BS33,Beef,0
+BS33,Lamb,1
+BS33,Veal,0
+BS33,Game Meat,0
+BS33,Pork,0
+BS33,Poultry,0
+BS33,Cured Meat,0
+BS33,Shellfish,0
+BS33,Rich Fish,0
+BS33,Lean Fish,0
+BS33,Spicy Food,0
+BS33,Pasta,0
+BS33,Tomato Dishes,0
+BS33,Mushrooms,0
+BS33,Vegetarian,0
+BS33,Appetizer,0
+BS33,Snack,0
+BS33,Hard Cheese,0
+BS33,Maturated Cheese,0
+BS33,Soft Cheese,1
+BS33,Goat Cheese,0
+BS33,Blue Cheese,0
+BS33,Sweet Dessert,1
+BS33,Fruit Dessert,0
+BS33,Grilled/BBQ,1
+BS33,Jeon/Buchim,0
+BS33,Korean Meal,0
+BS34,Beef,0
+BS34,Lamb,0
+BS34,Veal,0
+BS34,Game Meat,0
+BS34,Pork,0
+BS34,Poultry,1
+BS34,Cured Meat,0
+BS34,Shellfish,0
+BS34,Rich Fish,0
+BS34,Lean Fish,1
+BS34,Spicy Food,0
+BS34,Pasta,0
+BS34,Tomato Dishes,0
+BS34,Mushrooms,0
+BS34,Vegetarian,0
+BS34,Appetizer,0
+BS34,Snack,1
+BS34,Hard Cheese,1
+BS34,Maturated Cheese,0
+BS34,Soft Cheese,0
+BS34,Goat Cheese,0
+BS34,Blue Cheese,0
+BS34,Sweet Dessert,1
+BS34,Fruit Dessert,0
+BS34,Grilled/BBQ,1
+BS34,Jeon/Buchim,0
+BS34,Korean Meal,0
+BS35,Beef,0
+BS35,Lamb,0
+BS35,Veal,0
+BS35,Game Meat,0
+BS35,Pork,0
+BS35,Poultry,0
+BS35,Cured Meat,0
+BS35,Shellfish,0
+BS35,Rich Fish,0
+BS35,Lean Fish,0
+BS35,Spicy Food,0
+BS35,Pasta,0
+BS35,Tomato Dishes,0
+BS35,Mushrooms,0
+BS35,Vegetarian,1
+BS35,Appetizer,0
+BS35,Snack,0
+BS35,Hard Cheese,1
+BS35,Maturated Cheese,1
+BS35,Soft Cheese,0
+BS35,Goat Cheese,0
+BS35,Blue Cheese,0
+BS35,Sweet Dessert,1
+BS35,Fruit Dessert,1
+BS35,Grilled/BBQ,1
+BS35,Jeon/Buchim,0
+BS35,Korean Meal,0
+BS36,Beef,1
+BS36,Lamb,0
+BS36,Veal,0
+BS36,Game Meat,0
+BS36,Pork,0
+BS36,Poultry,0
+BS36,Cured Meat,0
+BS36,Shellfish,0
+BS36,Rich Fish,0
+BS36,Lean Fish,0
+BS36,Spicy Food,0
+BS36,Pasta,0
+BS36,Tomato Dishes,0
+BS36,Mushrooms,0
+BS36,Vegetarian,0
+BS36,Appetizer,0
+BS36,Snack,0
+BS36,Hard Cheese,0
+BS36,Maturated Cheese,0
+BS36,Soft Cheese,0
+BS36,Goat Cheese,0
+BS36,Blue Cheese,1
+BS36,Sweet Dessert,1
+BS36,Fruit Dessert,0
+BS36,Grilled/BBQ,0
+BS36,Jeon/Buchim,0
+BS36,Korean Meal,0
+BS37,Beef,0
+BS37,Lamb,0
+BS37,Veal,0
+BS37,Game Meat,0
+BS37,Pork,0
+BS37,Poultry,0
+BS37,Cured Meat,0
+BS37,Shellfish,1
+BS37,Rich Fish,0
+BS37,Lean Fish,0
+BS37,Spicy Food,0
+BS37,Pasta,0
+BS37,Tomato Dishes,0
+BS37,Mushrooms,0
+BS37,Vegetarian,0
+BS37,Appetizer,0
+BS37,Snack,0
+BS37,Hard Cheese,1
+BS37,Maturated Cheese,1
+BS37,Soft Cheese,0
+BS37,Goat Cheese,0
+BS37,Blue Cheese,1
+BS37,Sweet Dessert,1
+BS37,Fruit Dessert,0
+BS37,Grilled/BBQ,1
+BS37,Jeon/Buchim,0
+BS37,Korean Meal,0
+BS38,Beef,0
+BS38,Lamb,0
+BS38,Veal,0
+BS38,Game Meat,0
+BS38,Pork,0
+BS38,Poultry,0
+BS38,Cured Meat,0
+BS38,Shellfish,0
+BS38,Rich Fish,0
+BS38,Lean Fish,1
+BS38,Spicy Food,0
+BS38,Pasta,0
+BS38,Tomato Dishes,0
+BS38,Mushrooms,0
+BS38,Vegetarian,0
+BS38,Appetizer,0
+BS38,Snack,1
+BS38,Hard Cheese,0
+BS38,Maturated Cheese,1
+BS38,Soft Cheese,0
+BS38,Goat Cheese,0
+BS38,Blue Cheese,0
+BS38,Sweet Dessert,1
+BS38,Fruit Dessert,0
+BS38,Grilled/BBQ,0
+BS38,Jeon/Buchim,0
+BS38,Korean Meal,0
+BS39,Beef,0
+BS39,Lamb,0
+BS39,Veal,0
+BS39,Game Meat,0
+BS39,Pork,0
+BS39,Poultry,0
+BS39,Cured Meat,0
+BS39,Shellfish,0
+BS39,Rich Fish,0
+BS39,Lean Fish,0
+BS39,Spicy Food,0
+BS39,Pasta,0
+BS39,Tomato Dishes,0
+BS39,Mushrooms,0
+BS39,Vegetarian,1
+BS39,Appetizer,0
+BS39,Snack,0
+BS39,Hard Cheese,1
+BS39,Maturated Cheese,0
+BS39,Soft Cheese,0
+BS39,Goat Cheese,0
+BS39,Blue Cheese,0
+BS39,Sweet Dessert,1
+BS39,Fruit Dessert,1
+BS39,Grilled/BBQ,1
+BS39,Jeon/Buchim,0
+BS39,Korean Meal,0
+BS40,Beef,0
+BS40,Lamb,0
+BS40,Veal,0
+BS40,Game Meat,0
+BS40,Pork,1
+BS40,Poultry,0
+BS40,Cured Meat,0
+BS40,Shellfish,0
+BS40,Rich Fish,0
+BS40,Lean Fish,0
+BS40,Spicy Food,0
+BS40,Pasta,0
+BS40,Tomato Dishes,0
+BS40,Mushrooms,0
+BS40,Vegetarian,0
+BS40,Appetizer,0
+BS40,Snack,0
+BS40,Hard Cheese,0
+BS40,Maturated Cheese,0
+BS40,Soft Cheese,1
+BS40,Goat Cheese,0
+BS40,Blue Cheese,0
+BS40,Sweet Dessert,1
+BS40,Fruit Dessert,0
+BS40,Grilled/BBQ,0
+BS40,Jeon/Buchim,0
+BS40,Korean Meal,0
+BS41,Beef,0
+BS41,Lamb,0
+BS41,Veal,0
+BS41,Game Meat,0
+BS41,Pork,0
+BS41,Poultry,0
+BS41,Cured Meat,0
+BS41,Shellfish,0
+BS41,Rich Fish,0
+BS41,Lean Fish,0
+BS41,Spicy Food,0
+BS41,Pasta,0
+BS41,Tomato Dishes,0
+BS41,Mushrooms,1
+BS41,Vegetarian,0
+BS41,Appetizer,0
+BS41,Snack,0
+BS41,Hard Cheese,0
+BS41,Maturated Cheese,1
+BS41,Soft Cheese,0
+BS41,Goat Cheese,0
+BS41,Blue Cheese,0
+BS41,Sweet Dessert,1
+BS41,Fruit Dessert,1
+BS41,Grilled/BBQ,0
+BS41,Jeon/Buchim,0
+BS41,Korean Meal,0
+BS42,Beef,0
+BS42,Lamb,0
+BS42,Veal,0
+BS42,Game Meat,0
+BS42,Pork,0
+BS42,Poultry,1
+BS42,Cured Meat,0
+BS42,Shellfish,0
+BS42,Rich Fish,0
+BS42,Lean Fish,0
+BS42,Spicy Food,0
+BS42,Pasta,0
+BS42,Tomato Dishes,0
+BS42,Mushrooms,0
+BS42,Vegetarian,0
+BS42,Appetizer,0
+BS42,Snack,0
+BS42,Hard Cheese,0
+BS42,Maturated Cheese,0
+BS42,Soft Cheese,1
+BS42,Goat Cheese,0
+BS42,Blue Cheese,0
+BS42,Sweet Dessert,1
+BS42,Fruit Dessert,1
+BS42,Grilled/BBQ,1
+BS42,Jeon/Buchim,0
+BS42,Korean Meal,0
+BS43,Beef,0
+BS43,Lamb,0
+BS43,Veal,0
+BS43,Game Meat,0
+BS43,Pork,0
+BS43,Poultry,0
+BS43,Cured Meat,0
+BS43,Shellfish,1
+BS43,Rich Fish,0
+BS43,Lean Fish,0
+BS43,Spicy Food,0
+BS43,Pasta,0
+BS43,Tomato Dishes,0
+BS43,Mushrooms,0
+BS43,Vegetarian,0
+BS43,Appetizer,0
+BS43,Snack,0
+BS43,Hard Cheese,0
+BS43,Maturated Cheese,0
+BS43,Soft Cheese,1
+BS43,Goat Cheese,0
+BS43,Blue Cheese,0
+BS43,Sweet Dessert,0
+BS43,Fruit Dessert,1
+BS43,Grilled/BBQ,0
+BS43,Jeon/Buchim,0
+BS43,Korean Meal,0
+BS44,Beef,1
+BS44,Lamb,0
+BS44,Veal,0
+BS44,Game Meat,0
+BS44,Pork,0
+BS44,Poultry,0
+BS44,Cured Meat,0
+BS44,Shellfish,0
+BS44,Rich Fish,0
+BS44,Lean Fish,0
+BS44,Spicy Food,0
+BS44,Pasta,0
+BS44,Tomato Dishes,0
+BS44,Mushrooms,0
+BS44,Vegetarian,0
+BS44,Appetizer,0
+BS44,Snack,0
+BS44,Hard Cheese,0
+BS44,Maturated Cheese,0
+BS44,Soft Cheese,1
+BS44,Goat Cheese,0
+BS44,Blue Cheese,0
+BS44,Sweet Dessert,1
+BS44,Fruit Dessert,0
+BS44,Grilled/BBQ,0
+BS44,Jeon/Buchim,0
+BS44,Korean Meal,0
+BS45,Beef,0
+BS45,Lamb,0
+BS45,Veal,0
+BS45,Game Meat,0
+BS45,Pork,0
+BS45,Poultry,1
+BS45,Cured Meat,0
+BS45,Shellfish,1
+BS45,Rich Fish,0
+BS45,Lean Fish,0
+BS45,Spicy Food,0
+BS45,Pasta,0
+BS45,Tomato Dishes,0
+BS45,Mushrooms,0
+BS45,Vegetarian,1
+BS45,Appetizer,0
+BS45,Snack,0
+BS45,Hard Cheese,1
+BS45,Maturated Cheese,0
+BS45,Soft Cheese,0
+BS45,Goat Cheese,0
+BS45,Blue Cheese,0
+BS45,Sweet Dessert,1
+BS45,Fruit Dessert,0
+BS45,Grilled/BBQ,0
+BS45,Jeon/Buchim,0
+BS45,Korean Meal,0
+BS46,Beef,0
+BS46,Lamb,0
+BS46,Veal,0
+BS46,Game Meat,0
+BS46,Pork,0
+BS46,Poultry,0
+BS46,Cured Meat,0
+BS46,Shellfish,0
+BS46,Rich Fish,0
+BS46,Lean Fish,0
+BS46,Spicy Food,0
+BS46,Pasta,0
+BS46,Tomato Dishes,0
+BS46,Mushrooms,0
+BS46,Vegetarian,0
+BS46,Appetizer,0
+BS46,Snack,0
+BS46,Hard Cheese,1
+BS46,Maturated Cheese,0
+BS46,Soft Cheese,0
+BS46,Goat Cheese,0
+BS46,Blue Cheese,0
+BS46,Sweet Dessert,1
+BS46,Fruit Dessert,1
+BS46,Grilled/BBQ,1
+BS46,Jeon/Buchim,0
+BS46,Korean Meal,0
+BS47,Beef,0
+BS47,Lamb,0
+BS47,Veal,0
+BS47,Game Meat,0
+BS47,Pork,0
+BS47,Poultry,0
+BS47,Cured Meat,0
+BS47,Shellfish,1
+BS47,Rich Fish,0
+BS47,Lean Fish,0
+BS47,Spicy Food,0
+BS47,Pasta,0
+BS47,Tomato Dishes,0
+BS47,Mushrooms,0
+BS47,Vegetarian,0
+BS47,Appetizer,0
+BS47,Snack,1
+BS47,Hard Cheese,0
+BS47,Maturated Cheese,0
+BS47,Soft Cheese,1
+BS47,Goat Cheese,0
+BS47,Blue Cheese,0
+BS47,Sweet Dessert,1
+BS47,Fruit Dessert,0
+BS47,Grilled/BBQ,0
+BS47,Jeon/Buchim,0
+BS47,Korean Meal,0
+BS48,Beef,0
+BS48,Lamb,0
+BS48,Veal,0
+BS48,Game Meat,0
+BS48,Pork,0
+BS48,Poultry,0
+BS48,Cured Meat,0
+BS48,Shellfish,0
+BS48,Rich Fish,1
+BS48,Lean Fish,0
+BS48,Spicy Food,0
+BS48,Pasta,0
+BS48,Tomato Dishes,0
+BS48,Mushrooms,0
+BS48,Vegetarian,0
+BS48,Appetizer,0
+BS48,Snack,0
+BS48,Hard Cheese,1
+BS48,Maturated Cheese,0
+BS48,Soft Cheese,0
+BS48,Goat Cheese,0
+BS48,Blue Cheese,0
+BS48,Sweet Dessert,1
+BS48,Fruit Dessert,1
+BS48,Grilled/BBQ,1
+BS48,Jeon/Buchim,0
+BS48,Korean Meal,0
+BS49,Beef,1
+BS49,Lamb,1
+BS49,Veal,0
+BS49,Game Meat,0
+BS49,Pork,0
+BS49,Poultry,0
+BS49,Cured Meat,0
+BS49,Shellfish,0
+BS49,Rich Fish,0
+BS49,Lean Fish,0
+BS49,Spicy Food,0
+BS49,Pasta,0
+BS49,Tomato Dishes,0
+BS49,Mushrooms,0
+BS49,Vegetarian,0
+BS49,Appetizer,0
+BS49,Snack,0
+BS49,Hard Cheese,1
+BS49,Maturated Cheese,0
+BS49,Soft Cheese,0
+BS49,Goat Cheese,0
+BS49,Blue Cheese,0
+BS49,Sweet Dessert,1
+BS49,Fruit Dessert,1
+BS49,Grilled/BBQ,1
+BS49,Jeon/Buchim,0
+BS49,Korean Meal,0
+BS50,Beef,0
+BS50,Lamb,0
+BS50,Veal,0
+BS50,Game Meat,1
+BS50,Pork,0
+BS50,Poultry,0
+BS50,Cured Meat,0
+BS50,Shellfish,0
+BS50,Rich Fish,0
+BS50,Lean Fish,0
+BS50,Spicy Food,0
+BS50,Pasta,0
+BS50,Tomato Dishes,0
+BS50,Mushrooms,0
+BS50,Vegetarian,0
+BS50,Appetizer,0
+BS50,Snack,0
+BS50,Hard Cheese,1
+BS50,Maturated Cheese,1
+BS50,Soft Cheese,0
+BS50,Goat Cheese,0
+BS50,Blue Cheese,0
+BS50,Sweet Dessert,1
+BS50,Fruit Dessert,0
+BS50,Grilled/BBQ,1
+BS50,Jeon/Buchim,0
+BS50,Korean Meal,0
+BS51,Beef,0
+BS51,Lamb,0
+BS51,Veal,0
+BS51,Game Meat,1
+BS51,Pork,0
+BS51,Poultry,0
+BS51,Cured Meat,0
+BS51,Shellfish,0
+BS51,Rich Fish,0
+BS51,Lean Fish,0
+BS51,Spicy Food,0
+BS51,Pasta,0
+BS51,Tomato Dishes,0
+BS51,Mushrooms,0
+BS51,Vegetarian,0
+BS51,Appetizer,0
+BS51,Snack,0
+BS51,Hard Cheese,0
+BS51,Maturated Cheese,1
+BS51,Soft Cheese,0
+BS51,Goat Cheese,0
+BS51,Blue Cheese,0
+BS51,Sweet Dessert,1
+BS51,Fruit Dessert,1
+BS51,Grilled/BBQ,0
+BS51,Jeon/Buchim,0
+BS51,Korean Meal,0
+BS52,Beef,0
+BS52,Lamb,0
+BS52,Veal,0
+BS52,Game Meat,1
+BS52,Pork,0
+BS52,Poultry,0
+BS52,Cured Meat,0
+BS52,Shellfish,0
+BS52,Rich Fish,0
+BS52,Lean Fish,0
+BS52,Spicy Food,0
+BS52,Pasta,0
+BS52,Tomato Dishes,0
+BS52,Mushrooms,0
+BS52,Vegetarian,0
+BS52,Appetizer,0
+BS52,Snack,0
+BS52,Hard Cheese,0
+BS52,Maturated Cheese,1
+BS52,Soft Cheese,0
+BS52,Goat Cheese,0
+BS52,Blue Cheese,0
+BS52,Sweet Dessert,1
+BS52,Fruit Dessert,1
+BS52,Grilled/BBQ,1
+BS52,Jeon/Buchim,0
+BS52,Korean Meal,0
+BS53,Beef,0
+BS53,Lamb,0
+BS53,Veal,0
+BS53,Game Meat,0
+BS53,Pork,0
+BS53,Poultry,0
+BS53,Cured Meat,0
+BS53,Shellfish,0
+BS53,Rich Fish,0
+BS53,Lean Fish,0
+BS53,Spicy Food,0
+BS53,Pasta,0
+BS53,Tomato Dishes,0
+BS53,Mushrooms,0
+BS53,Vegetarian,0
+BS53,Appetizer,0
+BS53,Snack,0
+BS53,Hard Cheese,0
+BS53,Maturated Cheese,1
+BS53,Soft Cheese,0
+BS53,Goat Cheese,0
+BS53,Blue Cheese,0
+BS53,Sweet Dessert,1
+BS53,Fruit Dessert,1
+BS53,Grilled/BBQ,0
+BS53,Jeon/Buchim,0
+BS53,Korean Meal,0
+BS54,Beef,1
+BS54,Lamb,0
+BS54,Veal,0
+BS54,Game Meat,0
+BS54,Pork,0
+BS54,Poultry,0
+BS54,Cured Meat,0
+BS54,Shellfish,0
+BS54,Rich Fish,0
+BS54,Lean Fish,0
+BS54,Spicy Food,0
+BS54,Pasta,0
+BS54,Tomato Dishes,0
+BS54,Mushrooms,0
+BS54,Vegetarian,0
+BS54,Appetizer,0
+BS54,Snack,0
+BS54,Hard Cheese,0
+BS54,Maturated Cheese,1
+BS54,Soft Cheese,0
+BS54,Goat Cheese,0
+BS54,Blue Cheese,0
+BS54,Sweet Dessert,1
+BS54,Fruit Dessert,0
+BS54,Grilled/BBQ,0
+BS54,Jeon/Buchim,0
+BS54,Korean Meal,0
+BS55,Beef,0
+BS55,Lamb,0
+BS55,Veal,0
+BS55,Game Meat,0
+BS55,Pork,0
+BS55,Poultry,0
+BS55,Cured Meat,0
+BS55,Shellfish,0
+BS55,Rich Fish,0
+BS55,Lean Fish,1
+BS55,Spicy Food,0
+BS55,Pasta,0
+BS55,Tomato Dishes,0
+BS55,Mushrooms,0
+BS55,Vegetarian,0
+BS55,Appetizer,1
+BS55,Snack,0
+BS55,Hard Cheese,0
+BS55,Maturated Cheese,0
+BS55,Soft Cheese,0
+BS55,Goat Cheese,1
+BS55,Blue Cheese,0
+BS55,Sweet Dessert,1
+BS55,Fruit Dessert,1
+BS55,Grilled/BBQ,0
+BS55,Jeon/Buchim,0
+BS55,Korean Meal,0
+BS56,Beef,0
+BS56,Lamb,0
+BS56,Veal,0
+BS56,Game Meat,0
+BS56,Pork,0
+BS56,Poultry,0
+BS56,Cured Meat,0
+BS56,Shellfish,1
+BS56,Rich Fish,0
+BS56,Lean Fish,0
+BS56,Spicy Food,0
+BS56,Pasta,0
+BS56,Tomato Dishes,0
+BS56,Mushrooms,0
+BS56,Vegetarian,0
+BS56,Appetizer,0
+BS56,Snack,0
+BS56,Hard Cheese,0
+BS56,Maturated Cheese,0
+BS56,Soft Cheese,1
+BS56,Goat Cheese,0
+BS56,Blue Cheese,0
+BS56,Sweet Dessert,1
+BS56,Fruit Dessert,1
+BS56,Grilled/BBQ,0
+BS56,Jeon/Buchim,0
+BS56,Korean Meal,0
+BS57,Beef,0
+BS57,Lamb,0
+BS57,Veal,0
+BS57,Game Meat,0
+BS57,Pork,0
+BS57,Poultry,0
+BS57,Cured Meat,0
+BS57,Shellfish,0
+BS57,Rich Fish,0
+BS57,Lean Fish,0
+BS57,Spicy Food,0
+BS57,Pasta,0
+BS57,Tomato Dishes,0
+BS57,Mushrooms,0
+BS57,Vegetarian,1
+BS57,Appetizer,0
+BS57,Snack,0
+BS57,Hard Cheese,0
+BS57,Maturated Cheese,0
+BS57,Soft Cheese,1
+BS57,Goat Cheese,0
+BS57,Blue Cheese,0
+BS57,Sweet Dessert,1
+BS57,Fruit Dessert,1
+BS57,Grilled/BBQ,0
+BS57,Jeon/Buchim,0
+BS57,Korean Meal,0
+BS58,Beef,0
+BS58,Lamb,0
+BS58,Veal,0
+BS58,Game Meat,0
+BS58,Pork,0
+BS58,Poultry,0
+BS58,Cured Meat,1
+BS58,Shellfish,0
+BS58,Rich Fish,0
+BS58,Lean Fish,0
+BS58,Spicy Food,0
+BS58,Pasta,0
+BS58,Tomato Dishes,0
+BS58,Mushrooms,0
+BS58,Vegetarian,0
+BS58,Appetizer,0
+BS58,Snack,0
+BS58,Hard Cheese,1
+BS58,Maturated Cheese,0
+BS58,Soft Cheese,0
+BS58,Goat Cheese,0
+BS58,Blue Cheese,0
+BS58,Sweet Dessert,1
+BS58,Fruit Dessert,1
+BS58,Grilled/BBQ,0
+BS58,Jeon/Buchim,0
+BS58,Korean Meal,0
+BS59,Beef,0
+BS59,Lamb,0
+BS59,Veal,0
+BS59,Game Meat,0
+BS59,Pork,0
+BS59,Poultry,0
+BS59,Cured Meat,0
+BS59,Shellfish,0
+BS59,Rich Fish,0
+BS59,Lean Fish,0
+BS59,Spicy Food,0
+BS59,Pasta,0
+BS59,Tomato Dishes,0
+BS59,Mushrooms,0
+BS59,Vegetarian,0
+BS59,Appetizer,0
+BS59,Snack,0
+BS59,Hard Cheese,1
+BS59,Maturated Cheese,0
+BS59,Soft Cheese,0
+BS59,Goat Cheese,0
+BS59,Blue Cheese,0
+BS59,Sweet Dessert,1
+BS59,Fruit Dessert,1
+BS59,Grilled/BBQ,1
+BS59,Jeon/Buchim,0
+BS59,Korean Meal,0
+BS60,Beef,0
+BS60,Lamb,1
+BS60,Veal,0
+BS60,Game Meat,0
+BS60,Pork,0
+BS60,Poultry,0
+BS60,Cured Meat,0
+BS60,Shellfish,0
+BS60,Rich Fish,0
+BS60,Lean Fish,0
+BS60,Spicy Food,0
+BS60,Pasta,0
+BS60,Tomato Dishes,0
+BS60,Mushrooms,0
+BS60,Vegetarian,0
+BS60,Appetizer,0
+BS60,Snack,0
+BS60,Hard Cheese,1
+BS60,Maturated Cheese,0
+BS60,Soft Cheese,0
+BS60,Goat Cheese,0
+BS60,Blue Cheese,0
+BS60,Sweet Dessert,1
+BS60,Fruit Dessert,0
+BS60,Grilled/BBQ,1
+BS60,Jeon/Buchim,0
+BS60,Korean Meal,0
+BS61,Beef,0
+BS61,Lamb,0
+BS61,Veal,0
+BS61,Game Meat,0
+BS61,Pork,0
+BS61,Poultry,0
+BS61,Cured Meat,0
+BS61,Shellfish,1
+BS61,Rich Fish,0
+BS61,Lean Fish,0
+BS61,Spicy Food,0
+BS61,Pasta,0
+BS61,Tomato Dishes,0
+BS61,Mushrooms,0
+BS61,Vegetarian,1
+BS61,Appetizer,0
+BS61,Snack,0
+BS61,Hard Cheese,0
+BS61,Maturated Cheese,0
+BS61,Soft Cheese,0
+BS61,Goat Cheese,1
+BS61,Blue Cheese,0
+BS61,Sweet Dessert,1
+BS61,Fruit Dessert,1
+BS61,Grilled/BBQ,0
+BS61,Jeon/Buchim,0
+BS61,Korean Meal,0
+BS62,Beef,0
+BS62,Lamb,0
+BS62,Veal,0
+BS62,Game Meat,1
+BS62,Pork,0
+BS62,Poultry,0
+BS62,Cured Meat,0
+BS62,Shellfish,0
+BS62,Rich Fish,0
+BS62,Lean Fish,0
+BS62,Spicy Food,0
+BS62,Pasta,0
+BS62,Tomato Dishes,0
+BS62,Mushrooms,0
+BS62,Vegetarian,0
+BS62,Appetizer,0
+BS62,Snack,0
+BS62,Hard Cheese,0
+BS62,Maturated Cheese,0
+BS62,Soft Cheese,0
+BS62,Goat Cheese,0
+BS62,Blue Cheese,1
+BS62,Sweet Dessert,1
+BS62,Fruit Dessert,0
+BS62,Grilled/BBQ,0
+BS62,Jeon/Buchim,0
+BS62,Korean Meal,0
+BS63,Beef,0
+BS63,Lamb,0
+BS63,Veal,0
+BS63,Game Meat,1
+BS63,Pork,0
+BS63,Poultry,0
+BS63,Cured Meat,0
+BS63,Shellfish,0
+BS63,Rich Fish,0
+BS63,Lean Fish,0
+BS63,Spicy Food,1
+BS63,Pasta,0
+BS63,Tomato Dishes,0
+BS63,Mushrooms,0
+BS63,Vegetarian,0
+BS63,Appetizer,0
+BS63,Snack,0
+BS63,Hard Cheese,0
+BS63,Maturated Cheese,0
+BS63,Soft Cheese,0
+BS63,Goat Cheese,1
+BS63,Blue Cheese,0
+BS63,Sweet Dessert,1
+BS63,Fruit Dessert,1
+BS63,Grilled/BBQ,0
+BS63,Jeon/Buchim,0
+BS63,Korean Meal,0
+BS64,Beef,0
+BS64,Lamb,0
+BS64,Veal,0
+BS64,Game Meat,0
+BS64,Pork,1
+BS64,Poultry,0
+BS64,Cured Meat,0
+BS64,Shellfish,0
+BS64,Rich Fish,0
+BS64,Lean Fish,0
+BS64,Spicy Food,0
+BS64,Pasta,0
+BS64,Tomato Dishes,0
+BS64,Mushrooms,0
+BS64,Vegetarian,0
+BS64,Appetizer,0
+BS64,Snack,0
+BS64,Hard Cheese,1
+BS64,Maturated Cheese,1
+BS64,Soft Cheese,0
+BS64,Goat Cheese,0
+BS64,Blue Cheese,0
+BS64,Sweet Dessert,1
+BS64,Fruit Dessert,0
+BS64,Grilled/BBQ,0
+BS64,Jeon/Buchim,0
+BS64,Korean Meal,0
+BS65,Beef,1
+BS65,Lamb,0
+BS65,Veal,0
+BS65,Game Meat,0
+BS65,Pork,1
+BS65,Poultry,0
+BS65,Cured Meat,0
+BS65,Shellfish,0
+BS65,Rich Fish,0
+BS65,Lean Fish,0
+BS65,Spicy Food,0
+BS65,Pasta,0
+BS65,Tomato Dishes,0
+BS65,Mushrooms,0
+BS65,Vegetarian,0
+BS65,Appetizer,0
+BS65,Snack,0
+BS65,Hard Cheese,1
+BS65,Maturated Cheese,1
+BS65,Soft Cheese,0
+BS65,Goat Cheese,0
+BS65,Blue Cheese,0
+BS65,Sweet Dessert,1
+BS65,Fruit Dessert,1
+BS65,Grilled/BBQ,1
+BS65,Jeon/Buchim,0
+BS65,Korean Meal,0
+BS66,Beef,0
+BS66,Lamb,0
+BS66,Veal,0
+BS66,Game Meat,0
+BS66,Pork,0
+BS66,Poultry,0
+BS66,Cured Meat,0
+BS66,Shellfish,0
+BS66,Rich Fish,0
+BS66,Lean Fish,0
+BS66,Spicy Food,0
+BS66,Pasta,1
+BS66,Tomato Dishes,0
+BS66,Mushrooms,0
+BS66,Vegetarian,0
+BS66,Appetizer,0
+BS66,Snack,0
+BS66,Hard Cheese,1
+BS66,Maturated Cheese,1
+BS66,Soft Cheese,0
+BS66,Goat Cheese,0
+BS66,Blue Cheese,0
+BS66,Sweet Dessert,1
+BS66,Fruit Dessert,0
+BS66,Grilled/BBQ,0
+BS66,Jeon/Buchim,0
+BS66,Korean Meal,0
+BS67,Beef,0
+BS67,Lamb,0
+BS67,Veal,0
+BS67,Game Meat,0
+BS67,Pork,0
+BS67,Poultry,0
+BS67,Cured Meat,1
+BS67,Shellfish,0
+BS67,Rich Fish,0
+BS67,Lean Fish,0
+BS67,Spicy Food,0
+BS67,Pasta,0
+BS67,Tomato Dishes,0
+BS67,Mushrooms,0
+BS67,Vegetarian,1
+BS67,Appetizer,0
+BS67,Snack,0
+BS67,Hard Cheese,0
+BS67,Maturated Cheese,1
+BS67,Soft Cheese,0
+BS67,Goat Cheese,0
+BS67,Blue Cheese,0
+BS67,Sweet Dessert,1
+BS67,Fruit Dessert,0
+BS67,Grilled/BBQ,1
+BS67,Jeon/Buchim,0
+BS67,Korean Meal,0
+BS68,Beef,0
+BS68,Lamb,0
+BS68,Veal,0
+BS68,Game Meat,0
+BS68,Pork,0
+BS68,Poultry,0
+BS68,Cured Meat,0
+BS68,Shellfish,1
+BS68,Rich Fish,0
+BS68,Lean Fish,0
+BS68,Spicy Food,0
+BS68,Pasta,0
+BS68,Tomato Dishes,0
+BS68,Mushrooms,0
+BS68,Vegetarian,0
+BS68,Appetizer,0
+BS68,Snack,0
+BS68,Hard Cheese,0
+BS68,Maturated Cheese,0
+BS68,Soft Cheese,0
+BS68,Goat Cheese,1
+BS68,Blue Cheese,0
+BS68,Sweet Dessert,1
+BS68,Fruit Dessert,1
+BS68,Grilled/BBQ,0
+BS68,Jeon/Buchim,0
+BS68,Korean Meal,0
+BS69,Beef,0
+BS69,Lamb,0
+BS69,Veal,0
+BS69,Game Meat,0
+BS69,Pork,0
+BS69,Poultry,0
+BS69,Cured Meat,0
+BS69,Shellfish,0
+BS69,Rich Fish,0
+BS69,Lean Fish,0
+BS69,Spicy Food,0
+BS69,Pasta,0
+BS69,Tomato Dishes,0
+BS69,Mushrooms,0
+BS69,Vegetarian,0
+BS69,Appetizer,1
+BS69,Snack,0
+BS69,Hard Cheese,1
+BS69,Maturated Cheese,0
+BS69,Soft Cheese,0
+BS69,Goat Cheese,0
+BS69,Blue Cheese,0
+BS69,Sweet Dessert,1
+BS69,Fruit Dessert,0
+BS69,Grilled/BBQ,0
+BS69,Jeon/Buchim,0
+BS69,Korean Meal,0
+BS70,Beef,0
+BS70,Lamb,0
+BS70,Veal,0
+BS70,Game Meat,0
+BS70,Pork,0
+BS70,Poultry,0
+BS70,Cured Meat,1
+BS70,Shellfish,0
+BS70,Rich Fish,0
+BS70,Lean Fish,0
+BS70,Spicy Food,0
+BS70,Pasta,0
+BS70,Tomato Dishes,0
+BS70,Mushrooms,0
+BS70,Vegetarian,0
+BS70,Appetizer,0
+BS70,Snack,0
+BS70,Hard Cheese,1
+BS70,Maturated Cheese,0
+BS70,Soft Cheese,0
+BS70,Goat Cheese,0
+BS70,Blue Cheese,0
+BS70,Sweet Dessert,1
+BS70,Fruit Dessert,1
+BS70,Grilled/BBQ,0
+BS70,Jeon/Buchim,0
+BS70,Korean Meal,0
+BS71,Beef,0
+BS71,Lamb,0
+BS71,Veal,0
+BS71,Game Meat,0
+BS71,Pork,0
+BS71,Poultry,1
+BS71,Cured Meat,0
+BS71,Shellfish,1
+BS71,Rich Fish,0
+BS71,Lean Fish,0
+BS71,Spicy Food,0
+BS71,Pasta,0
+BS71,Tomato Dishes,0
+BS71,Mushrooms,0
+BS71,Vegetarian,1
+BS71,Appetizer,0
+BS71,Snack,0
+BS71,Hard Cheese,1
+BS71,Maturated Cheese,0
+BS71,Soft Cheese,0
+BS71,Goat Cheese,0
+BS71,Blue Cheese,0
+BS71,Sweet Dessert,1
+BS71,Fruit Dessert,0
+BS71,Grilled/BBQ,0
+BS71,Jeon/Buchim,0
+BS71,Korean Meal,0
+BS72,Beef,0
+BS72,Lamb,0
+BS72,Veal,0
+BS72,Game Meat,0
+BS72,Pork,1
+BS72,Poultry,0
+BS72,Cured Meat,0
+BS72,Shellfish,0
+BS72,Rich Fish,1
+BS72,Lean Fish,0
+BS72,Spicy Food,0
+BS72,Pasta,0
+BS72,Tomato Dishes,0
+BS72,Mushrooms,0
+BS72,Vegetarian,0
+BS72,Appetizer,0
+BS72,Snack,0
+BS72,Hard Cheese,0
+BS72,Maturated Cheese,1
+BS72,Soft Cheese,0
+BS72,Goat Cheese,0
+BS72,Blue Cheese,0
+BS72,Sweet Dessert,1
+BS72,Fruit Dessert,0
+BS72,Grilled/BBQ,0
+BS72,Jeon/Buchim,0
+BS72,Korean Meal,0
+BS73,Beef,0
+BS73,Lamb,0
+BS73,Veal,0
+BS73,Game Meat,0
+BS73,Pork,0
+BS73,Poultry,1
+BS73,Cured Meat,0
+BS73,Shellfish,0
+BS73,Rich Fish,0
+BS73,Lean Fish,1
+BS73,Spicy Food,0
+BS73,Pasta,0
+BS73,Tomato Dishes,0
+BS73,Mushrooms,0
+BS73,Vegetarian,0
+BS73,Appetizer,0
+BS73,Snack,1
+BS73,Hard Cheese,1
+BS73,Maturated Cheese,0
+BS73,Soft Cheese,0
+BS73,Goat Cheese,0
+BS73,Blue Cheese,0
+BS73,Sweet Dessert,1
+BS73,Fruit Dessert,0
+BS73,Grilled/BBQ,1
+BS73,Jeon/Buchim,0
+BS73,Korean Meal,0
+BS74,Beef,0
+BS74,Lamb,0
+BS74,Veal,0
+BS74,Game Meat,0
+BS74,Pork,1
+BS74,Poultry,0
+BS74,Cured Meat,0
+BS74,Shellfish,0
+BS74,Rich Fish,0
+BS74,Lean Fish,0
+BS74,Spicy Food,0
+BS74,Pasta,0
+BS74,Tomato Dishes,0
+BS74,Mushrooms,0
+BS74,Vegetarian,0
+BS74,Appetizer,0
+BS74,Snack,0
+BS74,Hard Cheese,0
+BS74,Maturated Cheese,0
+BS74,Soft Cheese,0
+BS74,Goat Cheese,1
+BS74,Blue Cheese,1
+BS74,Sweet Dessert,1
+BS74,Fruit Dessert,0
+BS74,Grilled/BBQ,0
+BS74,Jeon/Buchim,0
+BS74,Korean Meal,0
+BS75,Beef,0
+BS75,Lamb,0
+BS75,Veal,0
+BS75,Game Meat,0
+BS75,Pork,1
+BS75,Poultry,0
+BS75,Cured Meat,1
+BS75,Shellfish,0
+BS75,Rich Fish,0
+BS75,Lean Fish,0
+BS75,Spicy Food,0
+BS75,Pasta,0
+BS75,Tomato Dishes,0
+BS75,Mushrooms,0
+BS75,Vegetarian,0
+BS75,Appetizer,0
+BS75,Snack,0
+BS75,Hard Cheese,0
+BS75,Maturated Cheese,1
+BS75,Soft Cheese,0
+BS75,Goat Cheese,0
+BS75,Blue Cheese,0
+BS75,Sweet Dessert,1
+BS75,Fruit Dessert,0
+BS75,Grilled/BBQ,0
+BS75,Jeon/Buchim,0
+BS75,Korean Meal,0

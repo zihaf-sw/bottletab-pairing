@@ -1,0 +1,165 @@
+{
+  "trad": {
+    "base_auc": 0.7897,
+    "best_auc": 0.7914,
+    "best": {
+      "max_features": 0.5
+    },
+    "all": [
+      {
+        "auc": 0.7897,
+        "params": {}
+      },
+      {
+        "auc": 0.7894,
+        "params": {
+          "max_leaf_nodes": 15
+        }
+      },
+      {
+        "auc": 0.7865,
+        "params": {
+          "max_leaf_nodes": 7,
+          "max_iter": 600
+        }
+      },
+      {
+        "auc": 0.7888,
+        "params": {
+          "min_samples_leaf": 50
+        }
+      },
+      {
+        "auc": 0.7886,
+        "params": {
+          "min_samples_leaf": 100,
+          "max_leaf_nodes": 15
+        }
+      },
+      {
+        "auc": 0.7901,
+        "params": {
+          "learning_rate": 0.03,
+          "max_iter": 800
+        }
+      },
+      {
+        "auc": 0.7894,
+        "params": {
+          "l2_regularization": 5.0
+        }
+      },
+      {
+        "auc": 0.7865,
+        "params": {
+          "max_depth": 4,
+          "max_iter": 600
+        }
+      },
+      {
+        "auc": 0.789,
+        "params": {
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50,
+          "l2_regularization": 5.0
+        }
+      },
+      {
+        "auc": 0.7914,
+        "params": {
+          "max_features": 0.5
+        }
+      },
+      {
+        "auc": 0.791,
+        "params": {
+          "max_features": 0.5,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50
+        }
+      }
+    ]
+  },
+  "beer": {
+    "base_auc": 0.8193,
+    "best_auc": 0.8331,
+    "best": {
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 15
+    },
+    "all": [
+      {
+        "auc": 0.8193,
+        "params": {}
+      },
+      {
+        "auc": 0.821,
+        "params": {
+          "max_leaf_nodes": 15
+        }
+      },
+      {
+        "auc": 0.8213,
+        "params": {
+          "max_leaf_nodes": 7,
+          "max_iter": 600
+        }
+      },
+      {
+        "auc": 0.8251,
+        "params": {
+          "min_samples_leaf": 50
+        }
+      },
+      {
+        "auc": 0.8331,
+        "params": {
+          "min_samples_leaf": 100,
+          "max_leaf_nodes": 15
+        }
+      },
+      {
+        "auc": 0.8153,
+        "params": {
+          "learning_rate": 0.03,
+          "max_iter": 800
+        }
+      },
+      {
+        "auc": 0.8246,
+        "params": {
+          "l2_regularization": 5.0
+        }
+      },
+      {
+        "auc": 0.8216,
+        "params": {
+          "max_depth": 4,
+          "max_iter": 600
+        }
+      },
+      {
+        "auc": 0.8319,
+        "params": {
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50,
+          "l2_regularization": 5.0
+        }
+      },
+      {
+        "auc": 0.8213,
+        "params": {
+          "max_features": 0.5
+        }
+      },
+      {
+        "auc": 0.8277,
+        "params": {
+          "max_features": 0.5,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50
+        }
+      }
+    ]
+  }
+}

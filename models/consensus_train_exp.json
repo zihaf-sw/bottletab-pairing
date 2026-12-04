@@ -1,0 +1,18 @@
+{
+  "A 지금 방식": {
+    "consensus_auc": 0.8561,
+    "trad_auc_old_labels": 0.7914
+  },
+  "B 애매한 행 제외": {
+    "consensus_auc": 0.8482,
+    "trad_auc_old_labels": 0.7836
+  },
+  "C 애매한 행 가중치 0.3": {
+    "consensus_auc": 0.858,
+    "trad_auc_old_labels": 0.7896
+  },
+  "D 합의 정답 2배 + 애매 0.3": {
+    "consensus_auc": 0.8579,
+    "trad_auc_old_labels": 0.7898
+  }
+}

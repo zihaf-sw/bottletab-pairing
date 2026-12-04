@@ -1,0 +1,52 @@
+{
+  "liquors_per_source": {
+    "KATI": 943,
+    "술담화": 306,
+    "키햐": 114,
+    "데일리샷": 26
+  },
+  "pairwise": {
+    "KATI-술담화": {
+      "n": 113,
+      "kappa": 0.209,
+      "jaccard": 0.205,
+      "no_overlap": 0.425
+    },
+    "KATI-키햐": {
+      "n": 79,
+      "kappa": 0.243,
+      "jaccard": 0.216,
+      "no_overlap": 0.468
+    },
+    "KATI-데일리샷": {
+      "n": 23,
+      "kappa": 0.25,
+      "jaccard": 0.23,
+      "no_overlap": 0.261
+    },
+    "술담화-키햐": {
+      "n": 46,
+      "kappa": 0.194,
+      "jaccard": 0.164,
+      "no_overlap": 0.391
+    },
+    "술담화-데일리샷": {
+      "n": 9
+    },
+    "키햐-데일리샷": {
+      "n": 2
+    }
+  },
+  "consensus": {
+    "n_liquors": 207,
+    "n_pairs": 4201,
+    "n_pos": 197,
+    "n_ambiguous": 767,
+    "n_liquors_with_pos": 131,
+    "sources_per_liquor": {
+      "2": 176,
+      "3": 30,
+      "4": 1
+    }
+  }
+}

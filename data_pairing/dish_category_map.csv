@@ -1,0 +1,151 @@
+﻿dish_id,dish_name,food_category,weight
+D01,해물파전,Jeon/Buchim,0.5
+D01,해물파전,Shellfish,0.3
+D01,해물파전,Korean Meal,0.2
+D02,김치전,Jeon/Buchim,0.6
+D02,김치전,Spicy Food,0.2
+D02,김치전,Korean Meal,0.2
+D03,감자전,Jeon/Buchim,0.7
+D03,감자전,Vegetarian,0.1
+D03,감자전,Korean Meal,0.2
+D04,육전,Jeon/Buchim,0.6
+D04,육전,Beef,0.3
+D04,육전,Korean Meal,0.1
+D05,굴전,Jeon/Buchim,0.6
+D05,굴전,Shellfish,0.4
+D06,모둠전,Jeon/Buchim,0.7
+D06,모둠전,Korean Meal,0.3
+D07,녹두빈대떡,Jeon/Buchim,0.7
+D07,녹두빈대떡,Pork,0.3
+D08,두부김치,Pork,0.4
+D08,두부김치,Spicy Food,0.24
+D08,두부김치,Vegetarian,0.16
+D08,두부김치,Korean Meal,0.2
+D09,보쌈,Pork,0.8
+D09,보쌈,Korean Meal,0.2
+D10,족발,Pork,0.64
+D10,족발,Cured Meat,0.16
+D10,족발,Korean Meal,0.2
+D11,제육볶음,Pork,0.4
+D11,제육볶음,Spicy Food,0.4
+D11,제육볶음,Korean Meal,0.2
+D12,닭볶음탕,Poultry,0.4
+D12,닭볶음탕,Spicy Food,0.4
+D12,닭볶음탕,Korean Meal,0.2
+D13,골뱅이무침,Shellfish,0.4
+D13,골뱅이무침,Spicy Food,0.4
+D13,골뱅이무침,Korean Meal,0.2
+D14,오징어볶음,Shellfish,0.4
+D14,오징어볶음,Spicy Food,0.4
+D14,오징어볶음,Korean Meal,0.2
+D15,도토리묵무침,Vegetarian,0.8
+D15,도토리묵무침,Korean Meal,0.2
+D16,어묵탕,Lean Fish,0.48
+D16,어묵탕,Appetizer,0.32
+D16,어묵탕,Korean Meal,0.2
+D17,홍합탕,Shellfish,0.8
+D17,홍합탕,Korean Meal,0.2
+D18,계란말이,Appetizer,0.48
+D18,계란말이,Vegetarian,0.32
+D18,계란말이,Korean Meal,0.2
+D19,닭강정,Poultry,0.4
+D19,닭강정,Snack,0.24
+D19,닭강정,Spicy Food,0.16
+D19,닭강정,Korean Meal,0.2
+D20,후라이드치킨,Poultry,0.48
+D20,후라이드치킨,Snack,0.32
+D20,후라이드치킨,Korean Meal,0.2
+D21,양념치킨,Poultry,0.4
+D21,양념치킨,Snack,0.16
+D21,양념치킨,Spicy Food,0.24
+D21,양념치킨,Korean Meal,0.2
+D22,떡볶이,Spicy Food,0.56
+D22,떡볶이,Snack,0.24
+D22,떡볶이,Korean Meal,0.2
+D23,순대,Pork,0.56
+D23,순대,Snack,0.24
+D23,순대,Korean Meal,0.2
+D24,육회,Beef,0.8
+D24,육회,Korean Meal,0.2
+D25,모둠회,Lean Fish,0.48
+D25,모둠회,Rich Fish,0.32
+D25,모둠회,Korean Meal,0.2
+D26,장어구이,Rich Fish,0.56
+D26,장어구이,Grilled/BBQ,0.24
+D26,장어구이,Korean Meal,0.2
+D27,불고기,Beef,0.56
+D27,불고기,Grilled/BBQ,0.24
+D27,불고기,Korean Meal,0.2
+D28,소갈비찜,Beef,0.8
+D28,소갈비찜,Korean Meal,0.2
+D29,삼겹살구이,Pork,0.48
+D29,삼겹살구이,Grilled/BBQ,0.32
+D29,삼겹살구이,Korean Meal,0.2
+D30,곱창구이,Grilled/BBQ,0.4
+D30,곱창구이,Beef,0.4
+D30,곱창구이,Korean Meal,0.2
+D31,매운닭발,Spicy Food,0.56
+D31,매운닭발,Poultry,0.24
+D31,매운닭발,Korean Meal,0.2
+D32,해물탕,Shellfish,0.48
+D32,해물탕,Spicy Food,0.32
+D32,해물탕,Korean Meal,0.2
+D33,버섯전골,Mushrooms,0.56
+D33,버섯전골,Vegetarian,0.24
+D33,버섯전골,Korean Meal,0.2
+D34,나물 모둠,Vegetarian,0.8
+D34,나물 모둠,Korean Meal,0.2
+D35,잡채,Vegetarian,0.4
+D35,잡채,Beef,0.24
+D35,잡채,Pasta,0.16
+D35,잡채,Korean Meal,0.2
+D36,약과,Sweet Dessert,0.8
+D36,약과,Korean Meal,0.2
+D37,곶감치즈말이,Fruit Dessert,0.6
+D37,곶감치즈말이,Soft Cheese,0.4
+D38,치즈 플래터,Hard Cheese,0.4
+D38,치즈 플래터,Maturated Cheese,0.4
+D38,치즈 플래터,Blue Cheese,0.2
+D39,브리치즈와 꿀,Soft Cheese,0.8
+D39,브리치즈와 꿀,Fruit Dessert,0.2
+D40,하몽과 멜론,Cured Meat,0.8
+D40,하몽과 멜론,Fruit Dessert,0.2
+D41,트러플 감자튀김,Snack,0.7
+D41,트러플 감자튀김,Mushrooms,0.3
+D42,채끝 스테이크,Beef,0.7
+D42,채끝 스테이크,Grilled/BBQ,0.3
+D43,연어 카르파초,Rich Fish,0.7
+D43,연어 카르파초,Appetizer,0.3
+D44,생굴,Shellfish,1.0
+D45,감바스 알 아히요,Shellfish,0.8
+D45,감바스 알 아히요,Appetizer,0.2
+D46,까르보나라,Pasta,0.8
+D46,까르보나라,Cured Meat,0.2
+D47,토마토 파스타,Pasta,0.5
+D47,토마토 파스타,Tomato Dishes,0.5
+D48,마르게리타 피자,Tomato Dishes,0.7
+D48,마르게리타 피자,Soft Cheese,0.3
+D49,시저 샐러드,Vegetarian,0.7
+D49,시저 샐러드,Appetizer,0.3
+D50,리코타 샐러드,Vegetarian,0.6
+D50,리코타 샐러드,Soft Cheese,0.4
+D51,다크초콜릿,Sweet Dessert,1.0
+D52,티라미수,Sweet Dessert,1.0
+D53,마라샹궈,Spicy Food,0.8
+D53,마라샹궈,Beef,0.2
+D54,오리 훈제구이,Game Meat,0.56
+D54,오리 훈제구이,Grilled/BBQ,0.24
+D54,오리 훈제구이,Korean Meal,0.2
+D55,양갈비구이,Lamb,0.8
+D55,양갈비구이,Grilled/BBQ,0.2
+D56,가리비 버터구이,Shellfish,1.0
+D57,감자 뇨끼 크림,Pasta,1.0
+D58,새우튀김,Shellfish,0.48
+D58,새우튀김,Snack,0.32
+D58,새우튀김,Korean Meal,0.2
+D59,김치찌개,Pork,0.4
+D59,김치찌개,Spicy Food,0.4
+D59,김치찌개,Korean Meal,0.2
+D60,파김치 수육,Pork,0.56
+D60,파김치 수육,Spicy Food,0.24
+D60,파김치 수육,Korean Meal,0.2

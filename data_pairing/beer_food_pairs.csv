@@ -1,0 +1,834 @@
+﻿liquor_id,food_category,label
+B01,Beef,0
+B02,Beef,0
+B03,Beef,0
+B04,Beef,0
+B06,Beef,0
+B07,Beef,0
+B08,Beef,1
+B09,Beef,0
+B101,Beef,0
+B103,Beef,0
+B104,Beef,0
+B106,Beef,0
+B108,Beef,0
+B10,Beef,0
+B110,Beef,0
+B111,Beef,0
+B112,Beef,0
+B113,Beef,0
+B117,Beef,0
+B11,Beef,0
+B120,Beef,0
+B121,Beef,0
+B124,Beef,0
+B125,Beef,0
+B126,Beef,1
+B127,Beef,0
+B128,Beef,0
+B12,Beef,0
+B131,Beef,0
+B134,Beef,0
+B135,Beef,0
+B136,Beef,0
+B137,Beef,0
+B13,Beef,0
+B140,Beef,0
+B141,Beef,0
+B144,Beef,0
+B145,Beef,1
+B146,Beef,0
+B147,Beef,0
+B148,Beef,0
+B14,Beef,0
+B15,Beef,0
+B16,Beef,0
+B17,Beef,0
+B18,Beef,0
+B19,Beef,0
+B21,Beef,1
+B22,Beef,1
+B25,Beef,0
+B26,Beef,0
+B27,Beef,0
+B28,Beef,0
+B29,Beef,0
+B30,Beef,0
+B31,Beef,0
+B32,Beef,0
+B33,Beef,0
+B34,Beef,0
+B35,Beef,0
+B37,Beef,0
+B38,Beef,0
+B39,Beef,0
+B40,Beef,0
+B41,Beef,0
+B42,Beef,0
+B43,Beef,0
+B44,Beef,0
+B45,Beef,0
+B46,Beef,0
+B47,Beef,0
+B48,Beef,0
+B49,Beef,0
+B50,Beef,0
+B51,Beef,0
+B52,Beef,0
+B53,Beef,0
+B54,Beef,0
+B55,Beef,0
+B56,Beef,0
+B57,Beef,0
+B58,Beef,0
+B59,Beef,0
+B60,Beef,0
+B61,Beef,0
+B62,Beef,0
+B63,Beef,0
+B64,Beef,0
+B65,Beef,0
+B66,Beef,0
+B67,Beef,0
+B68,Beef,0
+B69,Beef,0
+B70,Beef,0
+B71,Beef,0
+B72,Beef,0
+B73,Beef,0
+B74,Beef,0
+B75,Beef,0
+B76_77,Beef,0
+B79,Beef,0
+B80,Beef,0
+B81,Beef,0
+B82,Beef,0
+B84,Beef,0
+B85,Beef,1
+B86,Beef,0
+B87,Beef,0
+B88,Beef,0
+B89,Beef,0
+B90,Beef,0
+B92,Beef,0
+B93,Beef,0
+B94,Beef,0
+B95,Beef,0
+B96,Beef,0
+B97,Beef,0
+B98,Beef,0
+B99,Beef,0
+B01,Cured Meat,0
+B02,Cured Meat,0
+B03,Cured Meat,0
+B04,Cured Meat,0
+B06,Cured Meat,1
+B07,Cured Meat,0
+B08,Cured Meat,0
+B09,Cured Meat,0
+B101,Cured Meat,0
+B103,Cured Meat,0
+B104,Cured Meat,0
+B106,Cured Meat,0
+B108,Cured Meat,0
+B10,Cured Meat,0
+B110,Cured Meat,0
+B111,Cured Meat,0
+B112,Cured Meat,0
+B113,Cured Meat,0
+B117,Cured Meat,0
+B11,Cured Meat,0
+B120,Cured Meat,1
+B121,Cured Meat,0
+B124,Cured Meat,0
+B125,Cured Meat,0
+B126,Cured Meat,0
+B127,Cured Meat,0
+B128,Cured Meat,0
+B12,Cured Meat,0
+B131,Cured Meat,0
+B134,Cured Meat,0
+B135,Cured Meat,0
+B136,Cured Meat,0
+B137,Cured Meat,0
+B13,Cured Meat,0
+B140,Cured Meat,0
+B141,Cured Meat,0
+B144,Cured Meat,0
+B145,Cured Meat,0
+B146,Cured Meat,0
+B147,Cured Meat,0
+B148,Cured Meat,1
+B14,Cured Meat,0
+B15,Cured Meat,0
+B16,Cured Meat,0
+B17,Cured Meat,1
+B18,Cured Meat,0
+B19,Cured Meat,0
+B21,Cured Meat,0
+B22,Cured Meat,1
+B25,Cured Meat,0
+B26,Cured Meat,0
+B27,Cured Meat,0
+B28,Cured Meat,0
+B29,Cured Meat,0
+B30,Cured Meat,0
+B31,Cured Meat,0
+B32,Cured Meat,0
+B33,Cured Meat,0
+B34,Cured Meat,0
+B35,Cured Meat,0
+B37,Cured Meat,0
+B38,Cured Meat,0
+B39,Cured Meat,0
+B40,Cured Meat,0
+B41,Cured Meat,0
+B42,Cured Meat,0
+B43,Cured Meat,0
+B44,Cured Meat,0
+B45,Cured Meat,0
+B46,Cured Meat,0
+B47,Cured Meat,0
+B48,Cured Meat,0
+B49,Cured Meat,0
+B50,Cured Meat,0
+B51,Cured Meat,0
+B52,Cured Meat,0
+B53,Cured Meat,0
+B54,Cured Meat,0
+B55,Cured Meat,0
+B56,Cured Meat,0
+B57,Cured Meat,0
+B58,Cured Meat,0
+B59,Cured Meat,0
+B60,Cured Meat,0
+B61,Cured Meat,0
+B62,Cured Meat,0
+B63,Cured Meat,0
+B64,Cured Meat,0
+B65,Cured Meat,0
+B66,Cured Meat,0
+B67,Cured Meat,0
+B68,Cured Meat,0
+B69,Cured Meat,0
+B70,Cured Meat,0
+B71,Cured Meat,0
+B72,Cured Meat,0
+B73,Cured Meat,0
+B74,Cured Meat,0
+B75,Cured Meat,0
+B76_77,Cured Meat,0
+B79,Cured Meat,0
+B80,Cured Meat,0
+B81,Cured Meat,0
+B82,Cured Meat,0
+B84,Cured Meat,0
+B85,Cured Meat,0
+B86,Cured Meat,0
+B87,Cured Meat,0
+B88,Cured Meat,0
+B89,Cured Meat,0
+B90,Cured Meat,0
+B92,Cured Meat,0
+B93,Cured Meat,0
+B94,Cured Meat,0
+B95,Cured Meat,0
+B96,Cured Meat,0
+B97,Cured Meat,0
+B98,Cured Meat,0
+B99,Cured Meat,0
+B01,Hard Cheese,0
+B02,Hard Cheese,0
+B03,Hard Cheese,0
+B04,Hard Cheese,1
+B06,Hard Cheese,0
+B07,Hard Cheese,0
+B08,Hard Cheese,0
+B09,Hard Cheese,0
+B101,Hard Cheese,1
+B103,Hard Cheese,1
+B104,Hard Cheese,1
+B106,Hard Cheese,1
+B108,Hard Cheese,1
+B10,Hard Cheese,1
+B110,Hard Cheese,1
+B111,Hard Cheese,0
+B112,Hard Cheese,1
+B113,Hard Cheese,1
+B117,Hard Cheese,0
+B11,Hard Cheese,0
+B120,Hard Cheese,0
+B121,Hard Cheese,1
+B124,Hard Cheese,0
+B125,Hard Cheese,0
+B126,Hard Cheese,1
+B127,Hard Cheese,0
+B128,Hard Cheese,0
+B12,Hard Cheese,1
+B131,Hard Cheese,1
+B134,Hard Cheese,0
+B135,Hard Cheese,1
+B136,Hard Cheese,0
+B137,Hard Cheese,0
+B13,Hard Cheese,0
+B140,Hard Cheese,0
+B141,Hard Cheese,0
+B144,Hard Cheese,1
+B145,Hard Cheese,0
+B146,Hard Cheese,1
+B147,Hard Cheese,1
+B148,Hard Cheese,1
+B14,Hard Cheese,1
+B15,Hard Cheese,0
+B16,Hard Cheese,1
+B17,Hard Cheese,0
+B18,Hard Cheese,0
+B19,Hard Cheese,1
+B21,Hard Cheese,0
+B22,Hard Cheese,0
+B25,Hard Cheese,0
+B26,Hard Cheese,0
+B27,Hard Cheese,0
+B28,Hard Cheese,0
+B29,Hard Cheese,1
+B30,Hard Cheese,1
+B31,Hard Cheese,1
+B32,Hard Cheese,0
+B33,Hard Cheese,0
+B34,Hard Cheese,1
+B35,Hard Cheese,0
+B37,Hard Cheese,0
+B38,Hard Cheese,0
+B39,Hard Cheese,1
+B40,Hard Cheese,0
+B41,Hard Cheese,1
+B42,Hard Cheese,1
+B43,Hard Cheese,0
+B44,Hard Cheese,0
+B45,Hard Cheese,1
+B46,Hard Cheese,1
+B47,Hard Cheese,0
+B48,Hard Cheese,1
+B49,Hard Cheese,0
+B50,Hard Cheese,0
+B51,Hard Cheese,0
+B52,Hard Cheese,1
+B53,Hard Cheese,0
+B54,Hard Cheese,1
+B55,Hard Cheese,1
+B56,Hard Cheese,1
+B57,Hard Cheese,1
+B58,Hard Cheese,1
+B59,Hard Cheese,1
+B60,Hard Cheese,0
+B61,Hard Cheese,1
+B62,Hard Cheese,0
+B63,Hard Cheese,1
+B64,Hard Cheese,1
+B65,Hard Cheese,0
+B66,Hard Cheese,1
+B67,Hard Cheese,1
+B68,Hard Cheese,0
+B69,Hard Cheese,1
+B70,Hard Cheese,1
+B71,Hard Cheese,1
+B72,Hard Cheese,1
+B73,Hard Cheese,1
+B74,Hard Cheese,1
+B75,Hard Cheese,0
+B76_77,Hard Cheese,0
+B79,Hard Cheese,1
+B80,Hard Cheese,1
+B81,Hard Cheese,1
+B82,Hard Cheese,1
+B84,Hard Cheese,1
+B85,Hard Cheese,1
+B86,Hard Cheese,1
+B87,Hard Cheese,1
+B88,Hard Cheese,1
+B89,Hard Cheese,1
+B90,Hard Cheese,1
+B92,Hard Cheese,1
+B93,Hard Cheese,1
+B94,Hard Cheese,0
+B95,Hard Cheese,0
+B96,Hard Cheese,0
+B97,Hard Cheese,0
+B98,Hard Cheese,1
+B99,Hard Cheese,1
+B01,Poultry,0
+B02,Poultry,1
+B03,Poultry,0
+B04,Poultry,0
+B06,Poultry,0
+B07,Poultry,0
+B08,Poultry,0
+B09,Poultry,1
+B101,Poultry,0
+B103,Poultry,0
+B104,Poultry,0
+B106,Poultry,0
+B108,Poultry,0
+B10,Poultry,0
+B110,Poultry,0
+B111,Poultry,1
+B112,Poultry,0
+B113,Poultry,0
+B117,Poultry,1
+B11,Poultry,0
+B120,Poultry,0
+B121,Poultry,1
+B124,Poultry,0
+B125,Poultry,0
+B126,Poultry,0
+B127,Poultry,1
+B128,Poultry,0
+B12,Poultry,0
+B131,Poultry,0
+B134,Poultry,1
+B135,Poultry,0
+B136,Poultry,0
+B137,Poultry,0
+B13,Poultry,0
+B140,Poultry,0
+B141,Poultry,0
+B144,Poultry,0
+B145,Poultry,0
+B146,Poultry,0
+B147,Poultry,1
+B148,Poultry,0
+B14,Poultry,0
+B15,Poultry,0
+B16,Poultry,0
+B17,Poultry,0
+B18,Poultry,1
+B19,Poultry,1
+B21,Poultry,0
+B22,Poultry,0
+B25,Poultry,0
+B26,Poultry,0
+B27,Poultry,1
+B28,Poultry,1
+B29,Poultry,0
+B30,Poultry,1
+B31,Poultry,0
+B32,Poultry,0
+B33,Poultry,1
+B34,Poultry,0
+B35,Poultry,0
+B37,Poultry,1
+B38,Poultry,1
+B39,Poultry,0
+B40,Poultry,0
+B41,Poultry,0
+B42,Poultry,1
+B43,Poultry,1
+B44,Poultry,1
+B45,Poultry,0
+B46,Poultry,1
+B47,Poultry,1
+B48,Poultry,1
+B49,Poultry,1
+B50,Poultry,1
+B51,Poultry,1
+B52,Poultry,0
+B53,Poultry,1
+B54,Poultry,0
+B55,Poultry,0
+B56,Poultry,1
+B57,Poultry,0
+B58,Poultry,0
+B59,Poultry,0
+B60,Poultry,1
+B61,Poultry,0
+B62,Poultry,0
+B63,Poultry,1
+B64,Poultry,0
+B65,Poultry,0
+B66,Poultry,0
+B67,Poultry,0
+B68,Poultry,1
+B69,Poultry,1
+B70,Poultry,0
+B71,Poultry,0
+B72,Poultry,1
+B73,Poultry,1
+B74,Poultry,0
+B75,Poultry,0
+B76_77,Poultry,0
+B79,Poultry,0
+B80,Poultry,0
+B81,Poultry,0
+B82,Poultry,0
+B84,Poultry,0
+B85,Poultry,0
+B86,Poultry,0
+B87,Poultry,1
+B88,Poultry,0
+B89,Poultry,0
+B90,Poultry,0
+B92,Poultry,0
+B93,Poultry,0
+B94,Poultry,1
+B95,Poultry,0
+B96,Poultry,0
+B97,Poultry,0
+B98,Poultry,1
+B99,Poultry,0
+B01,Snack,0
+B02,Snack,0
+B03,Snack,0
+B04,Snack,0
+B06,Snack,0
+B07,Snack,0
+B08,Snack,0
+B09,Snack,0
+B101,Snack,0
+B103,Snack,0
+B104,Snack,0
+B106,Snack,0
+B108,Snack,0
+B10,Snack,0
+B110,Snack,0
+B111,Snack,0
+B112,Snack,0
+B113,Snack,0
+B117,Snack,0
+B11,Snack,0
+B120,Snack,0
+B121,Snack,0
+B124,Snack,0
+B125,Snack,0
+B126,Snack,0
+B127,Snack,0
+B128,Snack,0
+B12,Snack,0
+B131,Snack,0
+B134,Snack,0
+B135,Snack,0
+B136,Snack,0
+B137,Snack,0
+B13,Snack,1
+B140,Snack,1
+B141,Snack,0
+B144,Snack,0
+B145,Snack,0
+B146,Snack,0
+B147,Snack,0
+B148,Snack,0
+B14,Snack,0
+B15,Snack,0
+B16,Snack,0
+B17,Snack,0
+B18,Snack,0
+B19,Snack,0
+B21,Snack,0
+B22,Snack,0
+B25,Snack,0
+B26,Snack,0
+B27,Snack,0
+B28,Snack,0
+B29,Snack,0
+B30,Snack,0
+B31,Snack,0
+B32,Snack,1
+B33,Snack,0
+B34,Snack,0
+B35,Snack,0
+B37,Snack,0
+B38,Snack,0
+B39,Snack,0
+B40,Snack,0
+B41,Snack,0
+B42,Snack,0
+B43,Snack,0
+B44,Snack,0
+B45,Snack,0
+B46,Snack,0
+B47,Snack,0
+B48,Snack,0
+B49,Snack,0
+B50,Snack,0
+B51,Snack,0
+B52,Snack,0
+B53,Snack,0
+B54,Snack,0
+B55,Snack,0
+B56,Snack,0
+B57,Snack,0
+B58,Snack,0
+B59,Snack,0
+B60,Snack,0
+B61,Snack,0
+B62,Snack,0
+B63,Snack,0
+B64,Snack,0
+B65,Snack,0
+B66,Snack,0
+B67,Snack,0
+B68,Snack,0
+B69,Snack,0
+B70,Snack,0
+B71,Snack,0
+B72,Snack,0
+B73,Snack,0
+B74,Snack,0
+B75,Snack,0
+B76_77,Snack,0
+B79,Snack,0
+B80,Snack,0
+B81,Snack,0
+B82,Snack,0
+B84,Snack,0
+B85,Snack,0
+B86,Snack,0
+B87,Snack,0
+B88,Snack,0
+B89,Snack,0
+B90,Snack,0
+B92,Snack,0
+B93,Snack,0
+B94,Snack,0
+B95,Snack,0
+B96,Snack,0
+B97,Snack,0
+B98,Snack,0
+B99,Snack,0
+B01,Tomato Dishes,1
+B02,Tomato Dishes,0
+B03,Tomato Dishes,0
+B04,Tomato Dishes,0
+B06,Tomato Dishes,0
+B07,Tomato Dishes,0
+B08,Tomato Dishes,0
+B09,Tomato Dishes,0
+B101,Tomato Dishes,0
+B103,Tomato Dishes,0
+B104,Tomato Dishes,0
+B106,Tomato Dishes,0
+B108,Tomato Dishes,0
+B10,Tomato Dishes,0
+B110,Tomato Dishes,0
+B111,Tomato Dishes,0
+B112,Tomato Dishes,0
+B113,Tomato Dishes,0
+B117,Tomato Dishes,1
+B11,Tomato Dishes,0
+B120,Tomato Dishes,0
+B121,Tomato Dishes,0
+B124,Tomato Dishes,0
+B125,Tomato Dishes,1
+B126,Tomato Dishes,0
+B127,Tomato Dishes,0
+B128,Tomato Dishes,0
+B12,Tomato Dishes,0
+B131,Tomato Dishes,0
+B134,Tomato Dishes,0
+B135,Tomato Dishes,1
+B136,Tomato Dishes,1
+B137,Tomato Dishes,0
+B13,Tomato Dishes,0
+B140,Tomato Dishes,0
+B141,Tomato Dishes,0
+B144,Tomato Dishes,0
+B145,Tomato Dishes,0
+B146,Tomato Dishes,0
+B147,Tomato Dishes,0
+B148,Tomato Dishes,0
+B14,Tomato Dishes,0
+B15,Tomato Dishes,0
+B16,Tomato Dishes,0
+B17,Tomato Dishes,0
+B18,Tomato Dishes,0
+B19,Tomato Dishes,0
+B21,Tomato Dishes,0
+B22,Tomato Dishes,0
+B25,Tomato Dishes,0
+B26,Tomato Dishes,0
+B27,Tomato Dishes,0
+B28,Tomato Dishes,0
+B29,Tomato Dishes,0
+B30,Tomato Dishes,0
+B31,Tomato Dishes,0
+B32,Tomato Dishes,0
+B33,Tomato Dishes,0
+B34,Tomato Dishes,0
+B35,Tomato Dishes,0
+B37,Tomato Dishes,0
+B38,Tomato Dishes,0
+B39,Tomato Dishes,0
+B40,Tomato Dishes,0
+B41,Tomato Dishes,0
+B42,Tomato Dishes,0
+B43,Tomato Dishes,0
+B44,Tomato Dishes,0
+B45,Tomato Dishes,0
+B46,Tomato Dishes,0
+B47,Tomato Dishes,0
+B48,Tomato Dishes,0
+B49,Tomato Dishes,0
+B50,Tomato Dishes,0
+B51,Tomato Dishes,0
+B52,Tomato Dishes,0
+B53,Tomato Dishes,0
+B54,Tomato Dishes,0
+B55,Tomato Dishes,0
+B56,Tomato Dishes,0
+B57,Tomato Dishes,0
+B58,Tomato Dishes,0
+B59,Tomato Dishes,0
+B60,Tomato Dishes,0
+B61,Tomato Dishes,0
+B62,Tomato Dishes,0
+B63,Tomato Dishes,0
+B64,Tomato Dishes,1
+B65,Tomato Dishes,0
+B66,Tomato Dishes,0
+B67,Tomato Dishes,0
+B68,Tomato Dishes,0
+B69,Tomato Dishes,0
+B70,Tomato Dishes,0
+B71,Tomato Dishes,0
+B72,Tomato Dishes,0
+B73,Tomato Dishes,0
+B74,Tomato Dishes,0
+B75,Tomato Dishes,0
+B76_77,Tomato Dishes,0
+B79,Tomato Dishes,0
+B80,Tomato Dishes,0
+B81,Tomato Dishes,0
+B82,Tomato Dishes,0
+B84,Tomato Dishes,0
+B85,Tomato Dishes,0
+B86,Tomato Dishes,0
+B87,Tomato Dishes,0
+B88,Tomato Dishes,0
+B89,Tomato Dishes,0
+B90,Tomato Dishes,0
+B92,Tomato Dishes,0
+B93,Tomato Dishes,0
+B94,Tomato Dishes,0
+B95,Tomato Dishes,0
+B96,Tomato Dishes,0
+B97,Tomato Dishes,0
+B98,Tomato Dishes,0
+B99,Tomato Dishes,0
+B01,Vegetarian,0
+B02,Vegetarian,0
+B03,Vegetarian,0
+B04,Vegetarian,0
+B06,Vegetarian,0
+B07,Vegetarian,0
+B08,Vegetarian,0
+B09,Vegetarian,0
+B101,Vegetarian,0
+B103,Vegetarian,0
+B104,Vegetarian,0
+B106,Vegetarian,0
+B108,Vegetarian,0
+B10,Vegetarian,0
+B110,Vegetarian,0
+B111,Vegetarian,0
+B112,Vegetarian,0
+B113,Vegetarian,0
+B117,Vegetarian,0
+B11,Vegetarian,0
+B120,Vegetarian,0
+B121,Vegetarian,0
+B124,Vegetarian,1
+B125,Vegetarian,1
+B126,Vegetarian,1
+B127,Vegetarian,0
+B128,Vegetarian,0
+B12,Vegetarian,0
+B131,Vegetarian,0
+B134,Vegetarian,0
+B135,Vegetarian,0
+B136,Vegetarian,0
+B137,Vegetarian,0
+B13,Vegetarian,0
+B140,Vegetarian,0
+B141,Vegetarian,0
+B144,Vegetarian,0
+B145,Vegetarian,0
+B146,Vegetarian,0
+B147,Vegetarian,0
+B148,Vegetarian,0
+B14,Vegetarian,0
+B15,Vegetarian,1
+B16,Vegetarian,0
+B17,Vegetarian,0
+B18,Vegetarian,0
+B19,Vegetarian,0
+B21,Vegetarian,0
+B22,Vegetarian,0
+B25,Vegetarian,0
+B26,Vegetarian,0
+B27,Vegetarian,0
+B28,Vegetarian,0
+B29,Vegetarian,0
+B30,Vegetarian,0
+B31,Vegetarian,0
+B32,Vegetarian,0
+B33,Vegetarian,0
+B34,Vegetarian,0
+B35,Vegetarian,0
+B37,Vegetarian,0
+B38,Vegetarian,0
+B39,Vegetarian,0
+B40,Vegetarian,0
+B41,Vegetarian,0
+B42,Vegetarian,0
+B43,Vegetarian,0
+B44,Vegetarian,0
+B45,Vegetarian,0
+B46,Vegetarian,0
+B47,Vegetarian,0
+B48,Vegetarian,0
+B49,Vegetarian,0
+B50,Vegetarian,0
+B51,Vegetarian,0
+B52,Vegetarian,0
+B53,Vegetarian,0
+B54,Vegetarian,0
+B55,Vegetarian,0
+B56,Vegetarian,0
+B57,Vegetarian,0
+B58,Vegetarian,0
+B59,Vegetarian,0
+B60,Vegetarian,0
+B61,Vegetarian,0
+B62,Vegetarian,0
+B63,Vegetarian,0
+B64,Vegetarian,0
+B65,Vegetarian,0
+B66,Vegetarian,0
+B67,Vegetarian,0
+B68,Vegetarian,0
+B69,Vegetarian,0
+B70,Vegetarian,1
+B71,Vegetarian,0
+B72,Vegetarian,0
+B73,Vegetarian,0
+B74,Vegetarian,0
+B75,Vegetarian,0
+B76_77,Vegetarian,0
+B79,Vegetarian,0
+B80,Vegetarian,0
+B81,Vegetarian,0
+B82,Vegetarian,0
+B84,Vegetarian,0
+B85,Vegetarian,0
+B86,Vegetarian,0
+B87,Vegetarian,0
+B88,Vegetarian,0
+B89,Vegetarian,0
+B90,Vegetarian,0
+B92,Vegetarian,1
+B93,Vegetarian,0
+B94,Vegetarian,0
+B95,Vegetarian,0
+B96,Vegetarian,0
+B97,Vegetarian,0
+B98,Vegetarian,0
+B99,Vegetarian,0

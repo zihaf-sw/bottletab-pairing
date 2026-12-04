@@ -1,0 +1,72 @@
+{
+  "top2 (지금)": {
+    "pos_rate": 0.378,
+    "auc": 0.8,
+    "between_beer_auc": 0.5286,
+    "hit3": 0.6531,
+    "hit3_random": 0.657,
+    "hit3_minus_random": -0.0039,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8574
+  },
+  "비율 25% 이상": {
+    "pos_rate": 0.21,
+    "auc": 0.835,
+    "between_beer_auc": 0.5817,
+    "hit3": 0.5306,
+    "hit3_random": 0.4418,
+    "hit3_minus_random": 0.0888,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8535
+  },
+  "비율 20% 이상": {
+    "pos_rate": 0.313,
+    "auc": 0.8111,
+    "between_beer_auc": 0.5649,
+    "hit3": 0.5306,
+    "hit3_random": 0.5844,
+    "hit3_minus_random": -0.0538,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8582
+  },
+  "비율 15% 이상": {
+    "pos_rate": 0.457,
+    "auc": 0.7954,
+    "between_beer_auc": 0.566,
+    "hit3": 0.898,
+    "hit3_random": 0.7726,
+    "hit3_minus_random": 0.1253,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8591
+  },
+  "top1 + 비율 20% 이상": {
+    "pos_rate": 0.316,
+    "auc": 0.8163,
+    "between_beer_auc": 0.5597,
+    "hit3": 0.5306,
+    "hit3_random": 0.5865,
+    "hit3_minus_random": -0.0558,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8612
+  },
+  "평균 맥주보다 1.2배 이상 (예전 방식 계열)": {
+    "pos_rate": 0.378,
+    "auc": 0.5996,
+    "between_beer_auc": 0.5239,
+    "hit3": 0.449,
+    "hit3_random": 0.7606,
+    "hit3_minus_random": -0.3117,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8641
+  },
+  "맥주 안 비율 상위 + 평균 대비 1배 이상": {
+    "pos_rate": 0.395,
+    "auc": 0.6213,
+    "between_beer_auc": 0.5016,
+    "hit3": 0.6531,
+    "hit3_random": 0.7763,
+    "hit3_minus_random": -0.1232,
+    "n_dish": 49,
+    "craftbeer_auc": 0.8601
+  }
+}

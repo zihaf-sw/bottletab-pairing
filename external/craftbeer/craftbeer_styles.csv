@@ -1,0 +1,81 @@
+﻿style_slug,url,style,food_pairings,Color,Clarity,Body
+honey-beer,https://www.craftbeer.com/styles/honey-beer,Honey Beer,Bruschetta;Ricotta;Lemon Basil Gelato,Varies,Varies,Varies
+european-style-export,https://www.craftbeer.com/styles/european-style-export,European-Style Export,Grilled Steak;Chèvre;Bread Pudding,Straw to Deep Gold,Clear,Moderate
+american-style-wheat-wine-ale,https://www.craftbeer.com/styles/american-style-wheat-wine-ale,American-Style Wheat Wine Ale,Smoked Trout;Asiago;Peach Sorbet,Gold to Light Brown,Slight Haze,Mouth-Coating
+german-style-weizenbock,https://www.craftbeer.com/styles/german-style-weizenbock,German-Style Weizenbock,Chicken and Dumplings;Manchego;Banana Bread,Gold to Very Dark,Hazy,Moderate to Mouth-Coating
+belgian-style-blonde-ale,https://www.craftbeer.com/styles/belgian-style-blonde-ale,Belgian-Style Blonde Ale,Sweet and Sour Chicken;Brie;Angel Food Cake,Pale to Light Amber,Clear to Brilliant,Soft to Moderate
+herb-and-spice-beer,https://www.craftbeer.com/styles/herb-and-spice-beer,Herb and Spice Beer,Varies;Varies;Varies,Any range of color depending on the underlying style,Varies,Varies
+berliner-style-weisse,https://www.craftbeer.com/styles/berliner-style-weisse,Berliner-Style Weisse,Aged Ham on Pretzel Bread;Havarti;Cheesecake with Raspberries,Straw to Pale,Clear to Hazy,Drying
+german-style-heller-bock-maibock,https://www.craftbeer.com/styles/german-style-heller-bock-maibock,German-Style Maibock,Ham;Swiss;White Chocolate Cheesecake,Pale to Light Amber,Clear,Soft
+robust-porter,https://www.craftbeer.com/styles/robust-porter,Robust Porter,Roasted or Grilled Meats;Gruyere;Chocolate Peanut Butter Cookies,Very Dark to Black,Opaque,Mouth-Coating
+scotch-ale-wee-heavy,https://www.craftbeer.com/styles/scotch-ale-wee-heavy,Scotch Ale/Wee Heavy,Variety of Meats and Game;Pungent Cheeses;Creamy Desserts with Fruit,Light Reddish Brown to Very Dark,Clear,Mouth-Coating
+irish-style-dry-stout,https://www.craftbeer.com/styles/irish-style-dry-stout,Irish-Style Dry Stout,"Seafood (Oysters), Ham;Irish Cheddar;Chocolate Desserts",Black,Clear to Opaque,Soft to Mouth-Coating
+english-style-oatmeal-stout,https://www.craftbeer.com/styles/english-style-oatmeal-stout,English-Style Oatmeal Stout,Chicken in Mole Sauce;Aged Cheddar;Sweet Potato Cheesecake,Dark Brown to Black,Opaque,Mouth-Coating
+english-style-sweet-stout-milk-stout,https://www.craftbeer.com/styles/english-style-sweet-stout-milk-stout,English-Style Sweet Stout (Milk Stout),"Mexican Mole, Spicy BBQ;Buttery Cheddar;Chocolate Cake, Ice Cream",Black,Opaque,Mouth-Coating
+fruit-field-or-flavored,https://www.craftbeer.com/styles/fruit-field-or-flavored,Fruit and Field Beer,Salads;Creamy Cheeses;Vanilla Ice Cream,Pale to Very Dark,Varies,Varies
+german-style-bock,https://www.craftbeer.com/styles/german-style-bock,German-Style Bock,Grilled Rib-Eye;Aged Swiss;Chocolate,Dark Brown to Very Dark,Clear,Soft
+belgian-style-dubbel,https://www.craftbeer.com/styles/belgian-style-dubbel,Belgian-Style Dubbel,Apple-Smoked Sausage;Washed-Rind Cheeses;Milk Chocolate,Brown to Very Dark,Clear to Slight Haze,Mouth-Coating
+belgian-style-wit,https://www.craftbeer.com/styles/belgian-style-wit,Belgian-Style Witbier,Moules and Frites;Mascarpone;Panna Cotta,Straw to Pale,Hazy,Drying
+baltic-style-porter,https://www.craftbeer.com/styles/baltic-style-porter,Baltic-Style Porter,Prime Rib;Aged Gouda;Deconstructed S'mores,Very Deep Ruby or Garnet to Black,Clear to Opaque,Mouth-Coating
+american-imperial-porter,https://www.craftbeer.com/styles/american-imperial-porter,American Imperial Porter,Chicken Mole Enchiladas;Smoked Gouda;Blondie Butterscotch Brownies,Black,Opaque,Mouth-Coating
+blonde-ale,https://www.craftbeer.com/styles/blonde-ale,Blonde Ale,Spaghetti and Meatballs;Pepper Jack;Sugar Cookies,Straw to Light Amber,Brilliant to Slight Haze,Soft
+english-style-dark-mild,https://www.craftbeer.com/styles/english-style-dark-mild,English-Style Mild,Mushrooms and Wild Game;Mild Cheddar;Dark Fruit Tart,Reddish Brown to Very Dark,Clear to Slight Haze,Soft to Mouth-Coating
+american-imperial-stout,https://www.craftbeer.com/styles/american-imperial-stout,American Imperial Stout,Foie Gras;Aged Cheeses;Flour-less Chocolate Cake,Black,Opaque,Mouth-Coating
+vienna-style-lager,https://www.craftbeer.com/styles/vienna-style-lager,Vienna-Style Lager,Grilled Meats and Vegetables;Mild Cheeses;Almond Biscotti,Copper to Reddish Brown,Brilliant to Clear,Soft
+german-style-dunkelweizen,https://www.craftbeer.com/styles/german-style-dunkelweizen,German-Style Dunkelweizen,Roasted Chicken;Gouda;Banana Cream Pie,Copper-Brown to Very Dark,Slight Haze to Hazy,Moderate to Mouth-Coating
+irish-style-red,https://www.craftbeer.com/styles/irish-style-red,Irish-Style Red Beer,Roasted Vegetables;Cheddar;Poached Pears,Copper-Red to Reddish Brown,Clear to Hazy,Soft to Moderate
+english-style-brown-porter,https://www.craftbeer.com/styles/english-style-brown-porter,English-Style Brown Porter,Roasted or Grilled Meats;Gruyere;Chocolate Peanut Butter Cookies,Dark Brown (may have red tint) to Very Dark,Opaque,Mouth-Coating
+american-india-pale-ale,https://www.craftbeer.com/styles/american-india-pale-ale,American IPA,Spicy Tuna Roll;Blue Cheeses;Persimmon Rice Pudding,"Gold to Copper, Red/Brown",Clear to Slight Haze,Soft to Sticky
+american-lager,https://www.craftbeer.com/styles/american-lager,American Lager,Pho;Smear Ripened Cheeses;Kettle Corn Balls,Straw to Gold,Brilliant to Clear,Drying
+rye-beer,https://www.craftbeer.com/styles/rye-beer,Rye Beer,Jerk Chicken;Wensleydale;Savory Bread Pudding,Inclusion of rye can create a wide range of color. Lighter versions: Straw to Copper. Darker versions: Dark Amber to Dark Brown,Varies,Varies
+smoke-porter,https://www.craftbeer.com/styles/smoke-porter,Smoke Porter,Grilled Sausage;Red Dragon Cheddar;S'mores,Dark Brown to Black,Varies,Soft
+smoke-beer,https://www.craftbeer.com/styles/smoke-beer,Smoke Beer,Grilled Vegetables;Parmesan;Gingerbread Cookies,Varies,Varies,Varies
+pumpkin-beers,https://www.craftbeer.com/styles/pumpkin-beers,Pumpkin Beer,Roasted Turkey;Camembert;Coffee Ice Cream,Any range of color depending on the underlying style,Varies,Varies
+session-beer,https://www.craftbeer.com/styles/session-beer,Session Beer,Varies;Varies;Varies,Varies,Varies,Varies
+american-cream-ale,https://www.craftbeer.com/styles/american-cream-ale,American Cream Ale,"Salads, Mild Shellfish;Monterey Jack;Lemon Custard Tart",Straw to Gold,Brilliant,Soft
+biere-de-garde,https://www.craftbeer.com/styles/biere-de-garde,French-Style Biere de Garde,Roasted Lamb with Mint;Soft Ripened Cheeses;Pecan Pie,Light Amber to Chestnut Brown or Red,Clear to Slight Haze,Soft to Mouth-Coating
+english-style-bitter,https://www.craftbeer.com/styles/english-style-bitter,English-Style Bitter,"Roasted Chicken, Fish and Chips;Firm English Cheeses;Oatmeal Raisin Walnut Cookies",Gold to Copper,Clear to Brilliant,Drying to Soft
+american-brown-ale,https://www.craftbeer.com/styles/american-brown-ale,American Brown Ale,Grilled Meats and Vegetables;Aged Gouda;Pear Fritters,Deep Copper to Very Dark Brown,Clear,Varies
+american-barley-wine,https://www.craftbeer.com/styles/american-barley-wine,American Barley Wine,Beef Cheek;Strong Blue Cheeses;Rich Desserts,Amber to Deep Red or Copper-Garnet,Clear to Brilliant,Mouth-Coating to Sticky
+american-black-ale,https://www.craftbeer.com/styles/american-black-ale,American Black Ale,"Grilled Shrimp and Grits;Blue Cheeses, Aged Gouda;Chocolate Truffles",Very Dark to Black,Clear to Opaque,Soft
+belgian-style-pale-ale,https://www.craftbeer.com/styles/belgian-style-pale-ale,Belgian-Style Pale Ale,Tempura Fried Fish and Chips;Taleggio;Savory Bread Pudding,Gold to Copper,Clear,Moderate
+american-amber-lager,https://www.craftbeer.com/styles/american-amber-lager,American Amber Lager,Grilled Meats and Vegetables;White Cheddar;Fruit Desserts,Gold to Copper,Clear to Slight Haze,Soft
+california-common,https://www.craftbeer.com/styles/california-common,California Common,Pork Loin;Feta;Bread Pudding,Light Amber to Medium Amber,Clear,Drying
+german-style-schwarzbier,https://www.craftbeer.com/styles/german-style-schwarzbier,German-Style Schwarzbier,Mushroom Strudel;Munster-Style Cheese;Fruit Tart,Very Dark Brown to Black,Clear,Soft
+belgian-style-tripel,https://www.craftbeer.com/styles/belgian-style-tripel,Belgian-Style Tripel,Roasted Turkey;Triple Creme;Caramelized Banana Creme Brulee,Pale to Pale Gold,Clear,Soft to Mouth-Coating
+belgian-style-saison,https://www.craftbeer.com/styles/belgian-style-saison,Belgian-Style Saison,Seafood (Mussels);Brie;Lemon Ginger Sorbet,Straw to Light Amber,Slight Haze,Soft
+american-imperial-red-ale,https://www.craftbeer.com/styles/american-imperial-red-ale,American Imperial Red Ale,Corned Beef Hash;Mozzarella;Toffee Pudding,Deep Amber to Dark Copper or Reddish Brown,Slight Haze to Clear. Unfiltered versions: Hazy to Very Cloudy,Mouth-Coating
+bohemian-style-pilsener,https://www.craftbeer.com/styles/bohemian-style-pilsener,Bohemian-Style Pilsener,"Shellfish, Chicken, Salads;Mild White Cheddar;Shortbread Cookies",Straw to Light Amber,Clear to Brilliant,Soft
+american-pale-ale,https://www.craftbeer.com/styles/american-pale-ale,American Pale Ale,Roasted or Grilled Meats;Mild or Medium Cheddar;Apple Pie,Deep Golden to Copper or Light Brown,Clear to Slight Haze,Soft
+belgian-style-golden-strong-ale,https://www.craftbeer.com/styles/belgian-style-golden-strong-ale,Belgian-Style Golden Strong Ale,Beer Battered Fried Shrimp;Triple Creme;Baklava,Pale to Copper,Clear,Soft
+german-style-brownaltbier,https://www.craftbeer.com/styles/german-style-brownaltbier,German-Style Altbier,Grilled Salmon;Emmental;Apple Pie,Copper to Dark Brown,Brilliant,Soft
+english-style-old-ale,https://www.craftbeer.com/styles/english-style-old-ale,English-Style Old Ale,Roast Beef and Lamb;Double Gloucester;Spiced Plum Walnut Tart,Copper-Red to Very Dark,Opaque,Moderate to Mouth-Coating
+belgian-style-quadrupel,https://www.craftbeer.com/styles/belgian-style-quadrupel,Belgian-Style Quadrupel,Roasted Duck;Aged Gouda;Bread Pudding,Amber to Dark Brown,Slight Haze,Mouth-Coating
+scottish-style-ale,https://www.craftbeer.com/styles/scottish-style-ale,Scottish-Style Ale,Variety of Meats and Game;Pungent Cheeses;Creamy Desserts with Fruit,Gold to Dark Chestnut or Brown,Clear,Soft
+american-brett,https://www.craftbeer.com/styles/american-brett,American Brett,Grilled or Roasted Game;Earthy Farmhouse Cheeses;Fruit-Filled Pastries,Varies,Varies,Varies
+american-sour,https://www.craftbeer.com/styles/american-sour,American Sour,Varies;Strongly Flavored Cheeses;Creamy Desserts with Fruit,"Any range of color, and may take on the color of other ingredients such as various fruit.",Varies,Varies
+belgian-style-flanders,https://www.craftbeer.com/styles/belgian-style-flanders,Belgian-Style Flanders,Beef Carbonnade;Mimolette;Pumpkin Pie,Copper to Very Dark,Brilliant to Slight Haze,Varies
+belgian-style-fruit-lambic,https://www.craftbeer.com/styles/belgian-style-fruit-lambic,Belgian-Style Fruit Lambic,Pineapple Ceviche;Chèvre;Chocolate Creme Caramel,Hued with color reflecting the choice of fruit,Varies,Varies
+barrel-aged-beer,https://www.craftbeer.com/styles/barrel-aged-beer,Barrel-Aged Beer,Varies;Varies;Varies,Varies,Varies,Varies
+specialty-beer,https://www.craftbeer.com/styles/specialty-beer,Specialty Beer,Varies;Varies;Varies,Varies,Varies,Varies
+belgian-style-lambic-gueuze,https://www.craftbeer.com/styles/belgian-style-lambic-gueuze,Belgian-Style Lambic/Gueuze,Shellfish (Mussels);Mascarpone with Fruit;Rich Chocolate Cake,Gold to Medium Amber,Brilliant (but haze may exist from yeast sediment from bottle fermentation),Drying to Soft
+contemporary-gose,https://www.craftbeer.com/styles/contemporary-gose,Contemporary Gose,Watermelon Salad;Queso Fresco;Greek Yogurt Lemon Mousse,Straw to Light Amber,Cloudy/ Hazy,Varies
+german-style-marzen-oktoberfest,https://www.craftbeer.com/styles/german-style-marzen-oktoberfest,German-Style Marzen / Oktoberfest,Kielbasa;Jalapeno Jack;Coconut Flan,Pale to Reddish Brown,Brilliant,Soft
+amber-ale,https://www.craftbeer.com/styles/amber-ale,American Amber Ale,Barbecue;Medium Cheddar;Banana Pound Cake,Copper to Reddish Brown,Clear to Slight Haze,Mouth-Coating
+american-stout,https://www.craftbeer.com/styles/american-stout,American Stout,Grilled Lamb;Sharp Cheddar;Coffee Cake,Black,Clear to Opaque,Mouth-Coating
+american-wheat,https://www.craftbeer.com/styles/american-wheat,American Wheat,"Salads, Seafood;Chèvre;Fruit Desserts",Straw to Light Amber,Brilliant to Slight Haze,Varies
+british-style-barley-wine-ale,https://www.craftbeer.com/styles/british-style-barley-wine-ale,British-Style Barley Wine Ale,Moroccan Duck;English Stilton;Dark Chocolate,Tawny Copper to Deep Red or Copper-Garnet,Brilliant to Slight Haze,Mouth-Coating
+chocolate-beer,https://www.craftbeer.com/styles/chocolate-beer,Chocolate Beer,Venison Mole;Aged Goat Cheeses;Raspberry Torte,Light Brown to Black,Brilliant to Opaque,Varies
+coffee-beer,https://www.craftbeer.com/styles/coffee-beer,Coffee Beer,Pork Tenderloin;Aged Semi-Hard Cheeses;Vanilla Ice Cream,Pale to Black,Brilliant to Opaque,Varies
+english-style-brown-ale,https://www.craftbeer.com/styles/english-style-brown-ale,English-Style Brown Ale,"Roasted Pork, Steak, Nuts;Aged Gouda;Pear Fritters",Amber to Brown,Clear,Soft
+english-style-india-pale-ale,https://www.craftbeer.com/styles/english-style-india-pale-ale,English-Style IPA,Fettuccine Alfredo;Aged Cheddar;Ginger Spice Cake,Gold to Copper,Clear to Slight Haze,Moderate
+german-style-dunkel,https://www.craftbeer.com/styles/german-style-dunkel,German-Style Dunkel,"Sausages, Roasted Vegetables;Washed-Rind Munster;Candied Ginger Beer Cake",Light Brown to Dark Brown,Clear to Slight Haze,Mouth-Coating
+german-style-hefeweizen,https://www.craftbeer.com/styles/german-style-hefeweizen,German-Style Hefeweizen,Seafood;Chèvre;Key Lime Pie,Straw to Amber,Hazy,Mouth-Coating
+german-style-helles,https://www.craftbeer.com/styles/german-style-helles,German-Style Helles,Samosas;Colby;Baklava,Pale to Gold,Clear to Brilliant,Moderate
+german-style-kolsch,https://www.craftbeer.com/styles/german-style-kolsch,German-Style Kolsch,Bratwurst;Nutty Cheeses;Light Apricot Cake,Straw to Gold,Brilliant,Soft
+german-style-pilsener,https://www.craftbeer.com/styles/german-style-pilsener,German-Style Pilsner,"Shellfish, Chicken, Salads;White Cheddar;Shortbread Cookies",Straw to Pale,Brilliant,Soft
+gluten-free,https://www.craftbeer.com/styles/gluten-free,Gluten-Free Craft Beer,Varies;Varies;Varies,Varies,Varies,Varies
+imperial-india-pale-ale,https://www.craftbeer.com/styles/imperial-india-pale-ale,Imperial India Pale Ale,"Bone-In Pork Chops, Miso Salmon;Rich Cheeses;Carrot Cake",Gold to Light Brown,Clear to Hazy,Mouth-Coating
+english-style-pale-ale-esb,https://www.craftbeer.com/styles/english-style-pale-ale-esb,English-Style Pale Ale (ESB),"Roasted Chicken, Fish and Chips;English-Style Cheeses;Maple Bread Pudding",Gold to Copper,Clear to Brilliant,Moderate
+new-england-ipa,https://www.craftbeer.com/styles/new-england-ipa,New England IPA,Hawaiian Pork Tenderloin;Goat Blue;Macha Creme Brulee,,Hazy,Soft to Mouth-coating
+german-style-doppelbock,https://www.craftbeer.com/styles/german-style-doppelbock,German-Style Doppelbock,Pork or Ham;Strong Cheeses;German Chocolate Cake,Copper to Dark Brown,Clear,Soft

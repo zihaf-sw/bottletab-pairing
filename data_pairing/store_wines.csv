@@ -1,0 +1,23 @@
+﻿product_id,category,WineID,WineName,WineryName,Country,grapes,ABV,body,acidity,derived_tannin,derived_sweetness,derived_carbonation,rating_mean,rating_count,harmonize_foods
+P35,레드와인,167418,Malbec,Catena Zapata,Argentina,Malbec,13.5,5,4.5,4.0,1.0,1,3.88,1540.0,Beef;Lamb;Poultry
+P36,레드와인,155308,Rioja Gran Reserva 904,La Rioja Alta,Spain,Tempranillo,13.2,4,4.5,4.0,1.0,1,4.34,1181.0,Beef;Lamb;Veal;Poultry
+P37,레드와인,179012,Cabernet Sauvignon,Caymus,United States,Cabernet Sauvignon,14.8,5,3.0,5.0,1.0,1,4.459,1160.0,Beef;Lamb;Game Meat;Maturated Cheese;Hard Cheese;Poultry
+P38,레드와인,135860,Brunello di Montalcino,Tenuta Il Poggione,Italy,Sangiovese,14.5,5,4.5,4.0,1.0,1,4.156,960.0,Beef;Lamb;Game Meat;Poultry
+P39,레드와인,101563,Esporão Reserva Tinto,Esporão,Portugal,Alicante Bouschet,14.5,4,4.5,4.0,1.0,1,4.031,952.0,Beef;Lamb;Veal;Poultry
+P40,레드와인,111422,Pauillac (Grand Cru Classé),Château Pichon Baron,France,Merlot;Cabernet Sauvignon,12.8,4,4.5,4.0,1.0,1,4.519,938.0,Beef;Lamb;Game Meat;Poultry
+P41,레드와인,101566,Monte Velho Tinto,Esporão,Portugal,Aragonez;Trincadeira;Syrah/Shiraz;Touriga Nacional,13.5,4,4.5,4.5,1.0,1,3.42,891.0,Beef;Lamb;Veal;Poultry
+P42,레드와인,170982,The Chocolate Block,Boekenhoutskloof,South Africa,Syrah/Shiraz;Grenache;Cabernet Sauvignon;Cinsault;Viognier,14.9,4,3.0,2.8,1.0,1,3.981,860.0,Pork;Game Meat;Shellfish;Spicy Food;Poultry;Soft Cheese
+P43,화이트와인,167462,Chardonnay,El Enemigo,Argentina,Chardonnay,14.0,4,4.5,1.0,1.0,1,4.195,918.0,Pork;Rich Fish;Vegetarian;Poultry
+P44,화이트와인,179039,Riesling,Chateau Ste. Michelle,United States,Riesling,12.5,2,4.5,1.0,2.0,1,3.6,917.0,Pork;Shellfish;Spicy Food;Poultry;Cured Meat
+P45,화이트와인,193483,Private Bin Sauvignon Blanc,Villa Maria,New Zealand,Sauvignon Blanc,12.5,2,4.5,1.0,1.0,1,3.834,761.0,Shellfish;Vegetarian;Goat Cheese
+P46,화이트와인,111455,Côtes-du-Rhône Blanc,E. Guigal,France,Viognier,13.0,4,4.5,1.0,1.0,1,3.501,485.0,Pork;Rich Fish;Maturated Cheese;Hard Cheese;Poultry;Cured Meat
+P47,화이트와인,135861,Pinot Grigio Valdadige,Santa Margherita,Italy,Pinot Grigio,12.5,3,4.5,1.0,1.0,1,3.61,453.0,Shellfish;Vegetarian;Mushrooms;Appetizer
+P48,화이트와인,111503,Blanc,La Vieille Ferme,France,Grenache Blanc,13.0,4,4.5,1.0,1.0,1,3.183,382.0,Pork;Rich Fish;Maturated Cheese;Hard Cheese;Poultry;Cured Meat
+P49,화이트와인,101635,Vinho Verde Loureiro-Alvarinho,Aveleda,Portugal,Loureiro;Alvarinho,11.0,1,4.5,1.0,1.0,1,3.472,264.0,Shellfish;Vegetarian;Appetizer;Snack
+P50,스파클링와인,111461,Brut (R de Ruinart) Champagne,Ruinart,France,Chardonnay;Pinot Noir,12.0,3,4.5,1.0,1.0,5,4.095,819.0,Pork;Rich Fish;Shellfish;Soft Cheese
+P51,스파클링와인,111479,Impérial Rosé Brut Champagne,Moët & Chandon,France,Pinot Noir,12.0,3,4.5,1.0,1.0,5,3.985,769.0,Pork;Rich Fish;Shellfish;Soft Cheese
+P52,스파클링와인,155443,Cava Clasico Brut,Codorníu,Spain,Macabeo;Xarel-lo;Parellada,11.5,2,4.5,1.0,1.0,5,3.336,624.0,Shellfish;Appetizer;Snack;Lean Fish;Cured Meat
+P53,스파클링와인,100001,Espumante Moscatel,Casa Perini,Brazil,Muscat/Moscato,7.5,3,4.5,1.0,4.0,5,3.838,520.0,Pork;Rich Fish;Shellfish
+P58,로제와인,101586,The Original Rosé,Mateus,Portugal,Touriga Franca;Tinta Barroca;Baga;Rufete,11.0,3,3.0,2.0,1.0,1,3.22,561.0,Beef;Pork
+P59,로제와인,111454,Rosé,La Vieille Ferme,France,Grenache,13.0,3,4.5,2.0,1.0,1,3.379,346.0,Pork;Rich Fish;Shellfish;Poultry
+P60,로제와인,155618,Muga Rosado,Muga,Spain,Tempranillo,13.5,4,3.0,2.0,1.0,1,3.544,298.0,Beef;Lamb;Pork;Game Meat;Spicy Food

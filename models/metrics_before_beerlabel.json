@@ -1,0 +1,13 @@
+{
+  "expand_labels": 0.0,
+  "auc_all": 0.9635,
+  "auc_X-Wines": 0.9643,
+  "auc_KATI 전통주정보": 0.7917,
+  "auc_술담화": 0.7924,
+  "auc_beerdic 맥주": 0.8,
+  "auc_craftbeer 스타일": 0.8574,
+  "auc_no_interactions": 0.9611,
+  "auc_baseline_type_x_food_rate(leaky_upper)": 0.9101,
+  "dish_wine_hit@3": 0.9762,
+  "dish_wine_hit@3_random": 0.6241
+}

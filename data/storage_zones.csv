@@ -1,0 +1,8 @@
+﻿zone_id,zone_name,zone_type,setpoint_c,positions,sensor_note
+Z1,막걸리 전용 냉장고,fridge,3.5,back;middle;front;door,
+Z2,쇼케이스 냉장고(유리문·조명),fridge,5.0,back;middle;front;door,센서 -0.8℃ 보정오차
+Z3,와인셀러A(화이트·스파클링),fridge,9.0,lower;middle;upper,
+Z4,와인셀러B(레드),fridge,14.0,lower;middle;upper,
+Z5,홀 진열선반(상온),ambient,,lower;middle;upper,
+Z6,창고(상온),ambient,,floor;rack;top,
+Z7,맥주 냉장고(유리문·조명),fridge,4.0,back;middle;front;door,

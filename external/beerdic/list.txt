@@ -1,0 +1,135 @@
+data/01_산미구엘 맥주.txt
+data/02_크로넨버그 1664 라거.txt
+data/03_크로낸버그 1664 블랑.txt
+data/04_1906 맥주.txt
+data/06_뢰벤브로이맥주.txt
+data/07_밀러 제뉴인 드래프트.txt
+data/08_포엑스 골드 맥주.txt
+data/09_에페스 맥주.txt
+data/100_롬자엑스포트.txt
+data/101_롱보드아일랜드.txt
+data/103_르샤누아.txt
+data/104_마레드수스.txt
+data/105_몬티스섬머에일.txt
+data/106_몬티스오리지널에일.txt
+data/108_민타임.txt
+data/10_스윙켈스맥주.txt
+data/110_바이엔슈테판.txt
+data/111_바이엔슈테판크리스탈.txt
+data/112_바이엔슈테판헤페바이스.txt
+data/113_바이엔슈테판비투스.txt
+data/117_발렌틴스.txt
+data/11_마이쉘 맥주.txt
+data/120_베어비어휘트바이젠.txt
+data/121_밸라스트포인트IPA.txt
+data/122_밸라스트포인트스컬핀.txt
+data/123_밸라스트포인트칼리코.txt
+data/124_발티카no3.txt
+data/125_발티카no7.txt
+data/126_버드아이스.txt
+data/127_버드와이저.txt
+data/128_벡스.txt
+data/129_벡스다크.txt
+data/12_몬티스 맥주.txt
+data/130_벨킨스.txt
+data/131_부드바르.txt
+data/132_붐버스.txt
+data/133_브로우체코.txt
+data/134_브루클린IPA.txt
+data/135_브루클린라거.txt
+data/136_브루클린브라운에일.txt
+data/137_비라모레띠.txt
+data/13_칼스버그 맥주.txt
+data/140_사이공 맥주.txt
+data/141_산미구엘라이트.txt
+data/142_산미구엘세르베자.txt
+data/144_삿포로프리미엄.txt
+data/145_세인트버나두스 트리펠.txt
+data/146_슈나이더운저오리지날.txt
+data/147_슈나이더아벤티누스.txt
+data/148_슈나이더마인호펜바이세.txt
+data/14_에스트렐라 맥주.txt
+data/15_바바리아 프리미엄.txt
+data/16_모젤 맥주.txt
+data/17_스파텐 맥주.txt
+data/18_칭따오 맥주.txt
+data/19_그롤쉬 프리미엄 라거.txt
+data/21_슈퍼복 맥주.txt
+data/22_감브리너스 맥주.txt
+data/25_발리골드 맥주.txt
+data/26_벨틴스 맥주.txt
+data/27_DAB 맥주.txt
+data/28_볼비어라거맥주.txt
+data/29_레페브라운 에일.txt
+data/30_호가든 오리지날.txt
+data/31_스텔라 아르투아 맥주.txt
+data/32_기린이치방 맥주.txt
+data/33_벡스 맥주.txt
+data/34_아사히 드라이 블랙 맥주.txt
+data/35_코젤 다크.txt
+data/37_펠트슐로센 다크.txt
+data/38_펠트슐로센 헤페바이젠.txt
+data/39_와바 둔켈 맥주.txt
+data/40_에델바이스 스노우 후레쉬.txt
+data/41_에딩거 바이스비어.txt
+data/42_파울라너 맥주.txt
+data/43_쇼퍼호퍼 맥주.txt
+data/44_볼비어헤페바이젠.txt
+data/45_기네스 드래프트.txt
+data/46_기네스 오리지날.txt
+data/47_호가든 맥주.txt
+data/48_호가든 그랑크루.txt
+data/49_호가든 포비든프룻.txt
+data/50_하이트제로 무알콜.txt
+data/51_밀러 무알콜 맥주.txt
+data/52_DORADA 맥주.txt
+data/53_대만허니비어.txt
+data/54_대만 파인애플맥주.txt
+data/55_대만망고맥주.txt
+data/56_지카시보리.txt
+data/57_머드쉐이크 초코.txt
+data/58_머드쉐이크 카푸치노.txt
+data/59_바카디모히또.txt
+data/60_웨팅어프라이.txt
+data/61_버니니 맥주.txt
+data/62_버니니 블러쉬.txt
+data/63_클라우스탈러.txt
+data/64_바바리아 무알콜레귤러.txt
+data/65_바바리아 무알콜레몬.txt
+data/66_바바리아 무알콜애플.txt
+data/67_비트버거 맥주.txt
+data/68_크롬바커 맥주.txt
+data/69_kgb레몬.txt
+data/70_kgb크랜베리.txt
+data/71_kgb그레이프.txt
+data/72_크루저 블루베리.txt
+data/73_크루저라즈베리.txt
+data/74_후치아이스애플.txt
+data/75_후치아이스오렌지.txt
+data/76,77_코파버그.txt
+data/79_써머스비 사이더.txt
+data/80_마가리타 맥주.txt
+data/81_Savanna Dry.txt
+data/82_가펠쾰쉬.txt
+data/84_그레이트 화이트 맥주.txt
+data/85_그림버겐 더블.txt
+data/86_그림버겐클래식.txt
+data/87_그롤쉬 스윙탑.txt
+data/88_네그라모델로.txt
+data/89_Newcastle Brown Ale.txt
+data/90_다스블론드.txt
+data/92_Dead Guy ale.txt
+data/93_TECATE 맥주.txt
+data/93_데카테.txt
+data/94_듀라커둔켈.txt
+data/95_듀벨.txt
+data/96_라쇼페.txt
+data/97_레벤브로이.txt
+data/98_레페브론드.txt
+data/99_로얄더치.txt
+data/kE/connections.txt
+data/kE/connections_not.txt
+data/kE/dic_analyzed.txt
+data/kE/dic_system.txt
+data/kE/dic_user.txt
+data/kE/tag_set.txt
