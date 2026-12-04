@@ -3,10 +3,49 @@
 `python3 generate_data.py` → `data/` 폴더에 CSV 16개 생성 (seed 고정, 약 10초).
 기준일: **2026-12-04 (오늘)**, 시뮬레이션 기간: 2026-08-01 ~ 2026-12-04 (126일, 1시간 단위).
 
-> ⚠️ 전부 시뮬레이션으로 만든 가상 데이터입니다. 주류명·와이너리명도 가상입니다.
-> 발표/보고서에서는 "가상 데이터로 파이프라인을 검증했다"고 명시하세요.
+> ⚠️ `data/`(v1)는 전부 시뮬레이션으로 만든 가상 데이터입니다. 주류명·와이너리명도 가상입니다.
+> 그 뒤에 실제 데이터를 많이 붙였어요. 무엇이 어디서 왔는지는 바로 아래 **0. 데이터 출처**에 모두 적었어요.
 
 ---
+
+## 0. 데이터 출처 (한눈에 보기)
+
+웹사이트 수집은 모두 **2026-12-04**에 했어요. robots.txt에서 허용한 경로만, 요청 사이 1초씩 쉬었어요.
+쇼핑몰 정보(가격·사진·설명)는 과제·연구용으로만 썼어요. 상업적으로 다시 배포하려면 각 판매처에 확인이 필요해요.
+
+### ④ 페어링 추천 (머신러닝)
+
+| 데이터 | 어디서 | 무엇에 썼나 | 받은 방법 · 라이선스 | 코드 |
+|---|---|---|---|---|
+| **X-Wines** Slim(와인 1,007종, 평점 15만 건) · Full(와인 10만 종) | [X-Wines](https://github.com/rogerioxavier/X-Wines), de Azambuja et al., *Big Data and Cognitive Computing* 2023, 7(1), 20 | 와인 맛·종류, 와인별 어울리는 음식(정답 라벨), 손님 화면 와인 목록 | 공개 데이터셋 다운로드 · CC0, 논문 인용 필요 | `build_pairing_real.py` |
+| **전통주정보** (전통주 1,251종) | 한국농수산식품유통공사, [공공데이터포털 15048755](https://www.data.go.kr/data/15048755/fileData.do) (2026-07-31 판) | 전통주 종류·도수·소개문, 소개문에 적힌 어울리는 음식(정답 라벨)·맛 표현 | 파일 다운로드 · 공공데이터 이용조건 | `build_traditional_pairing.py` |
+| **술담화** 상품 754개 | [sooldamhwa.com](https://www.sooldamhwa.com) 상품 상세 페이지 | 전통주 맛 수치(단맛·산미·바디·탄산), '어울리는 안주', 판매가, 상품 사진 주소 | 웹 수집 (sitemap의 상세 페이지) | `fetch_sooldamhwa.py`, `sooldamhwa_merge.py` |
+| **키햐** 와인 1,238 · 맥주 293 · 우리술 646개 | [m.kihya.com](https://m.kihya.com) 카테고리 044·046·048 | 판매가, 도수·용량·국가, 맛 노트, 상품 사진 주소 | 웹 수집 | `fetch_kihya.py`, `build_wine_prices.py` |
+| **데일리샷** 상품·리뷰 | [dailyshot.co](https://dailyshot.co) (/m/ 경로) | 전통주 리뷰·시음노트, 맥주·와인 판매가, 상품 사진 주소 | 웹 수집 | `fetch_dailyshot*.py` |
+| **zzann** 우리술 129종 | [zzann.co.kr](https://zzann.co.kr) | 주종·도수·유통기한·보관방법·가격 | 웹 수집 | `parse_zzann.py` |
+| **beerdic** 맥주 129종 | [github.com/djflexible/beerdic](https://github.com/djflexible/beerdic) (네이버·다음 블로그 글에서 맛 단어·안주 언급을 센 원작자 집계) | 맥주 맛 특성, 맥주별 안주(정답 라벨) | GitHub 공개 저장소 · 라이선스 표기 없음 (원작자 확인 필요) | `parse_beerdic.py`, `build_beer.py` |
+| **Brewers Association 맥주 스타일 가이드** 80종 | [craftbeer.com/styles](https://www.craftbeer.com/beer-styles) | 맥주 스타일별 어울리는 음식, ABV·IBU·바디 | 웹 수집 | `fetch_craftbeer.py`, `build_beer_styles.py` |
+| **만개의레시피** 메뉴 60개 × 상위 레시피 5개 | [10000recipe.com](https://www.10000recipe.com) | 메뉴의 매운맛·신맛 (매운·신 재료가 들어간 레시피 비율) | 웹 수집 (레시피 재료 목록) | `fetch_recipes.py` |
+| **식품영양성분 데이터베이스** (가공식품·음식·원재료성 식품) | 식품의약품안전처 식품영양성분 DB (과제3에서 받은 파일 `assignment3/foods_3sources.csv.gz`) | 메뉴의 짠맛·단맛·기름진 정도·감칠맛 (나트륨·당류·지방·단백질 실측값) | 파일 다운로드 · 공공데이터 | `build_food_taste.py` |
+| 메뉴 60개, 음식 분류 25개, 메뉴 → 음식 분류 연결 | 직접 정함 | 추천할 메뉴 목록과 분류 | — | `generate_data.py`, `data_pairing/dish_category_map*.csv` |
+
+### ③ 품질 예측 (딥러닝)
+
+| 데이터 | 어디서 | 무엇에 썼나 | 진짜/가짜 |
+|---|---|---|---|
+| 바깥 기온 (8개 지역, 1시간 간격, 1년) | [Open-Meteo 과거 날씨 API](https://open-meteo.com) (ERA5 재분석). "Weather data by Open-Meteo.com" · 비상업 무료 | 매장 바깥 기온, 폭염일 | **실제** |
+| 냉장고 온도·습도 (방콕 가정 냉장고 123대, 5분 간격) | Paviet-Salomon et al., *Dataset of household cold-chain conditions*, INRAE, [doi:10.57745/TMWYBQ](https://doi.org/10.57745/TMWYBQ) | 냉장고마다 다른 평균 온도, 문칸 차이, 시간별 흔들림 | **실측 패턴을 가져옴** · 라이선스 확인 전이라 원본은 git에 안 올림 |
+| 매장·병·박스·사고·품질 변화·정답 | 수식으로 만든 시뮬레이션 (`generate_quality_v3.py`) | 학습·평가 데이터 | **가짜** |
+
+### 화면에 나오는 것
+
+| 화면 | 보이는 것 | 어디서 |
+|---|---|---|
+| 손님 화면 (`web/index.html`) | 술 이름·가격·사진 | 위 쇼핑몰(술담화·키햐·데일리샷) 판매가와 상품 사진. 사진은 내려받지 않고 쇼핑몰 주소에서 바로 불러오며, 카드마다 "사진: 판매처"와 "판매가 보기" 링크를 달았어요 |
+| 손님 화면 매장 모드 · 직원 화면 (`web/staff.html`) | 매장 재고, 병 위치·상태 | 시뮬레이션 매장(가짜)에 실제 판매 중인 술을 연결한 것. 품질 상태는 GRU 모델 예측 |
+| YOLO 데모 (`yolo_demo/`) | 냉장고 사진 4장 | Wikimedia Commons (퍼블릭 도메인 · CC BY 2.0 · CC BY-SA 4.0), 작가·라이선스는 `yolo_demo/data/fridge_images/SOURCES.csv`와 화면 아래에 표시 |
+| YOLO 데모 | 병 찾기 모델 | Ultralytics YOLOv8n (COCO 사전학습) · AGPL-3.0 |
+| YOLO 데모 | 온도 기록 | **가짜** (이 데모 안에서 만든 값) |
 
 ## 1. 시나리오
 
