@@ -8,3 +8,6 @@ external/dailyshot/raw_reviews/
 data_pairing/liquor_food_pairs_all.csv
 models/oof.csv
 bottletab_ml_submission/
+data_v3/
+external/bangkok_fridge/
+dl_cache/

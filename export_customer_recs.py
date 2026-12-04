@@ -80,6 +80,26 @@ def taste_tags(r):
     return tags[:3]
 
 
+def score_dish(model, cats, P, d, dmap, F, name):
+    """메뉴 하나에 대해 술 목록 P 전체의 페어링 점수(base, 0~100 백분위 평균) 계산. 손님 화면·직원 화면 공용"""
+    dsel = d[d.dish_name == name]
+    sc = pr.score_all(model, cats, P, dsel)
+    cm = dmap[dmap.dish_name == name].merge(F, on="food_category")
+    fc = cm[["food_category", "weight", "f_main"] + [f"f_{a}" for a in pr.FOOD_AX]]
+    kc = pr.cross(fc, P)
+    kc["p"] = model.predict_proba(pr.to_model_frame(kc, cats))[:, 1] * kc.weight
+    sc["category_score"] = sc.product_id.map(kc.groupby("product_id").p.sum())
+    rp = pr.score_all(model, cats, pr.REF, dsel)
+    kr = pr.cross(fc, pr.REF)
+    kr["p"] = model.predict_proba(pr.to_model_frame(kr, cats))[:, 1] * kr.weight
+    rc = kr.groupby(["source", "liquor_id"]).p.sum().reset_index()
+    for src, idx in sc.groupby("source").groups.items():
+        sc.loc[idx, "pair_pct"] = pr._pct(sc.loc[idx, "pair_score"], rp[rp.source == src].pair_score)
+        sc.loc[idx, "category_pct"] = pr._pct(sc.loc[idx, "category_score"], rc[rc.source == src].p)
+    sc["base"] = 0.5 * sc.pair_pct + 0.5 * sc.category_pct
+    return sc, cm
+
+
 def main():
     model, cats = pr.load_model()
     P = full_pool()
@@ -94,21 +114,7 @@ def main():
            "dishes": [], "recs": {}}
     for _, dr in d.iterrows():
         name = dr.dish_name
-        dsel = d[d.dish_name == name]
-        sc = pr.score_all(model, cats, P, dsel)
-        cm = dmap[dmap.dish_name == name].merge(F, on="food_category")
-        fc = cm[["food_category", "weight", "f_main"] + [f"f_{a}" for a in pr.FOOD_AX]]
-        kc = pr.cross(fc, P)
-        kc["p"] = model.predict_proba(pr.to_model_frame(kc, cats))[:, 1] * kc.weight
-        sc["category_score"] = sc.product_id.map(kc.groupby("product_id").p.sum())
-        rp = pr.score_all(model, cats, pr.REF, dsel)
-        kr = pr.cross(fc, pr.REF)
-        kr["p"] = model.predict_proba(pr.to_model_frame(kr, cats))[:, 1] * kr.weight
-        rc = kr.groupby(["source", "liquor_id"]).p.sum().reset_index()
-        for src, idx in sc.groupby("source").groups.items():
-            sc.loc[idx, "pair_pct"] = pr._pct(sc.loc[idx, "pair_score"], rp[rp.source == src].pair_score)
-            sc.loc[idx, "category_pct"] = pr._pct(sc.loc[idx, "category_score"], rc[rc.source == src].p)
-        sc["base"] = 0.5 * sc.pair_pct + 0.5 * sc.category_pct
+        sc, cm = score_dish(model, cats, P, d, dmap, F, name)
         keep = []
         for g, gg in sc.groupby("group"):
             keep += list(gg.nlargest(N, "base").index) + list(gg[gg.price.notna()].nlargest(N, "base").index)

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BottleTab · 직원용 서빙 안내</title>
+<style>
+  :root {
+    --green-900: #0f2a20; --green-800: #163a2c; --green-700: #1f4d3a; --green-500: #3f7d5f;
+    --cream: #f6f1e7; --card: #fbf8f2; --ink: #1d2420; --muted: #6b726d; --line: #e3ddd0;
+    --gold: #c9a45c; --chip: #ece5d6; --ok: #2f7a4f; --warn: #b7791f; --bad: #b23b3b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+         background: var(--green-900); color: var(--ink); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 20px 60px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; color: var(--cream); margin-bottom: 18px; gap: 12px; flex-wrap: wrap; }
+  .logo { font-size: 24px; font-weight: 800; letter-spacing: -0.5px; }
+  .logo span { color: var(--gold); }
+  .logo small { font-size: 14px; color: #b9c9bf; font-weight: 600; margin-left: 8px; }
+  .today { color: #b9c9bf; font-size: 13px; }
+
+  .panel { background: var(--green-800); border-radius: 16px; padding: 16px 18px; color: var(--cream); margin-bottom: 16px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: flex-end; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .label { font-size: 12px; color: #a9bdb1; }
+  select { background: var(--green-700); color: var(--cream); border: 1px solid #2f6650; border-radius: 10px; padding: 9px 12px; font-size: 15px; min-width: 150px; }
+  .seg { display: inline-flex; background: var(--green-700); border-radius: 10px; padding: 3px; flex-wrap: wrap; }
+  .seg button { background: none; border: 0; color: #cfe0d6; padding: 7px 11px; border-radius: 8px; font-size: 14px; cursor: pointer; }
+  .seg button.on { background: var(--cream); color: var(--green-900); font-weight: 700; }
+  .storeinfo { margin-top: 10px; font-size: 13px; color: #b9c9bf; }
+  label.chk { font-size: 13px; color: #cfe0d6; display: flex; gap: 6px; align-items: center; cursor: pointer; }
+
+  .grid { display: grid; grid-template-columns: 1fr 330px; gap: 16px; align-items: start; }
+  .order-title { color: var(--cream); font-size: 18px; font-weight: 800; margin: 2px 0 10px; }
+  .order-title span { color: #b9c9bf; font-weight: 500; font-size: 14px; margin-left: 6px; }
+
+  .card { background: var(--card); border-radius: 16px; padding: 16px 18px; margin-bottom: 12px; display: grid; grid-template-columns: 74px 1fr; gap: 16px;
+          box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+  .card.first { border: 3px solid var(--gold); }
+  .thumb img { width: 74px; height: 98px; object-fit: contain; background: #fff; border-radius: 10px; }
+  .thumb .ph { width: 74px; height: 98px; border-radius: 10px; background: var(--chip); display: flex; align-items: center; justify-content: center; font-size: 30px; }
+  .rank { font-size: 12px; font-weight: 800; color: var(--green-700); }
+  .score { float: right; background: var(--green-700); color: var(--cream); font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .name { font-size: 19px; font-weight: 800; margin: 4px 0 2px; letter-spacing: -0.3px; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .why { font-size: 13px; color: #45504a; margin-top: 6px; }
+
+  .pickbox { margin-top: 12px; background: #eef3ee; border-radius: 12px; padding: 12px 14px; border-left: 5px solid var(--green-500); }
+  .where { font-size: 18px; font-weight: 800; color: var(--green-900); }
+  .where .arrow { color: var(--gold); margin: 0 4px; }
+  .bottle { font-size: 15px; margin-top: 4px; }
+  .bottle b { font-family: ui-monospace, Menlo, monospace; font-size: 16px; background: #fff; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); }
+  .state { font-size: 13px; margin-top: 6px; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; color: #fff; }
+  .pill.정상 { background: var(--ok); } .pill.주의 { background: var(--warn); } .pill.위험 { background: var(--bad); }
+  .truth { font-size: 12px; color: var(--muted); margin-left: 6px; }
+  .actions { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .btn { background: var(--green-700); color: var(--cream); border: 0; border-radius: 10px; padding: 9px 14px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--green-700); border: 1px solid var(--green-500); }
+  .hold { margin-top: 8px; font-size: 13px; color: var(--bad); }
+  .hold b { font-family: ui-monospace, Menlo, monospace; }
+  .left { font-size: 12px; color: var(--muted); }
+
+  .side { background: var(--card); border-radius: 16px; padding: 16px; }
+  .side h3 { margin: 0 0 8px; font-size: 15px; }
+  .zone { border-top: 1px solid var(--line); padding: 8px 0; font-size: 13px; }
+  .zone .zn { font-weight: 700; }
+  .bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin-top: 5px; background: var(--chip); }
+  .bar i { display: block; height: 100%; }
+  .alert { font-size: 13px; border-top: 1px solid var(--line); padding: 7px 0; }
+  .alert b { font-family: ui-monospace, Menlo, monospace; }
+  .served { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .empty { background: var(--card); border-radius: 16px; padding: 24px; text-align: center; color: var(--muted); }
+  footer { color: #8fa898; font-size: 12px; margin-top: 22px; line-height: 1.6; }
+  .credit { color: #b9c9bf; font-size: 13px; text-align: center; margin-top: 24px; padding-top: 14px; border-top: 1px solid #2a5543; }
+  .credit a { color: #d9e6dd; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Bottle<span>Tab</span><small>직원용 서빙 안내</small></div>
+    <div class="today" id="today"></div>
+  </header>
+
+  <section class="panel">
+    <div class="row">
+      <div class="field"><span class="label">매장</span><select id="store"></select></div>
+      <div class="field"><span class="label">테이블</span><select id="table"></select></div>
+      <div class="field"><span class="label">주문 메뉴</span><select id="dish"></select></div>
+      <div class="field"><span class="label">손님이 원하는 주종</span><div class="seg" id="type"></div></div>
+      <label class="chk"><input type="checkbox" id="showTruth"> 시뮬레이션 정답 같이 보기</label>
+    </div>
+    <div class="storeinfo" id="storeinfo"></div>
+  </section>
+
+  <div class="grid">
+    <main id="result"></main>
+    <aside class="side" id="side"></aside>
+  </div>
+
+  <footer id="foot"></footer>
+  <div class="credit">제작: 지하프 · 문의: <a href="mailto:zihaf.sw@gmail.com">zihaf.sw@gmail.com</a></div>
+</div>
+
+<script>
+const TYPES = ["상관없음", "와인", "전통주", "막걸리", "맥주"];
+const state = { type: "상관없음" };
+let DATA = null;
+const servedKey = s => `bottletab_served_${s}`;
+const served = s => new Set(JSON.parse(localStorage.getItem(servedKey(s)) || "[]"));
+
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function store() { return DATA.stores.find(s => s.id === document.getElementById("store").value); }
+
+// 서빙 가능한 병: 예측 '정상' + 미개봉 + 아직 안 가져간 병. 품질이 가장 먼저 떨어질 병부터 (버리는 병 줄이기)
+function servable(item, srv) {
+  return item.bottles.filter(b => b.state === "정상" && !b.opened && !srv.has(b.id))
+                     .sort((a, b) => a.q - b.q || b.days_in - a.days_in);
+}
+function held(item) { return item.bottles.filter(b => b.state !== "정상"); }
+
+function pickFor(dish) {
+  const s = store(), srv = served(s.id), pair = DATA.pair[dish] || {};
+  return s.items.filter(it => it.real_id && pair[it.real_id] && (state.type === "상관없음" || it.group === state.type))
+    .map(it => ({ it, score: pair[it.real_id][0], why: pair[it.real_id][1], ok: servable(it, srv) }))
+    .filter(x => x.ok.length)
+    .sort((a, b) => b.score - a.score).slice(0, 3);
+}
+
+function truthTag(b) {
+  return document.getElementById("showTruth").checked && b.truth ? `<span class="truth">(정답: ${esc(b.truth)})</span>` : "";
+}
+
+function render() {
+  const s = store(), dish = document.getElementById("dish").value, table = document.getElementById("table").value;
+  const picks = pickFor(dish);
+  const el = document.getElementById("result");
+  let html = `<div class="order-title">테이블 ${esc(table)} · ${esc(dish)}<span>주문에 가져갈 병</span></div>`;
+  if (!picks.length) {
+    html += `<div class="empty">이 매장 재고 중 이 메뉴에 추천할 수 있는 정상 병이 없어요. 주종을 바꿔 보세요.</div>`;
+  }
+  picks.forEach((x, i) => {
+    const b = x.ok[0], h = held(x.it);
+    html += `
+    <article class="card ${i === 0 ? "first" : ""}">
+      <div class="thumb">${x.it.img ? `<img src="${esc(x.it.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph>🍶</div>'">` : `<div class="ph">🍶</div>`}</div>
+      <div>
+        <span class="score">궁합 ${Math.round(x.score)}점</span>
+        <div class="rank">${i + 1}순위${i === 0 ? " · 추천" : ""}</div>
+        <div class="name">${esc(x.it.name)}</div>
+        <div class="meta">${esc(x.it.group)} · ${esc(x.it.type)}${x.it.price ? ` · 판매가 ${x.it.price.toLocaleString("ko-KR")}원` : ""} · 매장 상품 ${esc(x.it.pid)}</div>
+        <div class="why">${esc(x.why)}</div>
+        <div class="pickbox">
+          <div class="where">📍 ${esc(b.zone_name)}<span class="arrow">›</span>${esc(b.pos)}</div>
+          <div class="bottle">🍾 병 <b>${esc(b.id)}</b> · 박스 ${esc(b.box)} ${b.slot}번 슬롯 · 입고 ${b.days_in}일째</div>
+          <div class="state"><span class="pill 정상">정상 예측</span> 품질 ${b.q.toFixed(2)} · 같은 술 중 먼저 내보내야 할 병 ${truthTag(b)}</div>
+          <div class="actions">
+            <button class="btn" data-serve="${esc(b.id)}">가져다 줬어요</button>
+            <span class="left">이 술 서빙 가능한 병 ${x.ok.length}병 남음</span>
+          </div>
+          ${h.length ? `<div class="hold">⚠ 같은 술 보류 ${h.length}병 — 꺼내지 마세요: ${h.slice(0, 4).map(y => `<b>${esc(y.id)}</b>(${esc(y.state)})`).join(", ")}${h.length > 4 ? " …" : ""}</div>` : ""}
+        </div>
+      </div>
+    </article>`;
+  });
+  el.innerHTML = html;
+  el.querySelectorAll("[data-serve]").forEach(btn => btn.addEventListener("click", () => {
+    const set = served(s.id); set.add(btn.dataset.serve);
+    localStorage.setItem(servedKey(s.id), JSON.stringify([...set])); render();
+  }));
+  renderSide();
+}
+
+function renderSide() {
+  const s = store(), srv = served(s.id);
+  const all = s.items.flatMap(it => it.bottles.map(b => ({ ...b, it })));
+  let html = `<h3>보관 구역 현황</h3>`;
+  for (const z of s.zones) {
+    const bs = all.filter(b => b.zone === z.id);
+    if (!bs.length) continue;
+    const c = k => bs.filter(b => b.state === k).length;
+    const n = bs.length, ok = c("정상"), wa = c("주의"), da = c("위험");
+    html += `<div class="zone"><span class="zn">${esc(z.name)}</span> · ${n}병 (정상 ${ok} / 주의 ${wa} / 위험 ${da})
+      <div class="bar"><i style="width:${ok / n * 100}%;background:var(--ok)"></i><i style="width:${wa / n * 100}%;background:var(--warn)"></i><i style="width:${da / n * 100}%;background:var(--bad)"></i></div></div>`;
+  }
+  const bad = all.filter(b => b.state !== "정상").sort((a, b) => b.p_bad - a.p_bad);
+  html += `<h3 style="margin-top:14px">점검 필요 병 (${bad.length})</h3>`;
+  html += bad.slice(0, 12).map(b => `<div class="alert"><span class="pill ${esc(b.state)}">${esc(b.state)}</span> <b>${esc(b.id)}</b> ${esc(b.it.name || b.it.shop_name)}<br>
+      <span class="left">${esc(b.zone_name)} › ${esc(b.pos)} · 입고 ${b.days_in}일째 · 모델이 ${b.focus === 0 ? "오늘" : b.focus + "일 전"} 기록을 가장 중요하게 봄 ${truthTag(b)}</span></div>`).join("");
+  if (bad.length > 12) html += `<div class="left">… 외 ${bad.length - 12}병</div>`;
+  if (srv.size) html += `<div class="served">오늘 가져간 병 ${srv.size}개 · <a href="#" id="reset">초기화</a></div>`;
+  const side = document.getElementById("side");
+  side.innerHTML = html;
+  const r = document.getElementById("reset");
+  if (r) r.addEventListener("click", e => { e.preventDefault(); localStorage.removeItem(servedKey(s.id)); render(); });
+}
+
+function renderStoreInfo() {
+  const s = store();
+  const n = s.items.reduce((a, it) => a + it.bottles.length, 0);
+  const linked = s.items.filter(it => it.real_id).length;
+  document.getElementById("storeinfo").innerHTML =
+    `${esc(s.type)} · ${esc(s.region)} · 재고 ${n}병 · 상품 ${s.items.length}개` +
+    (linked < s.items.length ? ` (페어링 추천 가능 ${linked}개 · 나머지 ${s.items.length - linked}개는 사케·위스키 등 페어링 데이터가 없는 술)` : " (모두 페어링 추천 가능)");
+}
+
+function seg() {
+  const box = document.getElementById("type");
+  box.innerHTML = TYPES.map(t => `<button class="${state.type === t ? "on" : ""}">${t}</button>`).join("");
+  box.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { state.type = b.textContent; seg(); render(); }));
+}
+
+async function init() {
+  DATA = window.STAFF || await fetch("staff.json").then(r => r.json());
+  document.getElementById("today").textContent = `기준일 ${DATA.today} · 품질 예측: GRU 딥러닝 모델`;
+  document.getElementById("store").innerHTML = DATA.stores.map(s => `<option value="${s.id}">${s.id} · ${esc(s.type)} (${esc(s.region)})</option>`).join("");
+  document.getElementById("table").innerHTML = Array.from({ length: 12 }, (_, i) => `<option>${i + 1}번</option>`).join("");
+  const byC = {};
+  DATA.dishes.forEach(d => (byC[d.cuisine] = byC[d.cuisine] || []).push(d.name));
+  document.getElementById("dish").innerHTML = Object.entries(byC).map(([c, ns]) => `<optgroup label="${esc(c)}">${ns.map(n => `<option>${esc(n)}</option>`).join("")}</optgroup>`).join("");
+  for (const id of ["store", "table", "dish", "showTruth"]) document.getElementById(id).addEventListener("change", () => { renderStoreInfo(); render(); });
+  seg(); renderStoreInfo(); render();
+  document.getElementById("foot").innerHTML =
+    `병 상태는 매장 센서·카메라 기록으로 GRU 모델이 예측한 값이에요 (학습에 쓰지 않은 test 매장 ${DATA.stores.length}곳). 서빙할 병은 '정상'으로 예측된 미개봉 병 중 품질이 가장 먼저 떨어질 병을 골라요.<br>
+     술 이름·가격·사진은 실제 판매 상품, 매장·재고·병 상태는 시뮬레이션 데이터예요. 기온: Weather data by Open-Meteo.com`;
+}
+init();
+</script>
+</body>
+</html>
