@@ -118,7 +118,19 @@ def main():
         zl = [dict(id=zid, name=z.zone_name, role=z.role) for zid, z in zones[zones.store_id == s.store_id].iterrows()]
         out_st.append(dict(id=s.store_id, type=s.store_type, region=s.region, zones=zl, items=items))
         print(s.store_id, s.store_type, "상품", len(items), "병", len(bs), flush=True)
-    out = dict(today=str(TODAY.date()), stores=out_st, dishes=dish_list, pair=pair,
+    # 손님 화면 '매장 모드'용 술 정보 (손님 화면 recs.json 과 같은 모양)
+    num = lambda v, k=1: None if pd.isna(v) else round(float(v), k)  # noqa: E731
+    info = {}
+    for lid, r in rmeta.iterrows():
+        info[lid] = dict(id=lid, name=ec.clean_name(r["name"]), group=r.group,
+                         type=ec.TYPE_KO.get(r.liquor_type, str(r.liquor_type).replace("맥주-", "") if r.group == "맥주" else r.liquor_type),
+                         abv=num(r.abv), ml=None if pd.isna(r.volume_ml) else int(r.volume_ml),
+                         price=None if pd.isna(r.price) else int(r.price), price_source=None if pd.isna(r.price_source) else r.price_source,
+                         price_url=None if pd.isna(r.price_url) else r.price_url, img=None if pd.isna(r.image_url) else r.image_url,
+                         sweet=num(r.sweetness, 2), tags=ec.taste_tags(r),
+                         maker=None if pd.isna(r.maker) or not r.maker else str(r.maker),
+                         country=None if "country" not in r or pd.isna(r.get("country")) else r.country)
+    out = dict(today=str(TODAY.date()), stores=out_st, dishes=dish_list, pair=pair, info=info,
                meta=dict(model="GRU 시계열 품질 예측 + HistGradientBoosting 페어링", note="test 매장(학습에 안 쓴 매장)만"))
     json.dump(out, open(os.path.join(ROOT, "web", "staff.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     print("저장 web/staff.json", round(os.path.getsize(os.path.join(ROOT, "web", "staff.json")) / 1e6, 1), "MB")

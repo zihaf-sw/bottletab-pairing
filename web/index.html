@@ -53,6 +53,10 @@
   .small .why { font-size: 13px; padding: 9px 11px; margin-top: 10px; }
   .rank { font-size: 12px; color: var(--muted); font-weight: 700; }
 
+  .soldout { margin-top: 16px; background: #24453a; border-radius: 14px; padding: 12px 16px; color: #cfe0d6; font-size: 13px; line-height: 1.7; }
+  .soldout b { color: var(--cream); }
+  .so { display: inline-block; background: #7a3b3b; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; margin-right: 6px; }
+  .stock { font-size: 12px; color: var(--green-500); font-weight: 700; margin-top: 4px; }
   .empty { background: var(--card); border-radius: 18px; padding: 28px; text-align: center; color: var(--muted); }
   footer { color: #8fa898; font-size: 12px; margin-top: 26px; line-height: 1.6; }
   .credit a { color: #d9e6dd; }
@@ -76,6 +80,10 @@
 
   <section class="panel">
     <div class="row">
+      <div class="field">
+        <span class="label">매장</span>
+        <select id="store"><option value="">온라인 전체 (재고 상관없이)</option></select>
+      </div>
       <div class="field">
         <span class="label">메뉴</span>
         <select id="dish"></select>
@@ -114,7 +122,20 @@ const TYPES = ["상관없음", "와인", "전통주", "막걸리", "맥주"];
 const SWEET = [["낮음", -1], ["보통", 0], ["높음", 1]];
 const COLORS = { "와인": ["#5b1a2a", "#8c2f45"], "전통주": ["#6b5a2e", "#b08d3f"], "막걸리": ["#d9d2c0", "#f3efe4"], "맥주": ["#7a4b12", "#c98a2b"] };
 const state = { type: "상관없음", sweet: 0 };
-let DATA = null;
+let DATA = null, STAFF = null;
+
+// ── 매장 모드: 직원 화면(staff.json)과 같은 재고·같은 '가져다 줬어요' 기록(localStorage)을 씀 ──
+// 팔 수 있는 병 = 품질 예측 '정상' + 미개봉 + 아직 안 나간 병. 하나도 없으면 품절
+const servedKey = s => `bottletab_served_${s}`;
+const served = s => new Set(JSON.parse(localStorage.getItem(servedKey(s)) || "[]"));
+function storeId() { return document.getElementById("store").value; }
+function storeCands(dish) {
+  const s = STAFF.stores.find(x => x.id === storeId()), srv = served(s.id), pair = STAFF.pair[dish] || {};
+  const byLiquor = {};   // 같은 실제 술에 연결된 매장 상품이 여럿이면 병을 합침
+  s.items.forEach(it => { if (it.real_id && pair[it.real_id]) (byLiquor[it.real_id] ||= []).push(...it.bottles); });
+  return Object.entries(byLiquor).map(([lid, bs]) => ({ ...STAFF.info[lid], base: pair[lid][0], why: pair[lid][1],
+    left: bs.filter(b => b.state === "정상" && !b.opened && !srv.has(b.id)).length }));
+}
 
 function bottle(group, w) {
   const [dark, light] = COLORS[group] || ["#355", "#577"];
@@ -170,15 +191,22 @@ function tagsHtml(r) {
 function pick() {
   const dish = document.getElementById("dish").value;
   const budget = Number(document.getElementById("budget").value) || null;
-  let c = DATA.recs[dish] || [];
+  let c = storeId() && STAFF ? storeCands(dish) : (DATA.recs[dish] || []);
   if (state.type !== "상관없음") c = c.filter(r => r.group === state.type);
   if (budget) c = c.filter(r => r.price != null && r.price <= budget);
   const scored = c.map(r => ({ ...r, score: r.base + 5 * state.sweet * ((r.sweet ?? 3) - 3) }));
   scored.sort((a, b) => b.score - a.score);
-  const seen = new Set(), out = [];
-  for (const r of scored) { if (!seen.has(r.id)) { seen.add(r.id); out.push(r); } if (out.length === 3) break; }
+  const seen = new Set(), out = [], sold = [];
+  for (const r of scored) {
+    if (seen.has(r.id)) continue; seen.add(r.id);
+    if (r.left === 0) { if (out.length < 3) sold.push(r); continue; }   // 추천 순위 안에 들었지만 품절
+    out.push(r); if (out.length === 3) break;
+  }
+  out.sold = sold;
   return out;
 }
+
+function stockHtml(r) { return r.left != null ? `<div class="stock">이 매장에 ${r.left}병 있어요</div>` : ""; }
 
 function render() {
   const dish = document.getElementById("dish").value;
@@ -186,8 +214,12 @@ function render() {
   document.getElementById("dishinfo").innerHTML = d ? `<b>${esc(d.name)}</b> · ${esc(d.cuisine)} · 주재료 ${esc(d.main)} · 음식 분류: ${d.cats.map(esc).join(", ")}` : "";
   const recs = pick();
   const el = document.getElementById("result");
+  const soldHtml = recs.sold.length ? `<div class="soldout"><b>이 메뉴에 더 잘 어울리지만 지금 품절이에요</b><br>${recs.sold.map(r =>
+    `<span class="so">품절</span>${esc(r.name)} <span style="color:#8fa898">(${esc(r.type)})</span>`).join("<br>")}</div>` : "";
   if (!recs.length) {
-    el.innerHTML = `<div class="empty">조건에 맞는 술이 없어요. 예산을 늘리거나 주종을 바꿔 보세요.<br><small>예산을 고르면 실제 판매가를 확인한 술만 보여 드려요.</small></div>`;
+    el.innerHTML = storeId()
+      ? `<div class="empty">이 매장에 지금 이 메뉴와 맞출 수 있는 술이 없어요${recs.sold.length ? " (전부 품절)" : ""}. 주종이나 예산을 바꿔 보세요.</div>${soldHtml}`
+      : `<div class="empty">조건에 맞는 술이 없어요. 예산을 늘리거나 주종을 바꿔 보세요.<br><small>예산을 고르면 실제 판매가를 확인한 술만 보여 드려요.</small></div>`;
     return;
   }
   const [t, ...rest] = recs;
@@ -198,7 +230,7 @@ function render() {
         <span class="badge">TOP PICK · ${esc(t.group)}</span>
         <div class="name">${esc(t.name)}</div>
         <div class="meta">${metaLine(t)}</div>
-        ${priceHtml(t)}
+        ${priceHtml(t)}${stockHtml(t)}
         ${tagsHtml(t)}
         <div class="why"><b>왜 어울리나요?</b> ${esc(t.why)}</div>
       </div>
@@ -210,12 +242,12 @@ function render() {
           <div class="rank">${i + 2}순위 · ${esc(r.group)}</div>
           <div class="name">${esc(r.name)}</div>
           <div class="meta">${metaLine(r)}</div>
-          ${priceHtml(r)}
+          ${priceHtml(r)}${stockHtml(r)}
           ${tagsHtml(r)}
           <div class="why">${esc(r.why)}</div>
         </div>
       </article>`).join("")}
-    </div>`;
+    </div>${soldHtml}`;
   fixPhotos(el);
 }
 
@@ -239,6 +271,13 @@ async function init() {
   seg("type", TYPES.map(t => [t, t]), "type");
   seg("sweet", SWEET, "sweet");
   sel.onchange = render;
+  const stSel = document.getElementById("store");
+  try {   // 매장 재고(직원 화면 데이터)가 있으면 매장 고르기 가능
+    STAFF = window.STAFF || await (await fetch("staff.json")).json();
+    stSel.innerHTML += STAFF.stores.map(s => `<option value="${esc(s.id)}">${esc(s.id)} · ${esc(s.type)} (${esc(s.region)})</option>`).join("");
+  } catch (e) { stSel.disabled = true; }
+  stSel.onchange = render;
+  window.addEventListener("storage", e => { if (e.key && e.key.startsWith("bottletab_served_")) render(); });   // 직원 화면에서 병을 가져가면 바로 반영
   document.getElementById("budget").onchange = render;
   const m = DATA.meta;
   document.getElementById("foot").innerHTML =

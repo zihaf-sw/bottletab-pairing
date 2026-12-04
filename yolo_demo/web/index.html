@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BottleTab · 냉장고 카메라 (시연)</title>
+<style>
+  :root { --green-900:#0f2a20; --green-800:#163a2c; --green-700:#1f4d3a; --green-500:#3f7d5f; --cream:#f6f1e7; --card:#fbf8f2;
+          --ink:#1d2420; --muted:#6b726d; --line:#e3ddd0; --gold:#c9a45c; --chip:#ece5d6; --ok:#2f7a4f; --warn:#b7791f; --bad:#b23b3b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; background:var(--green-900); color:var(--ink); }
+  .wrap { max-width:1200px; margin:0 auto; padding:24px 20px 60px; }
+  header { display:flex; justify-content:space-between; align-items:baseline; color:var(--cream); margin-bottom:14px; flex-wrap:wrap; gap:8px; }
+  .logo { font-size:24px; font-weight:800; } .logo span { color:var(--gold); } .logo small { font-size:14px; color:#b9c9bf; margin-left:8px; }
+  .note { color:#b9c9bf; font-size:13px; }
+  .tabs { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px; }
+  .tabs button { background:var(--green-700); color:#cfe0d6; border:0; border-radius:10px; padding:8px 12px; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:var(--cream); color:var(--green-900); font-weight:700; }
+  .grid { display:grid; grid-template-columns:1fr 360px; gap:16px; align-items:start; }
+  .stage { position:relative; background:#000; border-radius:14px; overflow:hidden; }
+  .stage img { width:100%; display:block; }
+  .bx { position:absolute; border:2px solid var(--gold); border-radius:4px; cursor:pointer; }
+  .bx.hot { border-color:var(--bad); background:rgba(178,59,59,.18); }
+  .bx.sel { border:3px solid #fff; box-shadow:0 0 0 3px var(--green-500); }
+  .bx span { position:absolute; left:0; top:-18px; background:var(--green-900); color:var(--cream); font-size:11px; padding:1px 4px; border-radius:3px; white-space:nowrap; }
+  .bx.hot span { background:var(--bad); }
+  .credit-photo { color:#8fa898; font-size:11px; margin-top:6px; }
+  .credit-photo a { color:#b9c9bf; }
+  .panel { background:var(--card); border-radius:14px; padding:16px; }
+  .panel h3 { margin:0 0 6px; font-size:16px; }
+  .sum { font-size:13px; color:var(--muted); line-height:1.6; }
+  .big { font-size:28px; font-weight:800; margin:6px 0; }
+  .pill { display:inline-block; font-size:12px; font-weight:800; padding:2px 8px; border-radius:999px; color:#fff; background:var(--ok); }
+  .pill.warn { background:var(--warn); } .pill.bad { background:var(--bad); }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin-top:10px; }
+  td, th { padding:5px 4px; border-top:1px solid var(--line); text-align:left; }
+  th { color:var(--muted); font-weight:600; }
+  tr.row { cursor:pointer; } tr.row:hover { background:#f1ece1; } tr.sel { background:#e6efe8; }
+  .mono { font-family:ui-monospace,Menlo,monospace; }
+  .how { background:var(--green-800); color:#cfe0d6; border-radius:14px; padding:14px 16px; margin-top:16px; font-size:13px; line-height:1.7; }
+  .how b { color:var(--cream); }
+  .credit { color:#b9c9bf; font-size:13px; text-align:center; margin-top:24px; padding-top:14px; border-top:1px solid #2a5543; }
+  .credit a { color:#d9e6dd; }
+  @media (max-width:900px) { .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Bottle<span>Tab</span><small>냉장고 카메라 · 병별 온도 (시연)</small></div>
+    <div class="note" id="note"></div>
+  </header>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid">
+    <div>
+      <div class="stage" id="stage"></div>
+      <div class="credit-photo" id="photoCredit"></div>
+    </div>
+    <aside class="panel" id="side"></aside>
+  </div>
+  <div class="how">
+    <b>어떻게 동작하나요?</b> <span style="color:#8fa898">(참고용 별도 데모 · 추천/직원/손님 화면과 연결 안 됨)</span><br>
+    ① <b>병 찾기</b>: YOLOv8 (사전학습 모델, 'bottle')가 사진에서 병을 찾아요. 같은 병이 두 번 잡힌 상자, 뒷줄 병목 상자는 정리해요.<br>
+    ② <b>칸 번호</b>: 유리문(문) → 단(병 바닥 높이) → 왼쪽부터 번호. 앞 병에 가려 병목만 보이는 병은 '뒤'로 따로 셉니다.<br>
+    ③ <b>병 아이디</b>: 처음 본 병에 BT-번호를 붙이고, 다음 사진에선 같은 위치 근처 병에 아이디를 이어 줘요. ('오후 6시' 탭 = 같은 냉장고를 카메라가 살짝 흔들린 채 다시 찍은 장면)
+      실제 매장에선 입고 때 병목 <b>QR 스티커</b>로 아이디를 확정하는 게 가장 확실해요 (같은 상품 병은 생김새가 같아서).<br>
+    ④ <b>온도</b>: 사진으로는 온도를 못 재요. 냉장고 <b>위·가운데·아래 단 무선 온도 센서</b>를 가정하고, 병 온도 = 그 단 공기 온도를 액체가 천천히 따라가는 값(시간상수 2.5시간)으로 계산해요. 앞줄 병은 문 열림 영향 +0.3℃.<br>
+    <span style="color:#8fa898">사진: Wikimedia Commons 자유 라이선스 / 센서 기록: 이 데모 안에서 만든 <b>가짜</b> 값 (추천·품질 예측 데이터와 연결 안 됨)</span>
+  </div>
+  <div class="credit">제작: 지하프 · 문의: <a href="mailto:zihaf.sw@gmail.com">zihaf.sw@gmail.com</a></div>
+</div>
+<script>
+let D = null, fi = 0, sel = null;
+const LIMIT = 8;   // 막걸리·맥주 냉장 기준: 8℃ 넘으면 경고
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const lvKo = { top: "위 단", middle: "가운데 단", bottom: "아래 단" };
+
+function chart(b) {
+  const W = 330, H = 150, P = 26, air = D.frames[fi].shelf_air[b.level].map(v => v + (b.front ? 0.3 : 0)), bt = b.temp;
+  const all = air.concat(bt, [LIMIT]); const lo = Math.floor(Math.min(...all) - 0.5), hi = Math.ceil(Math.max(...all) + 0.5);
+  const x = i => P + i * (W - P - 6) / (bt.length - 1), y = v => H - 18 - (v - lo) / (hi - lo) * (H - 30);
+  const path = a => a.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  const ticks = [lo, (lo + hi) / 2, hi].map(v => `<text x="2" y="${y(v) + 4}" font-size="10" fill="#6b726d">${v.toFixed(0)}℃</text><line x1="${P}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#e3ddd0"/>`).join("");
+  return `<svg width="100%" viewBox="0 0 ${W} ${H}">${ticks}
+    ${LIMIT <= hi ? `<line x1="${P}" x2="${W}" y1="${y(LIMIT)}" y2="${y(LIMIT)}" stroke="#b23b3b" stroke-dasharray="4 3"/><text x="${W - 60}" y="${y(LIMIT) - 3}" font-size="10" fill="#b23b3b">8℃ 기준</text>` : ""}
+    <path d="${path(air)}" fill="none" stroke="#9fb5a8" stroke-width="1.2"/>
+    <path d="${path(bt)}" fill="none" stroke="#1f4d3a" stroke-width="2.2"/>
+    <text x="${P}" y="${H - 3}" font-size="10" fill="#6b726d">${esc(D.times[0])}</text><text x="${W - 70}" y="${H - 3}" font-size="10" fill="#6b726d">${esc(D.times[D.times.length - 1])}</text>
+  </svg><div class="sum"><span style="color:#1f4d3a;font-weight:700">━ 병 온도(추정)</span> · <span style="color:#9fb5a8;font-weight:700">━ ${lvKo[b.level]} 센서 공기</span></div>`;
+}
+
+function render() {
+  const f = D.frames[fi];
+  document.getElementById("tabs").innerHTML = D.frames.map((g, i) => `<button class="${i === fi ? "on" : ""}" data-i="${i}">${esc(g.fridge.replace("fridge_", "냉장고 "))} · ${esc(g.when)}</button>`).join("");
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { fi = +b.dataset.i; sel = null; render(); });
+  const st = document.getElementById("stage");
+  st.innerHTML = `<img src="fridge/${esc(f.raw)}" alt="냉장고 사진">` + f.bottles.map((b, i) => {
+    const [x1, y1, x2, y2] = b.box; const hot = b.temp_now > LIMIT;
+    return `<div class="bx ${hot ? "hot" : ""} ${sel === i ? "sel" : ""}" data-i="${i}" style="left:${x1 * 100}%;top:${y1 * 100}%;width:${(x2 - x1) * 100}%;height:${(y2 - y1) * 100}%"><span>${esc(b.slot)}</span></div>`;
+  }).join("");
+  st.querySelectorAll(".bx").forEach(el => el.onclick = () => { sel = +el.dataset.i; render(); });
+  document.getElementById("photoCredit").innerHTML = `사진: <a href="${esc(f.credit_url)}" target="_blank" rel="noopener">${esc(f.credit)}</a>`;
+  const hot = f.bottles.filter(b => b.temp_now > LIMIT).length;
+  let html = `<h3>${esc(f.fridge.replace("fridge_", "냉장고 "))} · ${esc(f.when)}</h3>
+    <div class="sum">찾은 병 ${f.n_bottles}개 · 단 ${f.n_shelves}개${f.n_matched ? ` · <b>이전 사진과 아이디 이어진 병 ${f.n_matched}개</b>` : ""}<br>
+    지금 8℃ 넘는 병 <b style="color:${hot ? "#b23b3b" : "inherit"}">${hot}개</b></div>`;
+  if (sel != null) {
+    const b = f.bottles[sel];
+    const cls = b.temp_now > LIMIT ? "bad" : b.temp_now > LIMIT - 1 ? "warn" : "";
+    html += `<div style="margin-top:12px;border-top:1px solid #e3ddd0;padding-top:10px">
+      <div class="mono" style="font-size:18px;font-weight:800">${esc(b.id)}</div>
+      <div class="sum">칸 <b>${esc(b.slot)}</b> · ${lvKo[b.level]} · ${b.front ? "앞줄" : "뒷줄"} · YOLO 확신도 ${b.conf}${b.matched ? " · 이전 사진에서 이어진 아이디" : " · 이번에 새로 붙인 아이디"}</div>
+      <div class="big">${b.temp_now.toFixed(1)}℃ <span class="pill ${cls}">${cls === "bad" ? "8℃ 초과" : cls === "warn" ? "주의" : "정상 범위"}</span></div>
+      <div class="sum">최근 72시간 최고 ${b.temp_max72.toFixed(1)}℃</div>${chart(b)}</div>`;
+  } else {
+    html += `<div class="sum" style="margin-top:10px">사진 속 병 상자를 누르면 그 병의 아이디·칸·온도 그래프가 나와요.</div>`;
+  }
+  const rows = f.bottles.map((b, i) => ({ b, i })).sort((a, c) => c.b.temp_now - a.b.temp_now);
+  html += `<table><tr><th>아이디</th><th>칸</th><th>지금</th><th>72h 최고</th></tr>` +
+    rows.map(({ b, i }) => `<tr class="row ${sel === i ? "sel" : ""}" data-i="${i}"><td class="mono">${esc(b.id)}</td><td>${esc(b.slot)}</td>
+      <td style="color:${b.temp_now > LIMIT ? "#b23b3b" : "inherit"};font-weight:700">${b.temp_now.toFixed(1)}℃</td><td>${b.temp_max72.toFixed(1)}℃</td></tr>`).join("") + `</table>`;
+  const side = document.getElementById("side");
+  side.innerHTML = html;
+  side.querySelectorAll("tr.row").forEach(r => r.onclick = () => { sel = +r.dataset.i; render(); });
+}
+
+fetch("fridge/fridge.json").then(r => r.json()).then(d => {
+  D = d;
+  document.getElementById("note").textContent = `센서 기록 ${d.times[0]} ~ ${d.times[d.times.length - 1]} (72시간)`;
+  render();
+});
+</script>
+</body>
+</html>
