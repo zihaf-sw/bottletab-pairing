@@ -8,6 +8,12 @@
 
 ---
 
+## 바로 보기 (GitHub Pages)
+
+- 손님용 페어링 추천: https://zihaf-sw.github.io/bottletab-pairing/web/
+- 직원용 서빙 안내: https://zihaf-sw.github.io/bottletab-pairing/web/staff.html
+- (참고) YOLO 냉장고 카메라 데모: https://zihaf-sw.github.io/bottletab-pairing/yolo_demo/web/
+
 ## 예상 가안 (기획 이미지)
 
 ![BottleTAB 예상 가안](docs/bottletab_concept_draft.png)
