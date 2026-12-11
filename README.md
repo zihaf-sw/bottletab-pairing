@@ -13,6 +13,7 @@
 - 손님용 페어링 추천: https://zihaf-sw.github.io/bottletab-pairing/web/
 - 직원용 서빙 안내: https://zihaf-sw.github.io/bottletab-pairing/web/staff.html
 - (참고) YOLO 냉장고 카메라 데모: https://zihaf-sw.github.io/bottletab-pairing/yolo_demo/web/
+- 발표 페이지 (머신러닝·딥러닝): https://zihaf-sw.github.io/bottletab-pairing/web/present.html  ·  바로 가기 `#ml` / `#dl`
 
 ## 예상 가안 (기획 이미지)
 
