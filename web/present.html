@@ -780,7 +780,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
   <div class="reveal">
    <div class="fig" id="txfig" style="min-height:320px"><svg></svg></div>
    <div class="legend"><span><i style="background:#b23b3b"></i>학습 손실 (왼쪽 축)</span><span><i style="background:#1f4d3a"></i>검증 macro-F1 평균 (오른쪽 축)</span></div>
-   <p class="mut" style="margin-top:4px" id="txCurveNote">첫 번째 묶음(fold)의 실제 학습 기록 · <code>models/text_metrics.json</code></p>
+   <p class="mut" style="margin-top:4px" id="txCurveNote">RoBERTa 파인튜닝 1차 (8회, 학습률 3e-5) · 첫 번째 묶음(fold)의 실제 학습 기록 · <code>models/text_metrics.json</code></p>
   </div>
  </div>
 </section>
@@ -789,7 +789,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
  <div class="in split">
   <div class="reveal">
    <div class="kick">처음 결과 → 바꾼 것 → 결과</div>
-   <h2>파인튜닝이 정말 필요했나? 네 가지로 비교</h2>
+   <h2>파인튜닝이 정말 필요했나? 방법을 바꿔 가며 비교</h2>
    <table id="txCmp"><tr><td class="mut">실험 결과를 불러오는 중…</td></tr></table>
    <p class="mut" style="margin-top:6px">macro-F1 (세 단계를 똑같이 중요하게 본 평균, 찍기 ≈ 0.33 이하) · 처음 보는 술로 5겹 채점</p>
    <p id="txCmpNote" style="margin-top:10px;font-size:15.5px"></p>
@@ -1087,7 +1087,7 @@ document.getElementById("cmTabs").onclick = e => { const b = e.target.closest("b
   [...e.currentTarget.children].forEach(x => x.classList.toggle("on", x === b)); drawCm(b.dataset.k); };
 
 /* DL+: 텍스트 모델 (models/text_metrics.json, text_oof.csv) */
-const TXT = null;   // 실험 결과로 채움
+const TXT = {"data": {"n_products": 487, "labeled": {"단맛": 309, "산미": 284, "바디": 487}, "class_counts": {"단맛": [84, 113, 112], "산미": [103, 87, 94], "바디": [135, 210, 142]}, "median_chars": 567, "median_tokens": 301, "model": "klue/roberta-base", "source": "술담화 상품 상세 페이지 (2026-12-04 수집)"}, "compare": {"찍기": {"단맛": 0.2533, "산미": 0.1774, "바디": 0.2009, "평균": 0.2105}, "TF-IDF + 로지스틱": {"단맛": 0.4539, "산미": 0.4795, "바디": 0.5404, "평균": 0.4913}, "RoBERTa 고정 + 로지스틱": {"단맛": 0.5058, "산미": 0.4849, "바디": 0.5039, "평균": 0.4982}, "RoBERTa 파인튜닝 1차 (8회, 학습률 3e-5)": {"단맛": 0.5021, "산미": 0.5282, "바디": 0.4767, "평균": 0.5023}}, "curve_fold1": [{"epoch": 1, "train_loss": 3.4067, "val_f1": 0.1923}, {"epoch": 2, "train_loss": 3.3051, "val_f1": 0.2522}, {"epoch": 3, "train_loss": 3.188, "val_f1": 0.3422}, {"epoch": 4, "train_loss": 3.036, "val_f1": 0.4817}, {"epoch": 5, "train_loss": 2.6728, "val_f1": 0.502}, {"epoch": 6, "train_loss": 2.3174, "val_f1": 0.4466}, {"epoch": 7, "train_loss": 1.9631, "val_f1": 0.5231}, {"epoch": 8, "train_loss": 1.7381, "val_f1": 0.4669}], "confusion": {"단맛": [[38, 25, 21], [18, 51, 44], [14, 31, 67]]}, "cmp_html": "<b>솔직한 결과</b>: 파인튜닝 평균 <b>0.502</b>는 RoBERTa 고정 + 로지스틱 방식(0.498)과 <b>거의 같았어요</b>. 글이 487개뿐이라 1억 개 파라미터를 고치기엔 데이터가 적었어요. 찍기(0.21)보다는 확실히 나아서, 글에 맛 정보가 들어 있는 건 맞아요.", "cm_html": "'낮음'을 '높음'으로 본 것 21개, '높음'을 '낮음'으로 본 것 14개 — 정반대로 틀리는 일이 꽤 있어요. 아래 사례처럼 \"단맛은 강하지 않다\" 같은 부정 표현이나, 글과 점수가 서로 다른 경우 때문이에요.", "cases": [{"cls": "ok", "head": "맞힘 · 단맛 높음", "name": "조흔 로제와인", "quote": "달콤한 포도 젤리를 연상캐 하는 새콤달콤한 로제 와인", "why": "맛 단어가 글에 그대로 있으면 잘 맞혀요 (확신 86%)"}, {"cls": "bad", "head": "틀림 · 낮음 → 높음", "name": "미라실 블루베리 와인", "quote": "…술의 단맛은 그리 강하게 느껴지진 않을…", "why": "<b>왜?</b> \"블루베리·풍미\" 같은 과일 단어에 끌리고 \"강하지 않다\"는 부정을 놓쳤어요"}, {"cls": "warn", "head": "정답이 흔들림 · 낮음 → 높음", "name": "오롯이 복숭아 4.5%", "quote": "복숭아의 달콤함을 오롯이 담아냈어요~ …새콤달콤한…", "why": "<b>왜?</b> 글은 \"달콤함\"인데 판매처 점수는 '단맛 낮음' — 모델보다 <b>정답 자체가 글과 달라요</b>"}], "title": "맛 단어가 글에 있으면 맞히고, 부정문·흔들리는 정답에선 틀려요"};
 function renderTxt(d) {
   document.getElementById("txChars").textContent = fmt(d.data.median_chars);
   document.getElementById("txTok").textContent = fmt(d.data.median_tokens);
