@@ -104,7 +104,7 @@ def make_net(nC, nR, nP, F, S_DIM):
     return Net
 
 
-def run_gru(z, epochs=14):
+def run_gru(z, epochs=14, name="gru_sequence", use_weight=True, lr=2e-3, save=True):
     import torch
     import torch.nn as nn
     torch.manual_seed(SEED); np.random.seed(SEED)
@@ -128,11 +128,11 @@ def run_gru(z, epochs=14):
     net = Net().to(dev)
     cnt = np.bincount(z["y"][idx["train"]], minlength=3)
     w = torch.tensor((cnt.sum() / cnt) ** 0.5, dtype=torch.float32, device=dev); w = w / w.mean()
-    ce = nn.CrossEntropyLoss(weight=w)
-    opt = torch.optim.AdamW(net.parameters(), lr=2e-3, weight_decay=1e-4)
+    ce = nn.CrossEntropyLoss(weight=w if use_weight else None)
+    opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=1e-4)
     BS = 512
     steps = epochs * int(np.ceil(len(idx["train"]) / BS))
-    sch = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=2e-3, total_steps=steps)
+    sch = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=lr, total_steps=steps)
 
     def predict(ii):
         net.eval(); P, Q = [], []
@@ -162,13 +162,16 @@ def run_gru(z, epochs=14):
         if f1 > best:
             best, best_state = f1, {k: v.detach().cpu().clone() for k, v in net.state_dict().items()}
     net.load_state_dict(best_state)
-    torch.save(best_state, os.path.join(ROOT, "models", "dl_gru.pt"))
+    if save:
+        torch.save(best_state, os.path.join(ROOT, "models", "dl_gru.pt"))
     pt, qt = predict(idx["test"])
     te = idx["test"]
-    report("gru_sequence", z["y"][te], pt.argmax(1), z["q"][te], qt, z["sold"][te],
+    report(name, z["y"][te], pt.argmax(1), z["q"][te], qt, z["sold"][te],
            dict(train_seconds=round(time.time() - t0, 1), device=dev, epochs=epochs, best_val_macro_f1=round(float(best), 4),
+                use_class_weight=use_weight, lr=lr,
                 params=int(sum(p.numel() for p in net.parameters())), log=log))
-    np.save(os.path.join(ROOT, "dl_cache", "gru_test_proba.npy"), pt)
+    if save:
+        np.save(os.path.join(ROOT, "dl_cache", "gru_test_proba.npy"), pt)
 
 
 def run_predict(z):
@@ -199,6 +202,12 @@ def run_predict(z):
     print(out.pred_state.value_counts().to_dict())
 
 
+def run_exp(z):
+    """비교 실험 (기본 모델·결과는 안 덮어씀): 클래스 가중치 없음 / 학습률 높임"""
+    run_gru(z, name="exp_no_class_weight", use_weight=False, save=False)
+    run_gru(z, name="exp_lr_5e-3", lr=5e-3, save=False)
+
+
 if __name__ == "__main__":
     z = load()
-    {"gbdt": run_gbdt, "gru": run_gru, "predict": run_predict}[sys.argv[1]](z)
+    {"gbdt": run_gbdt, "gru": run_gru, "predict": run_predict, "exp": run_exp}[sys.argv[1]](z)

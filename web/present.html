@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BottleTAB 발표</title>
+<meta name="claude:search" content="BottleTAB 프로젝트 발표용 웹페이지예요. 머신러닝(음식–술 페어링 추천)과 딥러닝(병 품질 예측) 발표를 각각 고를 수 있고, 데이터 수집 과정·탐색·전처리·모델 비교·학습 곡선·혼동행렬·맞힌 사례와 틀린 사례를 한 장씩 넘기며 보여 줘요. 실제 손님·직원 화면도 페이지 안에서 바로 시연해요. 짙은 초록과 금색의 술병 테마 슬라이드형 홈페이지예요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* VOICE: 술집 메뉴판처럼 따뜻하지만 숫자는 신문 그래픽처럼 정확하게
+   IDEA: 병에 붙은 라벨 — 장마다 병 하나, 라벨 한 장
+   PICTURE: 장마다 움직이는 그림(수집 타임라인, 병 일기, 부스팅 나무, 학습 곡선, 혼동행렬) + 실제 화면 시연
+   COLOUR and TYPE: 병 초록 #0f2a20 바탕, 금색 #c9a45c 강조, 흰 장 / Pretendard
+   LAYOUT: 한 화면 = 한 장, 위아래로 넘김, 왼쪽 목차 점, 방향키. #ml / #dl 로 발표 고르기 */
+:root{--g9:#0f2a20;--g8:#163a2c;--g7:#1f4d3a;--g5:#3f7d5f;--gold:#c9a45c;--cream:#f6f1e7;--ink:#1d2420;--mut:#6b726d;--red:#b23b3b}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--g9);color:var(--cream);font:17px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow:hidden}
+#deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.slide{min-height:100vh;scroll-snap-align:start;padding:clamp(28px,5vh,60px) max(5vw,20px) clamp(28px,5vh,56px) max(7vw,56px);display:flex;flex-direction:column;justify-content:center;position:relative}
+.slide[hidden]{display:none}
+.slide.light{background:#fff;color:var(--ink)}
+.slide.mid{background:var(--g8)}
+.in{max-width:1180px;width:100%;margin:0 auto}
+.kick{font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px}
+.light .kick{color:var(--g5)}
+h1{font-size:clamp(44px,7vw,84px);line-height:1.02;margin:0 0 18px;letter-spacing:-1.5px}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:0 0 12px;letter-spacing:-.8px;text-wrap:balance}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 10px}
+.lead{font-size:clamp(17px,1.9vw,21px);color:#cfe0d6;max-width:800px}
+.light .lead{color:#3c4a42}
+.mut{color:#9fb5a8;font-size:14px}.light .mut{color:var(--mut)}
+.gold{color:var(--gold)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--g8);border-radius:16px;padding:18px 20px}
+.light .card{background:#f1f5f2;color:var(--ink)}
+.mid .card{background:var(--g7)}
+.card p{font-size:15px;margin:0}
+.big{font-size:clamp(36px,5vw,60px);font-weight:800;line-height:1;letter-spacing:-1px;color:var(--gold);font-variant-numeric:tabular-nums}
+.light .big{color:var(--g7)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--g7);color:var(--cream);margin:0 6px 6px 0;white-space:nowrap}
+.light .tag{background:#e3ece6;color:var(--g7)}
+.tag.real{background:#2f6650;color:#fff}.tag.fake{background:#7a3b3b;color:#fff}.tag.gold{background:var(--gold);color:var(--g9)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;background:var(--gold);color:var(--g9);font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid #4c7a64}
+.btn.big2{min-height:64px;padding:14px 26px;font-size:19px;border-radius:16px}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(22px,4vw,52px);align-items:center}
+#dots{position:fixed;left:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:5}
+#dots button{width:12px;height:12px;border-radius:50%;border:2px solid var(--gold);background:transparent;padding:0;cursor:pointer;opacity:.6}
+#dots button.on{background:var(--gold);opacity:1}
+#pager{position:fixed;right:16px;bottom:14px;z-index:5;display:flex;gap:8px;align-items:center;font-size:13px;color:#9fb5a8}
+#pager button,#pager a{min-width:44px;height:44px;border-radius:12px;border:1.5px solid #4c7a64;background:rgba(15,42,32,.88);color:var(--cream);font-size:15px;cursor:pointer;display:inline-grid;place-items:center;text-decoration:none;padding:0 10px;font-family:inherit}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.4em;gap:12px;align-items:center;font-size:15px}
+.bar .tr{height:20px;background:rgba(255,255,255,.08);border-radius:6px;overflow:hidden}
+.light .bar .tr{background:#e9efeb}
+.bar .fl{height:100%;width:0;background:var(--gold);border-radius:6px;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.light .bar .fl{background:var(--g5)}
+.bar .fl.alt{background:#7f9c8c}.bar .fl.red{background:#c9776f}
+.bar .v{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.node{background:var(--g8);border:1.5px solid #2f6650;border-radius:16px;padding:14px 16px}
+.node b{display:block;font-size:16.5px;margin-bottom:4px}
+.node span{font-size:14px;color:#b9c9bf}
+.node.hl{border-color:var(--gold);background:#1c3f31}
+.demo{background:#000;border-radius:16px;overflow:hidden;border:1.5px solid #2f6650;height:min(64vh,620px)}
+.demo iframe{width:100%;height:100%;border:0;background:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tabs button{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid #4c7a64;background:transparent;color:inherit;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.tabs button.on{background:var(--cream);color:var(--g9);border-color:var(--cream)}
+.light .tabs button{border-color:#b7cbbf}.light .tabs button.on{background:var(--g7);color:#fff;border-color:var(--g7)}
+.steps{display:flex;flex-direction:column;gap:6px}
+.step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start;padding:8px 12px;border-radius:12px;cursor:pointer;border:1.5px solid transparent;background:none;color:inherit;text-align:left;font:inherit;width:100%}
+.step .n{width:28px;height:28px;border-radius:50%;background:#e3ece6;color:var(--g7);display:grid;place-items:center;font-weight:800;font-size:13px}
+.step.on{border-color:var(--g5);background:#f1f5f2}.step.on .n{background:var(--g7);color:#fff}
+.step b{display:block;font-size:15px}.step span{font-size:13.5px;color:var(--mut)}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.diary{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
+.diary i{aspect-ratio:1;border-radius:3px;background:#2a5543}
+.diary i.read{outline:2px solid var(--gold)}
+.memo{height:16px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:8px}
+.memo div{height:100%;width:10%;background:linear-gradient(90deg,#3f7d5f,var(--gold),#b23b3b);transition:width .25s}
+.forest{display:flex;gap:8px;align-items:flex-end;height:64px;margin:6px 0 10px}
+.tree{width:30px;opacity:0;transform:translateY(10px);transition:all .4s}.tree.show{opacity:1;transform:none}
+.tree svg{width:30px;height:40px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid #dfe7e2;text-align:left}
+th{font-size:13px;color:var(--mut);font-weight:700}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.win{font-weight:800;color:var(--g7)}
+.concept{border-radius:16px;width:100%;display:block;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.x{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin-bottom:10px;font-size:15.5px}
+.x .ic{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;background:var(--gold);color:var(--g9)}
+.light .x .ic{background:var(--g7);color:#fff}
+.x .ic.no{background:#7a3b3b;color:#fff}
+.down{color:#e07a7a;font-weight:800}.up{color:#8fd1a8;font-weight:800}
+.light .down{color:var(--red)}.light .up{color:var(--g5)}
+.arrowto{color:var(--g5);font-weight:800}
+.foot{font-size:13px;color:#8fa898;margin-top:20px}.foot a{color:#d9e6dd}
+/* 수집 타임라인 */
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;position:relative;margin-top:18px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:19px;height:3px;background:#dbe5df}
+.tl .st{position:relative;padding-top:46px}
+.tl .st .dot{position:absolute;top:6px;left:0;width:30px;height:30px;border-radius:50%;background:var(--g7);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;box-shadow:0 0 0 5px #fff}
+.tl .st b{display:block;font-size:15px;line-height:1.3;margin-bottom:4px}
+.tl .st p{font-size:13.5px;color:#4b5650;margin:0 0 6px}
+.tl .st .why{font-size:13px;color:var(--g5);font-weight:700}
+/* 혼동행렬 */
+.cm{display:grid;grid-template-columns:5.5em repeat(3,minmax(0,1fr));gap:4px;font-size:14px}
+.cm div{padding:10px 6px;text-align:center;border-radius:8px;font-variant-numeric:tabular-nums}
+.cm .h{font-weight:700;color:var(--mut);background:none}
+.cm .c{font-weight:800}
+.case{border-radius:16px;padding:16px 18px;background:#f1f5f2}
+.case .hd{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.case.ok{background:#e8f3ec}.case.bad{background:#f8eceb}.case.warn{background:#f7f1e3}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.slide.vis .reveal{opacity:1;transform:none}
+.slide.vis .reveal:nth-child(2){transition-delay:.07s}.slide.vis .reveal:nth-child(3){transition-delay:.14s}.slide.vis .reveal:nth-child(4){transition-delay:.21s}
+/* 표지 그림 움직임 */
+.hero .scan{animation:scan 3.2s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(320px)}100%{transform:translateY(0)}}
+.hero .chip{animation:bob 4s ease-in-out infinite}.hero .chip2{animation:bob 4s ease-in-out -2s infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.hero .scan,.hero .chip,.hero .chip2{animation:none}}
+code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){#deck{scroll-behavior:auto}.reveal,.bar .fl,.tree{transition:none}}
+@media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.split{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tl:before{display:none}}
+@media (max-width:600px){.slide{padding:26px 16px 72px 38px;justify-content:flex-start}.g2,.g4,.flow,.tl{grid-template-columns:minmax(0,1fr)}#dots{left:10px;gap:6px}#dots button{width:10px;height:10px}.bar{grid-template-columns:6.5em minmax(0,1fr) 3.8em;font-size:13.5px}.demo{height:68vh}.diary{grid-template-columns:repeat(20,minmax(0,1fr))}.cm{font-size:12.5px;grid-template-columns:4.2em repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<nav id="dots" aria-label="장 이동"></nav>
+<div id="pager"><a href="#" id="home" aria-label="처음 화면">처음</a><span id="pg">1 / 1</span><button id="prev" aria-label="이전 장">↑</button><button id="next" aria-label="다음 장">↓</button></div>
+<main id="deck">
+
+<!-- ======================== 처음 화면 ======================== -->
+<section class="slide" data-p="home" data-t="표지">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">머신러닝 · 딥러닝 개인 프로젝트</div>
+   <h1 class="reveal">Bottle<span class="gold">TAB</span></h1>
+   <p class="lead reveal">AI로 술의 <b class="gold">상태</b>를 읽고, 음식에 가장 잘 어울리는 술을 <b class="gold">추천</b>하는 술집용 관리 시스템</p>
+   <div class="row reveal" style="margin-top:24px">
+    <a class="btn big2" href="#ml">머신러닝 발표 →<br><small style="font-weight:600">④ 음식–술 페어링</small></a>
+    <a class="btn big2" href="#dl" style="background:#f6f1e7">딥러닝 발표 →<br><small style="font-weight:600">③ 병 품질 예측</small></a>
+   </div>
+   <p class="mut reveal" style="margin-top:20px">넘기기: 스크롤 · 방향키 · 왼쪽 점 · 오른쪽 아래 버튼</p>
+  </div>
+  <svg class="reveal hero" viewBox="0 0 540 440" role="img" aria-label="와인병, 막걸리병, 맥주병 세 개와 가운데 병을 스캔하는 AI 표시 그림" style="width:100%;max-height:60vh">
+   <defs>
+    <linearGradient id="gWine" x1="0" x2="1"><stop offset="0" stop-color="#2a0a14"/><stop offset=".35" stop-color="#7a2238"/><stop offset=".55" stop-color="#5a172a"/><stop offset="1" stop-color="#1e0710"/></linearGradient>
+    <linearGradient id="gMilk" x1="0" x2="1"><stop offset="0" stop-color="#cfc8b6"/><stop offset=".4" stop-color="#fbf9f2"/><stop offset=".7" stop-color="#ece6d6"/><stop offset="1" stop-color="#bdb6a3"/></linearGradient>
+    <linearGradient id="gBeer" x1="0" x2="1"><stop offset="0" stop-color="#2e1606"/><stop offset=".4" stop-color="#8a4a14"/><stop offset=".6" stop-color="#6b3a10"/><stop offset="1" stop-color="#241104"/></linearGradient>
+    <linearGradient id="gFoil" x1="0" x2="1"><stop offset="0" stop-color="#8e7034"/><stop offset=".45" stop-color="#e7cd8a"/><stop offset="1" stop-color="#7a5f2a"/></linearGradient>
+    <linearGradient id="gShine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="gGlow" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#c9a45c" stop-opacity=".32"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gScan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c9a45c" stop-opacity="0"/><stop offset="1" stop-color="#c9a45c" stop-opacity=".45"/></linearGradient>
+    <clipPath id="cScan"><rect x="196" y="70" width="128" height="340"/></clipPath>
+   </defs>
+   <ellipse cx="260" cy="250" rx="220" ry="190" fill="url(#gGlow)"/>
+   <ellipse cx="262" cy="412" rx="230" ry="13" fill="#071810"/>
+   <!-- 와인 -->
+   <g transform="translate(40,26)">
+    <path d="M78 40 h28 v92 c0 24 30 36 30 70 v178 q0 12 -12 12 h-64 q-12 0 -12 -12 v-178 c0 -34 30 -46 30 -70z" fill="url(#gWine)"/>
+    <rect x="75" y="34" width="34" height="58" rx="5" fill="url(#gFoil)"/>
+    <rect x="75" y="84" width="34" height="4" fill="#5d4720" opacity=".5"/>
+    <rect x="60" y="220" width="10" height="150" rx="5" fill="url(#gShine)" opacity=".5"/>
+    <rect x="56" y="262" width="72" height="86" rx="4" fill="#f4ecdc"/>
+    <rect x="56" y="262" width="72" height="86" rx="4" fill="none" stroke="#c9a45c" stroke-width="1.5" opacity=".7" transform="translate(0,0)"/>
+    <text x="92" y="292" text-anchor="middle" font-size="9" letter-spacing="2" fill="#7a2238" font-family="Pretendard,sans-serif" font-weight="700">ROUGE</text>
+    <path d="M70 302 h44" stroke="#c9a45c" stroke-width="1.2"/>
+    <text x="92" y="322" text-anchor="middle" font-size="15" fill="#3a0e1b" font-family="Georgia,serif" font-style="italic">Vin</text>
+    <text x="92" y="338" text-anchor="middle" font-size="7.5" fill="#8a7a6a" font-family="Pretendard,sans-serif">2021</text>
+   </g>
+   <!-- 맥주병 -->
+   <g transform="translate(352,70)">
+    <path d="M52 40 h24 v62 c0 30 26 40 26 74 v158 q0 10 -10 10 h-56 q-10 0 -10 -10 v-158 c0 -34 26 -44 26 -74z" fill="url(#gBeer)"/>
+    <path d="M49 30 h30 l-2 12 h-26z" fill="#c9a45c"/>
+    <path d="M51 30 l2 -4 h22 l2 4" fill="#e7cd8a"/>
+    <rect x="52" y="62" width="24" height="16" rx="2" fill="#f6f1e7" opacity=".9"/>
+    <rect x="38" y="190" width="8" height="130" rx="4" fill="url(#gShine)" opacity=".5"/>
+    <path d="M32 236 h64 v62 q-32 12 -64 0z" fill="#f6f1e7"/>
+    <path d="M32 236 h64" stroke="#c9a45c" stroke-width="3"/>
+    <text x="64" y="262" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5a3410" font-family="Pretendard,sans-serif" letter-spacing="1">LAGER</text>
+    <text x="64" y="278" text-anchor="middle" font-size="8" fill="#8a6a3a" font-family="Pretendard,sans-serif">맥주 · 330ml</text>
+   </g>
+   <!-- 막걸리 (가운데, 스캔 대상) -->
+   <g transform="translate(196,40)">
+    <path d="M50 48 h28 v26 c0 16 34 26 34 54 v214 q0 14 -14 14 h-68 q-14 0 -14 -14 v-214 c0 -28 34 -38 34 -54z" fill="url(#gMilk)"/>
+    <rect x="44" y="14" width="40" height="40" rx="7" fill="#2f6650"/>
+    <path d="M48 22 v26 M56 22 v26 M64 22 v26 M72 22 v26 M80 22 v26" stroke="#245441" stroke-width="2"/>
+    <rect x="26" y="150" width="9" height="180" rx="4.5" fill="url(#gShine)" opacity=".9"/>
+    <rect x="16" y="200" width="96" height="104" rx="6" fill="#1f4d3a"/>
+    <text x="64" y="240" text-anchor="middle" font-size="26" font-weight="800" fill="#c9a45c" font-family="Pretendard,sans-serif">생</text>
+    <text x="64" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#f6f1e7" font-family="Pretendard,sans-serif">막걸리</text>
+    <path d="M38 278 h52" stroke="#c9a45c" stroke-width="1" opacity=".7"/>
+    <text x="64" y="294" text-anchor="middle" font-size="8.5" fill="#cfe0d6" font-family="Pretendard,sans-serif" letter-spacing="1.5">BT-0487</text>
+   </g>
+   <!-- 스캔 -->
+   <g stroke="#c9a45c" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M196 92 v-22 h22"/><path d="M302 70 h22 v22"/><path d="M196 388 v22 h22"/><path d="M302 410 h22 v-22"/>
+   </g>
+   <g clip-path="url(#cScan)"><g class="scan"><rect x="196" y="40" width="128" height="34" fill="url(#gScan)"/><rect x="196" y="73" width="128" height="2" fill="#e7cd8a"/></g></g>
+   <!-- 상태 카드 -->
+   <g class="chip">
+    <rect x="336" y="12" width="186" height="64" rx="12" fill="#f6f1e7"/>
+    <circle cx="356" cy="34" r="6" fill="#3f9a6a"><animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="370" y="38" font-size="13" font-weight="800" fill="#0f2a20" font-family="Pretendard,sans-serif">BT-0487 · 정상</text>
+    <polyline points="352,62 368,58 384,60 400,54 416,57 432,52 448,55 464,50 480,53 504,49" fill="none" stroke="#3f7d5f" stroke-width="2"/>
+    <path d="M326 60 L336 52 L336 68 Z" fill="#f6f1e7"/>
+   </g>
+   <g class="chip2">
+    <rect x="14" y="8" width="170" height="52" rx="12" fill="#c9a45c"/>
+    <text x="30" y="30" font-size="11" font-weight="700" fill="#3a2e12" font-family="Pretendard,sans-serif">오늘의 페어링</text>
+    <text x="30" y="48" font-size="13.5" font-weight="800" fill="#0f2a20" font-family="Pretendard,sans-serif">해물파전 × 생막걸리</text>
+   </g>
+  </svg>
+ </div>
+</section>
+
+<!-- 공통: 기획 -->
+<section class="slide mid" data-p="ml dl" data-t="기획과 전체 구조">
+ <div class="in split">
+  <img class="concept reveal" src="../docs/bottletab_concept_draft.png" alt="BottleTAB 예상 가안: 술병 식별, 보관 이력, 품질 예측, 레시피 페어링 4단계와 화면 예시">
+  <div>
+   <div class="kick reveal">처음 그린 가안 → 실제로 만든 것</div>
+   <h2 class="reveal">술집의 두 가지 고민을 두 모델로</h2>
+   <div class="reveal" style="margin-top:12px">
+    <div class="x"><span class="ic">④</span><div><b>"이 안주엔 무슨 술?"</b> — 메뉴가 바뀔 때마다 직원이 다시 배워야 해요 → <b>머신러닝 페어링 추천</b></div></div>
+    <div class="x"><span class="ic">③</span><div><b>"이 병, 아직 괜찮나?"</b> — 생막걸리처럼 온도에 약한 술은 보관 이력에 따라 상해요 → <b>딥러닝 품질 예측</b></div></div>
+    <div class="x"><span class="ic">+</span><div>두 모델은 <b>직원 화면</b>에서 만나요: 어울리는 술을 고르고, 그 술 중 '정상' 병만 꺼내요. 남은 병이 없으면 손님 화면이 <b>품절</b>로 바뀌어요</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ======================== 머신러닝 ======================== -->
+<section class="slide light" data-p="ml" data-t="ML 1 아이디어·데이터 선택">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">1 · 아이디어 및 데이터 선택 이유</div>
+   <h2 class="reveal">메뉴를 넣으면 어울리는 술 Top 3를 골라 주는 문제</h2>
+   <p class="reveal">술 추천은 직원 경험에 기대고, 메뉴가 바뀔 때마다 반복 교육이 필요해요. 이걸 데이터로 풀어 보고 싶었어요.</p>
+   <div class="card reveal" style="margin-top:10px">
+    <h3>어떤 문제로 풀었나: 이진 분류 → 순위</h3>
+    <p>한 행 = <b>술 하나 × 음식분류 하나</b>. 예측할 변수 <code>label</code> = 그 술의 설명에 그 음식이 "어울린다"고 <b>적혀 있으면 1</b>, 아니면 0. 모델이 낸 확률로 메뉴마다 술을 줄 세워 Top 3를 보여 줘요.</p>
+   </div>
+  </div>
+  <div class="reveal">
+   <div class="grid g2">
+    <div class="card"><div class="big" data-count="2547942">0</div><p>행 (술 × 음식분류)</p></div>
+    <div class="card"><div class="big">32</div><p>열 · 모델 입력 변수 28개</p></div>
+    <div class="card"><div class="big" data-count="101976">0</div><p>술 (와인 100,646 · 전통주 1,136 · 맥주 194)</p></div>
+    <div class="card"><div class="big">16.7%</div><p>정답(1) 비율</p></div>
+   </div>
+   <table style="margin-top:14px">
+    <tr><th>주요 변수</th><th>내용</th></tr>
+    <tr><td>술 맛 7개</td><td>도수, 단맛, 산미, 바디, 탄산, 타닌(쓴맛), 향 (1~5)</td></tr>
+    <tr><td>음식 맛 7개</td><td>짠맛, 단맛, 신맛, 매운맛, 감칠맛, 기름짐, 진한 정도 (0~1)</td></tr>
+    <tr><td>범주 2개</td><td>주종 (레드와인·막걸리·라거 …), 음식 주재료</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 1 데이터 수집 과정">
+ <div class="in">
+  <div class="kick reveal">1 · 데이터 수집 과정 — 처음엔 가짜 데이터, 부족한 걸 하나씩 채웠어요</div>
+  <h2 class="reveal">한 번에 모은 게 아니라, 막힐 때마다 데이터를 더했어요</h2>
+  <div class="tl reveal">
+   <div class="st"><span class="dot">1</span><b>가상 데이터</b><p>규칙으로 만든 술·메뉴·궁합 점수로 파이프라인부터 완성</p><span class="why">문제: 정답이 내가 만든 규칙이라 모델이 규칙을 되찾을 뿐 → 실제 데이터로</span></div>
+   <div class="st"><span class="dot">2</span><b>와인 + 전통주</b><p>X-Wines 와인 1,007종 (와인별 어울리는 음식) · 공공데이터 전통주 1,251종 (소개문 속 음식)</p><span class="why">"어울린다"는 정답을 사람이 실제로 적은 것으로</span></div>
+   <div class="st"><span class="dot">3</span><b>와인 10만 종으로 확장</b><p>X-Wines Full로 와인 다양성 확보 (같은 논문 데이터)</p><span class="why">매장 와인과 이름이 맞는 술을 찾으려고</span></div>
+   <div class="st"><span class="dot">4</span><b>전통주 맛 보충</b><p>술담화 상품 754개: 단맛·산미·바디 수치 + 어울리는 안주</p><span class="why">전통주 맛 정보가 거의 비어 있어서</span></div>
+   <div class="st"><span class="dot">5</span><b>맥주 추가</b><p>beerdic 블로그 안주 언급 129종 + Brewers Association 스타일 80종</p><span class="why">술집 메뉴에 맥주가 빠질 수 없어서</span></div>
+   <div class="st"><span class="dot">6</span><b>가격·사진 + 메뉴 맛 실측</b><p>키햐·데일리샷 판매가 · 식약처 영양 DB · 만개의레시피</p><span class="why">손님 화면에 실제 가격, 메뉴 맛은 감이 아닌 영양값으로</span></div>
+  </div>
+  <p class="mut reveal" style="margin-top:16px">웹 수집은 robots.txt 허용 경로만, 1초 간격 (2026-12-04). 출처 전체는 마지막 장과 GitHub README에</p>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 2 탐색: 분포·결측">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">2 · 데이터 탐색 — 분포와 결측치</div>
+   <h2>와인은 꽉 차 있고, 전통주·맥주는 비어 있었어요</h2>
+   <h3 style="margin-top:12px">출처별 행 수와 정답 비율</h3>
+   <table>
+    <tr><th></th><th class="n">행</th><th class="n">술</th><th class="n">정답 비율</th></tr>
+    <tr><td>와인</td><td class="n">2,516,150</td><td class="n">100,646</td><td class="n">16.8%</td></tr>
+    <tr><td>전통주</td><td class="n">30,672</td><td class="n">1,136</td><td class="n">9.2%</td></tr>
+    <tr><td>맥주</td><td class="n">1,120</td><td class="n">194</td><td class="n">34.5%</td></tr>
+   </table>
+   <p style="margin-top:12px;font-size:15.5px"><b>알게 된 점</b>: 출처마다 정답을 적는 습관이 달라요 (맥주는 34%, 전통주는 9%). 한 모델에 섞으면 와인 습관이 전부를 덮어요 <span class="arrowto">→ 출처별 모델 3개</span></p>
+  </div>
+  <div class="reveal">
+   <h3>전통주 맛 변수의 빈칸 비율</h3>
+   <div class="bars" data-bars>
+    <div class="bar"><span>단맛</span><div class="tr"><div class="fl red" data-w="30.8"></div></div><span class="v">31%</span></div>
+    <div class="bar"><span>산미</span><div class="tr"><div class="fl red" data-w="46.8"></div></div><span class="v">47%</span></div>
+    <div class="bar"><span>바디</span><div class="tr"><div class="fl red" data-w="47.3"></div></div><span class="v">47%</span></div>
+    <div class="bar"><span>향</span><div class="tr"><div class="fl red" data-w="66"></div></div><span class="v">66%</span></div>
+    <div class="bar"><span>탄산</span><div class="tr"><div class="fl red" data-w="76.2"></div></div><span class="v">76%</span></div>
+    <div class="bar"><span>타닌</span><div class="tr"><div class="fl red" data-w="93.1"></div></div><span class="v">93%</span></div>
+   </div>
+   <p class="mut" style="margin-top:6px">맥주는 산미 97%, 도수 42%가 빈칸 · 와인은 품종으로 계산해서 빈칸 없음</p>
+   <p style="margin-top:12px;font-size:15.5px"><b>알게 된 점</b>: 빈칸이 "정보 없음"이지 "맛이 약함"이 아니에요. 평균으로 채우면 없는 맛을 지어내게 돼요 <span class="arrowto">→ 빈칸 그대로 다루는 모델</span></p>
+   <p class="mut">가격 이상치: 묶음 상품은 병당 가격으로 바꾸고, 구성이 섞인 선물세트는 뺐어요</p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 2 탐색: 정답과의 관계">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">2 · 데이터 탐색 — 예측할 변수와 다른 변수의 관계</div>
+   <h2>"무슨 음식이냐"와 "그 술의 맛"이 만날 때 정답이 갈려요</h2>
+   <h3 style="margin-top:10px">와인: 음식분류별 정답 비율</h3>
+   <div class="bars" data-bars>
+    <div class="bar"><span>닭·가금류</span><div class="tr"><div class="fl" data-w="58"></div></div><span class="v">58%</span></div>
+    <div class="bar"><span>소고기</span><div class="tr"><div class="fl" data-w="57.4"></div></div><span class="v">57%</span></div>
+    <div class="bar"><span>양고기</span><div class="tr"><div class="fl" data-w="38.5"></div></div><span class="v">39%</span></div>
+    <div class="bar"><span>담백한 생선</span><div class="tr"><div class="fl" data-w="9.8"></div></div><span class="v">10%</span></div>
+    <div class="bar"><span>토마토 요리</span><div class="tr"><div class="fl" data-w="0.4"></div></div><span class="v">0.1%</span></div>
+   </div>
+  </div>
+  <div class="reveal">
+   <h3>같은 와인인데, 타닌(떫은맛)에 따라 정반대</h3>
+   <table>
+    <tr><th>와인 타닌</th><th class="n">소고기와 정답</th><th class="n">담백한 생선과 정답</th></tr>
+    <tr><td>2 이하 (약함)</td><td class="n">24%</td><td class="n">18%</td></tr>
+    <tr><td>2 ~ 3</td><td class="n">90%</td><td class="n">0.4%</td></tr>
+    <tr><td>3 초과 (강함)</td><td class="n win">99.8%</td><td class="n">0%</td></tr>
+   </table>
+   <p style="margin-top:12px;font-size:15.5px"><b>알게 된 점</b>: 변수 하나로는 설명이 안 되고 <b>술 맛 × 음식 종류의 조합</b>이 정답을 정해요. "떫은 와인은 고기엔 최고, 생선엔 최악"</p>
+   <p style="font-size:15.5px"><span class="arrowto">→ 조합을 알아서 찾는 나무 모델 + 술×음식 교차 변수를 직접 만들기</span></p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 3 전처리">
+ <div class="in">
+  <div class="kick reveal">3 · 데이터 전처리 (피처 엔지니어링 포함)</div>
+  <h2 class="reveal">탐색에서 본 것 → 전처리에서 한 것</h2>
+  <table class="reveal" style="margin-top:12px">
+   <tr><th style="width:24%">탐색에서 본 것</th><th style="width:30%">한 것</th><th>이유</th></tr>
+   <tr><td>전통주 맛 31~93% 빈칸</td><td><b>빈칸 그대로</b> (평균으로 안 채움)</td><td>없는 맛을 지어내지 않기. 부스팅은 빈칸을 따로 갈래로 처리해요 (비교용 로지스틱 회귀만 중앙값 + "빈칸이었음" 표시 변수)</td></tr>
+   <tr><td>정답이 술 맛 × 음식 조합에 달림</td><td><b>교차 변수 11개</b> 새로 만듦</td><td>"감칠맛 × 타닌", "기름짐 × 산미", "매운맛 × 도수" 처럼 둘이 만나는 지점을 숫자로</td></tr>
+   <tr><td>주종마다 잘 맞는 음식이 다름</td><td><b>주종 × 음식 빈도</b> 변수</td><td>학습 데이터에서 "이 주종은 이 음식과 얼마나 자주 적히나". 자기 정답을 훔쳐보지 않게 <b>안쪽 교차검증</b>으로 계산</td></tr>
+   <tr><td>맥주 정답이 듬성듬성</td><td>맥주만 음식 27분류 → <b>7묶음</b></td><td>세부 분류를 구분할 만큼 정답이 촘촘하지 않아서 (전통주는 묶으면 떨어져서 그대로)</td></tr>
+   <tr><td>범주형 (주종, 주재료)</td><td>부스팅은 <b>범주 그대로</b>, 로지스틱 회귀는 원-핫</td><td>나무는 범주를 직접 나눌 수 있어요</td></tr>
+   <tr><td>값의 크기가 제각각</td><td>부스팅은 <b>스케일링 안 함</b>, 로지스틱 회귀만 표준화</td><td>나무는 크기가 아니라 순서로 나눠서 필요 없어요</td></tr>
+   <tr><td>메뉴 맛이 감으로 정해짐</td><td><b>식약처 실측 영양값</b>으로 바꿈</td><td>나트륨→짠맛, 당류→단맛, 지방→기름짐, 단백질→감칠맛 (백분위). 매운·신맛은 레시피 재료 비율</td></tr>
+  </table>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 4 모델링">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">4 · 모델링 — 어떤 모델, 왜</div>
+   <h2 class="reveal">HistGradientBoosting: 오답 노트를 보충하는 나무들</h2>
+   <div class="reveal">
+    <div class="forest" id="forest"></div>
+    <div class="mut">나무 수 <b id="tn">0</b> · 남은 오차 (그림 설명용)</div>
+    <div class="memo" style="background:#e9efeb"><div id="terr" style="width:100%;background:#b23b3b"></div></div>
+   </div>
+   <p class="reveal" style="margin-top:12px;font-size:15.5px"><b>결정나무</b> = 스무고개 ("타닌이 3보다 높나? → 음식이 고기인가?"). <b>부스팅</b> = 앞 나무들이 틀린 문제를 다음 나무가 집중해서 고치기를 400번. 답은 모든 나무의 합.</p>
+  </div>
+  <div class="reveal">
+   <h3>왜 이 모델?</h3>
+   <div class="x"><span class="ic">✓</span><div>탐색에서 본 <b>조합 효과</b>를 나무가 알아서 찾아요</div></div>
+   <div class="x"><span class="ic">✓</span><div><b>빈칸을 그대로</b> 다뤄요 — 맛을 지어낼 필요 없음</div></div>
+   <div class="x"><span class="ic">✓</span><div>255만 행도 값을 구간(히스토그램)으로 묶어 <b>빨라요</b></div></div>
+   <h3 style="margin-top:16px">학습용 / 테스트용은 어떻게?</h3>
+   <div class="x"><span class="ic">5</span><div><b>술 단위 5겹 교차검증 (GroupKFold)</b>. 같은 술이 학습과 채점에 같이 들어가면 그 술의 답을 외워서 점수가 부풀어요. 채점은 항상 <b>처음 보는 술</b>로</div></div>
+   <div class="x"><span class="ic">3</span><div>와인·전통주·맥주 <b>모델 3개</b>를 따로 학습 (탐색: 출처마다 정답 습관이 다름)</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 4 모델 비교">
+ <div class="in">
+  <div class="kick reveal">4 · 모델링 — 여러 모델 비교</div>
+  <h2 class="reveal">같은 변수, 같은 채점 방식으로 세 모델을 겨뤘어요</h2>
+  <div class="split reveal" style="align-items:start;margin-top:8px">
+   <div>
+    <table id="cmpTable"><tr><td class="mut">비교 실험 결과를 불러오는 중…</td></tr></table>
+    <p class="mut" style="margin-top:8px">AUC, 술 단위 5겹 교차검증 · 세 모델 모두 "주종×음식 빈도" 변수는 빼고 공정 비교 · 와인은 2만 종(약 50만 행) 표본 · <code>ml_compare.py</code></p>
+   </div>
+   <div>
+    <div class="card"><h3>규칙 기준선</h3><p>"이 주종은 이 음식과 몇 % 적히나"를 그대로 점수로. 술 맛은 안 봐요</p></div>
+    <div class="card" style="margin-top:10px"><h3>로지스틱 회귀</h3><p>변수마다 가중치를 곱해 더하는 직선 모델. 조합 효과는 교차 변수로만 봐요</p></div>
+    <div class="card" style="margin-top:10px"><h3>HistGradientBoosting</h3><p>나무 400그루. 조합을 알아서 찾아요</p></div>
+    <p id="cmpNote" style="margin-top:12px;font-size:15.5px"></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 4 성능 올린 과정">
+ <div class="in">
+  <div class="kick reveal">4 · 모델링 — 조건을 바꿔 가며 비교 (피처·데이터·라벨·하이퍼파라미터)</div>
+  <h2 class="reveal">한 번에 하나씩 바꾸고, 매번 다시 채점했어요</h2>
+  <div class="split reveal" style="align-items:start;margin-top:6px">
+   <div class="steps" id="steps"></div>
+   <div>
+    <div class="fig" id="aucfig"><svg></svg></div>
+    <div class="legend"><span><i style="background:#1f4d3a"></i>와인 메뉴 Hit@3</span><span><i style="background:#c9a45c"></i>맥주 AUC (beerdic)</span><span><i style="background:#7f9c8c"></i>전통주 AUC</span><span><i style="background:#b23b3b"></i>맥주 스타일 AUC</span></div>
+    <p class="mut" style="margin-top:6px">단계별로 저장해 둔 실제 기록 (<code>models/metrics_*.json</code>), 처음 보는 술로 채점</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 4 시행착오">
+ <div class="in">
+  <div class="kick reveal">4 · 모델링 — 시행착오: 해 봤지만 버린 것</div>
+  <h2 class="reveal">좋아 보이던 아이디어도 점수가 떨어지면 버렸어요</h2>
+  <div class="grid g2 reveal" style="margin-top:16px">
+   <div class="card"><h3>라벨 확장 <span class="down">버림</span></h3><p>비슷한 술의 정답을 빌려 와 정답 수를 늘림 → 와인 AUC <b>0.964 → 0.950</b>, 전통주 0.777 → 0.770 하락</p></div>
+   <div class="card"><h3>전통주도 음식 묶음 <span class="down">버림</span></h3><p>맥주처럼 7묶음으로 → 전통주 AUC <b>0.789 → 0.704</b>. 전통주 정답은 세부 분류를 구분할 만큼 촘촘해서 원래대로</p></div>
+   <div class="card"><h3>하이퍼파라미터 탐색 <span class="up">조금 채택</span></h3><p>전통주·맥주 모델 설정 11가지씩 비교 → 전통주 0.790 → 0.791, 맥주 0.819 → 0.833. 생각보다 작아서, <b>데이터·라벨이 더 중요</b>하다는 걸 알게 됨</p></div>
+   <div class="card"><h3>맥주 스타일은 규칙이 이김 <span class="up">채택</span></h3><p>스타일마다 정답이 3개뿐이라 모델보다 "주종×음식 평균" 규칙이 나았어요 → 최종 AUC <b>0.854 → 0.888</b></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 5 결과·지표">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">5 · 결과 해석 — 최종 성능과 지표의 의미</div>
+   <h2>왜 정확도가 아니라 AUC와 Hit@3인가</h2>
+   <div class="x"><span class="ic no">!</span><div>정답이 "어울린다고 <b>적힌 것</b>"뿐이에요. 안 적힌 건 안 어울리는 게 아니라 <b>모르는 것</b>. 그래서 정확도·정밀도는 의미가 약해요</div></div>
+   <div class="x"><span class="ic">A</span><div><b>AUC</b> = 어울리는 짝과 아닌 짝을 하나씩 뽑았을 때 어울리는 쪽에 더 높은 점수를 줄 확률 (0.5 = 찍기, 1 = 완벽). 순서를 잘 매기는지 봐요</div></div>
+   <div class="x"><span class="ic">3</span><div><b>Hit@3</b> = 손님은 Top 3만 봐요. 그 3개 안에 정답이 있느냐가 <b>내 문제에서 가장 중요한 지표</b></div></div>
+  </div>
+  <div class="reveal">
+   <div class="bars" data-bars>
+    <div class="bar"><span>와인</span><div class="tr"><div class="fl" data-w="96.4"></div></div><span class="v">0.964</span></div>
+    <div class="bar"><span>맥주 스타일</span><div class="tr"><div class="fl" data-w="88.8"></div></div><span class="v">0.888</span></div>
+    <div class="bar"><span>맥주 (beerdic)</span><div class="tr"><div class="fl" data-w="82.3"></div></div><span class="v">0.823</span></div>
+    <div class="bar"><span>전통주 (공공)</span><div class="tr"><div class="fl" data-w="79.2"></div></div><span class="v">0.792</span></div>
+    <div class="bar"><span>전통주 (술담화)</span><div class="tr"><div class="fl" data-w="79.2"></div></div><span class="v">0.792</span></div>
+   </div>
+   <div class="card" style="background:#0f2a20;color:#f6f1e7;margin-top:16px">
+    <div style="color:#9fb5a8;font-size:14px">메뉴마다 Top 3 안에 정답 와인이 있었던 비율 (Hit@3)</div>
+    <div class="row" style="align-items:flex-end;gap:26px;margin-top:6px">
+     <div><div class="big" style="color:#c9a45c">97.6%</div><div style="color:#9fb5a8;font-size:14px">모델</div></div>
+     <div><div class="big" style="color:#7f9c8c;font-size:38px">62.4%</div><div style="color:#9fb5a8;font-size:14px">무작위 3개</div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 5 변수 중요도·인사이트">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">5 · 결과 해석 — 어떤 변수가 중요했나 (permutation importance)</div>
+   <h2>변수 하나를 섞었을 때 AUC가 얼마나 떨어지나</h2>
+   <div class="tabs" id="impTabs"><button class="on" data-k="와인">와인</button><button data-k="전통주">전통주</button></div>
+   <div class="bars" id="impBars"><div class="mut">불러오는 중…</div></div>
+   <p class="mut" style="margin-top:6px">처음 보는 술 한 묶음(fold)에서 계산 · <code>ml_compare.py</code></p>
+  </div>
+  <div class="reveal">
+   <h3>인사이트</h3>
+   <div class="x"><span class="ic">1</span><div id="impInsight">—</div></div>
+   <div class="x"><span class="ic">2</span><div>전통주는 출처끼리도 안주가 잘 안 겹쳐요 (출처 간 일치도 κ ≈ 0.2). 모델보다 <b>정답 자체가 흔들리는 게</b> 성능의 천장</div></div>
+   <div class="x"><span class="ic">3</span><div>맥주는 "무엇을 정답으로 볼지" 기준을 바꾸자 AUC 0.800 → 0.823, 무작위보다 못하던 Top 3가 무작위보다 9%p 나아졌어요 — <b>모델보다 라벨 설계</b></div></div>
+   <div class="x"><span class="ic">4</span><div>활용: 추천마다 "기름진 맛에 산뜻한 산미가 어울려요" 같은 <b>이유 문장</b>을 붙여 직원 교육 없이도 설명할 수 있어요</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-p="ml" data-t="ML 시연: 손님 화면">
+ <div class="in">
+  <div class="row" style="justify-content:space-between;margin-bottom:10px">
+   <div><div class="kick">시연</div><h2 style="margin:0">손님 화면 — 메뉴를 고르면 Top 3와 이유</h2></div>
+   <a class="btn ghost" href="index.html" target="_blank" rel="noopener">새 창으로 ↗</a>
+  </div>
+  <div class="demo"><iframe data-src="index.html" title="손님용 페어링 추천 화면" loading="lazy"></iframe></div>
+  <p class="mut" style="margin-top:10px">매장을 고르면 그 매장 재고 기준 추천 · 팔 수 있는 병이 없는 술은 "품절" 칸으로</p>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 6 한계·추후">
+ <div class="in">
+  <div class="kick reveal">6 · 한계점 및 추후 연구 방향</div>
+  <h2 class="reveal">솔직한 한계와 다음에 해 보고 싶은 것</h2>
+  <div class="grid g3 reveal" style="margin-top:16px">
+   <div class="card"><h3>안 적힘 ≠ 안 어울림</h3><p>진짜 오답을 몰라서 점수에 한계가 있어요 → 손님 평점·재주문처럼 <b>실제 반응</b>을 모아 평가</p></div>
+   <div class="card"><h3>와인 정답이 너무 쉬움</h3><p>와인 맛 일부가 품종으로 계산된 값이라 "타닌 → 고기"가 거의 정해져 있어요. AUC 0.96은 과대평가일 수 있어요</p></div>
+   <div class="card"><h3>전통주 맛 빈칸</h3><p>절반 가까이 비어 있어요 → 리뷰 문장에서 맛을 뽑는 <b>텍스트 모델</b>로 채우기</p></div>
+   <div class="card"><h3>맥주 데이터 부족</h3><p>개별 맥주 129종 · 스타일 80종뿐 → 국내 수제맥주 페어링 데이터</p></div>
+   <div class="card"><h3>메뉴 매핑은 사람이</h3><p>메뉴 60개 → 음식분류 연결은 직접 정했어요 → 레시피 재료로 자동 분류</p></div>
+   <div class="card"><h3>실제 매장 검증</h3><p>추천을 따른 주문이 늘었는지 A/B 테스트</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ======================== 딥러닝 ======================== -->
+<section class="slide light" data-p="dl" data-t="DL 1 아이디어">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">1 · 아이디어 및 데이터 선택 이유</div>
+   <h2 class="reveal">"이 병, 아직 손님께 내도 될까?"를 딥러닝으로</h2>
+   <p class="reveal">생막걸리·생사케·와인은 <b>언제, 얼마나 따뜻했는지가 쌓여서</b> 상해요. 겉으로는 멀쩡해 보여서 직원이 알기 어렵고, 상한 술이 나가거나 멀쩡한 술을 버리게 돼요.</p>
+   <div class="card reveal" style="margin-top:8px"><h3>딥러닝으로 어떻게 푸나</h3><p>병마다 매일 쌓이는 기록(온도·문 열림·위치·스캔)을 <b>순서 그대로</b> 읽는 시계열 신경망(GRU)이 지금 상태를 <b>정상 / 주의 / 위험</b> 3가지로 분류하고, 품질 점수(0~1)도 함께 예측해요.</p></div>
+  </div>
+  <div class="reveal">
+   <h3>왜 딥러닝?</h3>
+   <div class="x"><span class="ic">1</span><div>"하루 아주 더웠다"와 "한 달 내내 조금 따뜻했다"는 평균이 같아도 결과가 달라요. <b>순서를 읽어야</b> 해요</div></div>
+   <div class="x"><span class="ic">2</span><div>평균·최고값으로 요약하면 순서가 사라져요. 그래서 요약 숫자 + 부스팅을 <b>비교 기준</b>으로 같이 만들었어요</div></div>
+   <div class="x"><span class="ic">3</span><div>비정형 데이터 모델도 하나 더: 술 <b>소개 글(텍스트)</b>을 읽고 단맛·산미·바디를 맞히는 <b>사전학습 한국어 모델 파인튜닝</b>. 전통주 맛 정보 빈칸을 채우는 용도예요</div></div>
+   <div class="x"><span class="ic">4</span><div>병 식별에는 <b>사전학습 이미지 모델(YOLO)</b>로 냉장고 사진에서 병을 찾는 참고 데모</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 2 데이터">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">2 · 데이터 — 출처, 수량, 클래스 구성</div>
+   <h2 class="reveal">매장 센서 기록은 공개된 게 없어서, 진짜를 섞어 1년을 만들었어요</h2>
+   <table class="reveal" style="margin-top:8px">
+    <tr><th>부분</th><th>어디서</th><th></th></tr>
+    <tr><td>바깥 기온 8개 지역, 1년</td><td>Open-Meteo 과거 날씨</td><td><span class="tag real">진짜</span></td></tr>
+    <tr><td>냉장고 평균 온도·문칸 차이·흔들림</td><td>방콕 가정 냉장고 123대 실측 (INRAE)</td><td><span class="tag real">실측 패턴</span></td></tr>
+    <tr><td>냉난방, 문 열림, 정전·고장</td><td>수식</td><td><span class="tag fake">가짜</span></td></tr>
+    <tr><td>병 품질 변화 · 정답</td><td>수식 (따뜻할수록 빨리 상함)</td><td><span class="tag fake">가짜</span></td></tr>
+    <tr><td>냉장고 사진 4장 (YOLO)</td><td>Wikimedia Commons</td><td><span class="tag real">진짜</span></td></tr>
+   </table>
+  </div>
+  <div class="reveal">
+   <div class="grid g2">
+    <div class="card"><div class="big" data-count="154552">0</div><p>병 (98개 매장, 22종류 술)</p></div>
+    <div class="card"><div class="big" data-count="7207325">0</div><p>병 × 일 기록 (365일)</p></div>
+   </div>
+   <h3 style="margin-top:14px">클래스 구성 (품질 0.70 / 0.45 기준)</h3>
+   <div class="bars" data-bars>
+    <div class="bar"><span>정상</span><div class="tr"><div class="fl" data-w="81"></div></div><span class="v">125,243</span></div>
+    <div class="bar"><span>주의</span><div class="tr"><div class="fl alt" data-w="7.6"></div></div><span class="v">11,742</span></div>
+    <div class="bar"><span>위험</span><div class="tr"><div class="fl red" data-w="11.4"></div></div><span class="v">17,567</span></div>
+   </div>
+   <p style="margin-top:10px;font-size:15px"><b>정상이 81%</b> — 전부 "정상"이라고 찍어도 정확도 81%. 그래서 정확도보다 <b>주의·위험을 얼마나 찾나</b>를 봐야 해요</p>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-p="dl" data-t="DL 2 데이터 준비·분할">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">2 · 모델에 넣기 위한 준비와 분할</div>
+   <h2 class="reveal">병 하나 = 최근 120일 × 하루 24가지 기록</h2>
+   <div class="reveal" style="margin-top:8px">
+    <div class="x"><span class="ic">1</span><div><b>길이 맞추기</b>: 최근 120일만 자르고, 짧은 병(89%, 중앙값 28일)은 뒤를 빈칸으로 채우고 실제 길이를 따로 넘겨요</div></div>
+    <div class="x"><span class="ic">2</span><div><b>정제</b>: 센서가 빠진 날은 앞뒤 날 값으로, 그래도 없으면 중앙값. 숫자는 표준화</div></div>
+    <div class="x"><span class="ic">3</span><div><b>범주</b>: 냉장고 종류·칸 위치·술 종류는 임베딩 (숫자 벡터로 배우기)</div></div>
+    <div class="x"><span class="ic">4</span><div><b>정답에 쓴 숨은 값은 입력에서 뺌</b>: 냉장고 실제 성능 같은 시뮬레이션 내부 값</div></div>
+   </div>
+   <table class="reveal" style="margin-top:10px;color:#f6f1e7">
+    <tr><th style="color:#9fb5a8">매장 단위 분할</th><th class="n" style="color:#9fb5a8">매장</th><th class="n" style="color:#9fb5a8">병</th></tr>
+    <tr><td>학습 (train)</td><td class="n">70</td><td class="n">110,216</td></tr>
+    <tr><td>검증 (val) — 가장 좋은 회차 고르기</td><td class="n">12</td><td class="n">19,674</td></tr>
+    <tr><td>테스트 (test) — 최종 채점만</td><td class="n">16</td><td class="n">24,662</td></tr>
+   </table>
+   <p class="mut reveal" style="margin-top:6px">병 단위로 나누면 같은 냉장고의 병이 양쪽에 들어가 답을 외워요 → 처음 보는 매장으로 채점</p>
+  </div>
+  <div class="reveal">
+   <div class="mut" style="margin-bottom:8px">병 BT-0487의 최근 120일 · 칸 색 = 그날 온도 <span class="gold">(그림 설명용 예시)</span></div>
+   <div class="diary" id="diary"></div>
+   <div class="row" style="justify-content:space-between;margin-top:12px;font-size:14px"><span>GRU의 메모 ("이 병이 겪은 일")</span><span id="dday" class="gold">1일째</span></div>
+   <div class="memo"><div id="memo"></div></div>
+   <div class="row" style="margin-top:10px;gap:16px;font-size:13px;color:#9fb5a8"><span><i style="display:inline-block;width:11px;height:11px;border-radius:3px;background:#2f6650;margin-right:5px"></i>4℃ 안팎</span><span><i style="display:inline-block;width:11px;height:11px;border-radius:3px;background:#4c8a68;margin-right:5px"></i>주말 문 자주 열림</span><span><i style="display:inline-block;width:11px;height:11px;border-radius:3px;background:#b23b3b;margin-right:5px"></i>냉장고 고장</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 3 모델">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">3 · 모델 — 어떤 모델, 왜</div>
+   <h2 class="reveal">GRU: 하루씩 읽으며 메모를 고쳐 쓰는 신경망</h2>
+   <div class="reveal">
+    <div class="x"><span class="ic">1</span><div><b>읽기</b> — 120일을 하루씩 순서대로, 2층으로 읽어요</div></div>
+    <div class="x"><span class="ic">2</span><div><b>문(게이트) 두 개</b> — "예전 메모를 얼마나 지울지", "오늘 일을 얼마나 적을지". 3주 전 고장은 오래 기억, 평범한 날은 흘려보내요</div></div>
+    <div class="x"><span class="ic">3</span><div><b>주의(attention)</b> — 어느 날이 중요했는지 점수. 직원 화면의 "○일 전 기록을 가장 중요하게 봄"</div></div>
+    <div class="x"><span class="ic">4</span><div><b>두 가지 답</b> — 상태 3분류 + 품질 점수. 주의·위험은 드물어서 틀리면 벌점을 더 크게 (클래스 가중치)</div></div>
+   </div>
+  </div>
+  <div class="reveal">
+   <h3>후보 비교</h3>
+   <table>
+    <tr><th>모델</th><th>판단</th></tr>
+    <tr><td>요약 숫자 + 부스팅</td><td>순서를 잃음 → <b>비교 기준</b>으로 사용</td></tr>
+    <tr><td><b>GRU</b></td><td>순서용 신경망 중 가볍고 안정적 → <b>선택</b></td></tr>
+    <tr><td>LSTM</td><td>원리 같고 문이 하나 더 많아 느림</td></tr>
+    <tr><td>Transformer</td><td>120일 길이엔 과하고 데이터가 더 필요</td></tr>
+   </table>
+   <div class="grid g3" style="margin-top:14px">
+    <div class="card"><div class="big" style="font-size:34px">14만</div><p>파라미터</p></div>
+    <div class="card"><div class="big" style="font-size:34px">14</div><p>회차 (epoch)</p></div>
+    <div class="card"><div class="big" style="font-size:34px">6분</div><p>노트북 학습 (MPS)</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 3 학습 곡선">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">3 · 학습 곡선</div>
+   <h2>학습은 잘 됐나: 3회차에 빠르게 오르고 11회차부터 평평</h2>
+   <div class="x"><span class="ic">1</span><div><b>학습 손실</b>(빨강)은 14회차까지 계속 내려가요 — 학습 데이터는 계속 더 잘 맞혀요</div></div>
+   <div class="x"><span class="ic">2</span><div><b>검증 macro-F1</b>(초록)은 3회차 0.858까지 급히 오르고, 11회차 0.887에서 더 안 올라요</div></div>
+   <div class="x"><span class="ic">3</span><div>검증 점수가 떨어지지는 않아서 큰 과적합은 없지만, 더 돌려도 이득이 없어요 → <b>검증이 가장 좋은 회차</b>의 모델을 저장</div></div>
+  </div>
+  <div class="reveal">
+   <div class="fig" id="lcfig" style="min-height:360px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#b23b3b"></i>학습 손실 (왼쪽 축)</span><span><i style="background:#1f4d3a"></i>검증 macro-F1 (오른쪽 축)</span></div>
+   <p class="mut" style="margin-top:4px">실제 학습 기록 (<code>models/dl_metrics.json</code>)</p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 3 바꿔 본 조건">
+ <div class="in">
+  <div class="kick reveal">3 · 처음 결과 → 바꿔 본 것 → 달라진 것</div>
+  <h2 class="reveal">조건을 하나씩 바꿔서 다시 학습했어요</h2>
+  <div class="split reveal" style="align-items:start;margin-top:8px">
+   <div>
+    <table id="expTable"><tr><td class="mut">실험 결과를 불러오는 중…</td></tr></table>
+    <p class="mut" style="margin-top:8px">모두 같은 테스트 매장 16곳 · 기본 모델을 덮어쓰지 않는 별도 실행 (<code>dl_train.py exp</code>)</p>
+   </div>
+   <div>
+    <div class="card"><h3>클래스 가중치를 빼 보면?</h3><p id="expW">—</p></div>
+    <div class="card" style="margin-top:10px"><h3>학습률을 2.5배 높이면?</h3><p id="expLR">—</p></div>
+    <div class="card" style="margin-top:10px"><h3>순서를 버리면? (요약 숫자 + 부스팅)</h3><p>macro-F1 0.884 → 0.860, 정상인데 "주의"로 잘못 경고 553 → 957병. <b>순서를 읽는 게 실제로 도움</b></p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 3 막혔던 곳">
+ <div class="in">
+  <div class="kick reveal">3 · 구현하면서 막혔던 부분과 해결</div>
+  <h2 class="reveal">막힌 곳 넷, 고친 방법 넷</h2>
+  <div class="grid g2 reveal" style="margin-top:16px">
+   <div class="card"><h3>학습 손실이 NaN <span class="up">해결</span></h3><p>센서가 빠진 날 때문에 구역 온도 열의 정규화 평균이 NaN → 앞뒤 날 값으로 채우고 남으면 중앙값. 그 뒤 정상 학습</p></div>
+   <div class="card"><h3>겨울 매장이 얼어붙음 <span class="up">해결</span></h3><p>1년으로 늘리니 겨울 실내가 바깥 기온을 그대로 따라감 → 영업 중 난방, 밤엔 약하게 넣는 난방 모델</p></div>
+   <div class="card"><h3>여름 막걸리가 데이터에 없음 <span class="up">해결</span></h3><p>지금 재고만 쓰면 여름에 들어와 팔린 병이 빠져요 → 박스마다 3병씩 판매까지 추적, 정답은 <b>판매 시점</b> 품질</p></div>
+   <div class="card"><h3>사전학습 YOLO의 한계 <span class="tag">참고 데모</span></h3><p>COCO로 배운 YOLOv8로 병 찾기·칸 번호·아이디까지는 됐지만, <b>눕힌 병은 2병만</b> 찾음 → 우리 사진으로 파인튜닝이 다음 단계</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 4 결과·지표">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">4 · 결과 해석 — 처음 보는 매장 16곳, 24,662병</div>
+   <h2>내 문제에서 가장 중요한 지표는 "위험 recall"</h2>
+   <table style="margin-top:8px">
+    <tr><th></th><th class="n">GRU</th><th class="n">기준 (부스팅)</th></tr>
+    <tr><td>macro-F1</td><td class="n win">0.884</td><td class="n">0.860</td></tr>
+    <tr><td>정확도</td><td class="n win">0.955</td><td class="n">0.940</td></tr>
+    <tr><td>정상 recall</td><td class="n win">0.973</td><td class="n">0.952</td></tr>
+    <tr><td>주의 recall</td><td class="n">0.799</td><td class="n win">0.828</td></tr>
+    <tr><td>위험 recall</td><td class="n win">0.930</td><td class="n">0.923</td></tr>
+    <tr><td>품질 점수 오차 (MAE)</td><td class="n win">0.0256</td><td class="n">0.0264</td></tr>
+   </table>
+  </div>
+  <div class="reveal">
+   <div class="x"><span class="ic">R</span><div><b>recall</b> = 실제로 그 상태인 병 중 맞게 찾은 비율. 위험 recall 0.93 = 위험한 병 100개 중 93개를 찾아냄</div></div>
+   <div class="x"><span class="ic no">!</span><div><b>위험 recall이 1순위</b>: 놓치면 상한 술이 손님께 나가요. 가장 비싼 실수</div></div>
+   <div class="x"><span class="ic">2</span><div><b>정상 recall이 2순위</b>: 멀쩡한 병을 "주의"로 잘못 경고하면 버리거나 점검하느라 비용이 들어요</div></div>
+   <div class="x"><span class="ic">F</span><div><b>macro-F1</b> = 세 상태를 똑같이 중요하게 본 평균. 정상이 81%라 정확도만 보면 착시가 생겨서 함께 봐요</div></div>
+   <div class="x"><span class="ic no">?</span><div>"주의" recall은 기준 모델이 더 높았어요 — <b>딥러닝이 모든 면에서 이긴 건 아님</b></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 4 혼동행렬">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">4 · 혼동행렬 — 무엇을 헷갈리나</div>
+   <h2>헷갈림은 거의 다 "이웃한 상태" 사이에서</h2>
+   <div class="tabs" id="cmTabs"><button class="on" data-k="gru">GRU</button><button data-k="gbdt">기준 (부스팅)</button></div>
+   <div class="cm" id="cm"></div>
+   <p class="mut" style="margin-top:8px">행 = 실제 상태, 열 = 모델 예측 · 테스트 24,662병</p>
+  </div>
+  <div class="reveal">
+   <div class="x"><span class="ic">1</span><div><b>정상 ↔ 주의</b>가 가장 많아요 (GRU: 정상→주의 553, 주의→정상 259). 품질 0.70 경계 바로 옆의 병들이라 원래 애매해요</div></div>
+   <div class="x"><span class="ic">2</span><div><b>정상 ↔ 위험</b>은 거의 없어요 (정상→위험 1병, 위험→정상 22병). 크게 틀리는 일은 드물어요</div></div>
+   <div class="x"><span class="ic">3</span><div>GRU는 기준 모델보다 <b>정상→주의 헛경보를 957 → 553</b>으로 줄였지만, 주의→정상으로 놓친 병은 185 → 259로 늘었어요. 경고를 아끼는 쪽으로 기울었어요</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 4 맞힌·틀린 사례">
+ <div class="in">
+  <div class="kick reveal">4 · 잘 맞힌 사례와 틀린 사례, 왜 틀렸을까</div>
+  <h2 class="reveal">놓친 위험 병 22개 중 20개는 "코르크 오염"이었어요</h2>
+  <div class="grid g3 reveal" style="margin-top:14px">
+   <div class="case ok"><div class="hd"><b>맞힘 · 위험</b><span class="tag real">S007_00045</span></div><p style="font-size:15px">사케 · 막걸리·사케 전용 냉장고<br>배송 중 기준 온도 초과 <b>57.5도·시간</b><br>예측 <b>위험 99.99%</b> (실제 품질 0.00)</p><p class="mut" style="margin:6px 0 0">온도 기록에 흔적이 뚜렷하면 확실히 잡아요</p></div>
+   <div class="case bad"><div class="hd"><b>놓침 · 위험 → 정상</b><span class="tag fake">S012_00051</span></div><p style="font-size:15px">로제와인 · 쇼케이스 냉장고<br>결함: <b>코르크 오염 (TCA)</b><br>예측 정상 98.6% (실제 품질 0.44)</p><p class="mut" style="margin:6px 0 0"><b>왜?</b> 코르크 오염은 온도와 상관없이 생겨서 센서 기록에 흔적이 없어요. 입력에 없는 정보는 원리상 못 맞혀요 → 검수(냄새)와 같이</p></div>
+   <div class="case warn"><div class="hd"><b>헛경보 · 정상 → 주의</b><span class="tag">S007_00037</span></div><p style="font-size:15px">사케 · 막걸리·사케 전용 냉장고<br>실제 품질 <b>0.767</b> (기준 0.70 바로 위)<br>예측 주의 97.4%, 예측 품질 0.668</p><p class="mut" style="margin:6px 0 0"><b>왜?</b> 경계 근처라 품질을 조금만 낮게 봐도 상태가 바뀌어요. 품질 점수를 같이 보여 주면 판단에 도움</p></div>
+  </div>
+  <p class="mut reveal" style="margin-top:12px">놓친 22병: 코르크 오염 20 (TCA 19, TCA+밀봉 불량 1), 밀봉 불량 1, 결함 없음 1 · 대부분 와인류 · 테스트의 코르크 오염 위험 병 39개 중 20개를 놓침</p>
+ </div>
+</section>
+
+<!-- DL 텍스트 모델 (비정형 데이터 · 파인튜닝) -->
+<section class="slide mid" data-p="dl" data-t="DL+ 텍스트: 아이디어·데이터">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">비정형 데이터 · 사전학습 모델 파인튜닝</div>
+   <h2 class="reveal">술 소개 글을 읽고 단맛·산미·바디를 맞혀요</h2>
+   <p class="lead reveal" style="font-size:17px">머신러닝 발표의 한계였던 <b class="gold">"전통주 맛 정보가 절반 가까이 빈칸"</b>을 딥러닝으로 채워 보려고 했어요. 맛 점수는 없어도 소개 글은 거의 모든 술에 있거든요.</p>
+   <div class="reveal" style="margin-top:10px">
+    <div class="x"><span class="ic">입</span><div><b>입력</b>: 술담화 상품 페이지의 한 줄 소개 + 맛 메모 + 안주 메모 + 본문 (사람이 쓴 실제 글, 중앙값 <span id="txChars">—</span>자)</div></div>
+    <div class="x"><span class="ic">답</span><div><b>정답</b>: 같은 페이지에 술담화가 매긴 맛 점수 1~5 → <b>낮음(1~2) / 보통(3) / 높음(4~5)</b> 3단계, 단맛·산미·바디 동시에</div></div>
+    <div class="x"><span class="ic">분</span><div><b>분할</b>: 같은 술의 묶음 상품은 한쪽에만 들어가게 5겹 교차검증, 학습 묶음 안에서 15%는 검증용 (가장 좋은 회차 고르기)</div></div>
+   </div>
+  </div>
+  <div class="reveal">
+   <div class="grid g2"><div class="card"><div class="big" id="txN">487</div><p>상품 (정답 달린 글)</p></div><div class="card"><div class="big" id="txTok">—</div><p>글 길이 중앙값 (토큰)</p></div></div>
+   <table style="margin-top:12px;color:#f6f1e7" id="txCls"></table>
+   <div class="card" style="margin-top:12px;font-size:14.5px"><div class="mut" style="margin-bottom:4px">예시 (실제 글 일부 · 정답: 단맛 높음)</div>"감미료로는 흉내 낼 수 없는 쌀의 <b class="gold">달콤한 맛</b>이 스쳐 지나가는데요. 높은 도수답게 목 넘김 후 코로 올라오는 알싸한 향이…" <span class="mut">— 이도 42%</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL+ 텍스트: 모델·학습 곡선">
+ <div class="in split">
+  <div>
+   <div class="kick reveal">모델 — KLUE-RoBERTa 파인튜닝</div>
+   <h2 class="reveal">한국어를 이미 배운 모델에 "맛 읽기"만 더 가르쳤어요</h2>
+   <div class="reveal">
+    <div class="x"><span class="ic">1</span><div><b>사전학습</b>: KLUE-RoBERTa는 뉴스·위키 등 한국어 글로 "빈칸 단어 맞히기"를 미리 배운 모델이에요 (1억 개 파라미터). 487개 글로 처음부터 배우는 건 불가능해서 이걸 가져왔어요</div></div>
+    <div class="x"><span class="ic">2</span><div><b>파인튜닝</b>: 글 전체를 요약한 벡터 위에 답 칸 3개(단맛·산미·바디)를 붙이고, <b>모델 전체를 작은 학습률(0.00003)로</b> 8회차 조금씩 고쳐요</div></div>
+    <div class="x"><span class="ic">3</span><div>한 술에 점수가 일부만 있어도 쓰도록, 없는 맛은 벌점 계산에서 빼요. 글은 앞에서 256토큰까지 (맛 설명이 앞에 나와요)</div></div>
+   </div>
+  </div>
+  <div class="reveal">
+   <div class="fig" id="txfig" style="min-height:320px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#b23b3b"></i>학습 손실 (왼쪽 축)</span><span><i style="background:#1f4d3a"></i>검증 macro-F1 평균 (오른쪽 축)</span></div>
+   <p class="mut" style="margin-top:4px" id="txCurveNote">첫 번째 묶음(fold)의 실제 학습 기록 · <code>models/text_metrics.json</code></p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL+ 텍스트: 비교·결과">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">처음 결과 → 바꾼 것 → 결과</div>
+   <h2>파인튜닝이 정말 필요했나? 네 가지로 비교</h2>
+   <table id="txCmp"><tr><td class="mut">실험 결과를 불러오는 중…</td></tr></table>
+   <p class="mut" style="margin-top:6px">macro-F1 (세 단계를 똑같이 중요하게 본 평균, 찍기 ≈ 0.33 이하) · 처음 보는 술로 5겹 채점</p>
+   <p id="txCmpNote" style="margin-top:10px;font-size:15.5px"></p>
+  </div>
+  <div class="reveal">
+   <h3>단맛 혼동행렬</h3>
+   <div class="cm" id="txCm"></div>
+   <p class="mut" style="margin-top:6px">행 = 실제, 열 = 예측</p>
+   <p id="txCmNote" style="margin-top:10px;font-size:15.5px"></p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL+ 텍스트: 맞힌·틀린 사례">
+ <div class="in">
+  <div class="kick reveal">맞힌 사례와 틀린 사례</div>
+  <h2 class="reveal" id="txCaseTitle">글에 맛이 적혀 있으면 맞히고, 안 적혀 있으면 헤매요</h2>
+  <div class="grid g3 reveal" style="margin-top:14px" id="txCases"></div>
+ </div>
+</section>
+
+<section class="slide" data-p="dl" data-t="DL 시연">
+ <div class="in">
+  <div class="row" style="justify-content:space-between;margin-bottom:10px">
+   <div><div class="kick">시연</div><h2 style="margin:0">두 모델이 만나는 곳</h2></div>
+   <a class="btn ghost" id="demoOpen" href="staff.html" target="_blank" rel="noopener">새 창으로 ↗</a>
+  </div>
+  <div class="tabs" id="demoTabs">
+   <button class="on" data-src="staff.html">직원 화면 (서빙 안내)</button>
+   <button data-src="../yolo_demo/web/index.html">냉장고 카메라 (YOLO)</button>
+  </div>
+  <div class="demo"><iframe id="demo2" data-src="staff.html" title="직원용 서빙 안내 화면" loading="lazy"></iframe></div>
+  <p class="mut" style="margin-top:10px">"가져다 줬어요"를 누르면 그 병은 빠지고, 남은 정상 병이 없으면 손님 화면에서 품절로 바뀌어요</p>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 5 한계·추후">
+ <div class="in">
+  <div class="kick reveal">5 · 한계점 및 추후 연구 방향</div>
+  <h2 class="reveal">아쉬웠던 점과 더 해 보고 싶은 것</h2>
+  <div class="grid g3 reveal" style="margin-top:16px">
+   <div class="card"><h3>정답이 시뮬레이션</h3><p>품질 변화가 수식이라 모델이 그 수식을 배운 것일 수 있어요 → 실제 매장 시범 운영으로 검증</p></div>
+   <div class="card"><h3>가정용 냉장고 기준</h3><p>방콕 가정 냉장고 실측이라 술집 냉장고와 다를 수 있어요</p></div>
+   <div class="card"><h3>센서에 안 보이는 결함</h3><p>코르크 오염은 기록에 흔적이 없어요 → 검수 결과·병 사진 같은 <b>다른 입력</b> 추가</p></div>
+   <div class="card"><h3>"주의" 단계</h3><p>경계가 애매해서 놓침이 늘었어요 → 품질 점수 회귀를 주로 쓰고 기준선은 매장이 고르게</p></div>
+   <div class="card"><h3>텍스트 모델 데이터가 적음</h3><p>정답 달린 글이 487개뿐이에요 → 데일리샷 리뷰처럼 더 많은 글, 그리고 YOLO도 우리 냉장고 사진으로 파인튜닝</p></div>
+   <div class="card"><h3>병 식별</h3><p>같은 상품 병은 생김새가 같아서 QR 스티커 + 칸마다 무선 온도 센서</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 끝 (공통) -->
+<section class="slide" data-p="ml dl" data-t="마무리">
+ <div class="in">
+  <div class="kick reveal">정리</div>
+  <h1 class="reveal" style="font-size:clamp(34px,5.2vw,60px)">실제 데이터로 추천하고,<br>순서를 읽어 <span class="gold">상한 병을 걸러요</span></h1>
+  <div class="grid g3 reveal" style="margin-top:20px">
+   <div class="card"><div class="big">97.6%</div><p>메뉴별 Top 3 안에 정답 와인 (무작위 62.4%)</p></div>
+   <div class="card"><div class="big">0.930</div><p>위험한 병을 찾아낸 비율 (처음 보는 매장)</p></div>
+   <div class="card"><div class="big">553</div><p>멀쩡한 병 헛경보 (기준 모델 957)</p></div>
+  </div>
+  <div class="row reveal" style="margin-top:22px">
+   <a class="btn" href="index.html" target="_blank" rel="noopener">손님 화면</a>
+   <a class="btn" href="staff.html" target="_blank" rel="noopener">직원 화면</a>
+   <a class="btn ghost" href="https://github.com/zihaf-sw/bottletab-pairing" target="_blank" rel="noopener">GitHub 코드·데이터 출처</a>
+  </div>
+  <p class="foot reveal">데이터 출처: X-Wines (de Azambuja et al., 2023) · 한국농수산식품유통공사 전통주정보 · 술담화 · 키햐 · 데일리샷 · zzann · beerdic · Brewers Association · 식약처 식품영양성분 DB · 만개의레시피 · Open-Meteo · INRAE 방콕 가정 냉장고 (doi:10.57745/TMWYBQ) · Wikimedia Commons · Ultralytics YOLOv8<br>제작: 지하프 · 문의: zihaf.sw@gmail.com</p>
+ </div>
+</section>
+
+</main>
+<script>
+{
+const deck = document.getElementById("deck");
+const all = [...document.querySelectorAll(".slide")];
+const dots = document.getElementById("dots");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+let slides = [], cur = 0;
+
+/* 발표 고르기: #ml / #dl, 없으면 처음 화면 */
+function route() {
+  const part = location.hash === "#ml" ? "ml" : location.hash === "#dl" ? "dl" : "home";
+  all.forEach(s => s.hidden = !s.dataset.p.split(" ").includes(part) && !(part !== "home" && s.dataset.p === "home"));
+  slides = all.filter(s => !s.hidden);
+  dots.innerHTML = slides.map((s, i) => `<button aria-label="${i + 1}. ${esc(s.dataset.t)}" title="${i + 1}. ${esc(s.dataset.t)}" data-i="${i}"></button>`).join("");
+  document.getElementById("home").style.display = part === "home" ? "none" : "";
+  deck.scrollTop = 0; cur = 0; mark(0);
+  if (part !== "home") setTimeout(() => go(1), 30);
+}
+function mark(i) {
+  cur = i;
+  [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
+  document.getElementById("pg").textContent = `${i + 1} / ${slides.length}`;
+}
+const go = i => { i = Math.max(0, Math.min(slides.length - 1, i)); slides[i].scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); };
+dots.onclick = e => { const b = e.target.closest("button"); if (b) go(+b.dataset.i); };
+document.getElementById("prev").onclick = () => go(cur - 1);
+document.getElementById("next").onclick = () => go(cur + 1);
+document.getElementById("home").onclick = e => { e.preventDefault(); history.pushState(null, "", location.pathname); route(); };
+document.addEventListener("keydown", e => {
+  if (["ArrowDown", "ArrowRight", "PageDown", " "].includes(e.key)) { e.preventDefault(); go(cur + 1); }
+  if (["ArrowUp", "ArrowLeft", "PageUp"].includes(e.key)) { e.preventDefault(); go(cur - 1); }
+  if (e.key === "Home") go(0);
+  if (e.key === "End") go(slides.length - 1);
+});
+addEventListener("hashchange", route);
+
+const fmt = n => n.toLocaleString("ko-KR");
+function countUp(el) {
+  const to = +el.dataset.count;
+  if (reduce) { el.textContent = fmt(to); return; }
+  const t0 = performance.now();
+  const tick = t => { const k = Math.min(1, (t - t0) / 1200); el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+const onEnter = {}, seen = new Set();
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting || e.target.hidden) return;
+  const s = e.target, i = slides.indexOf(s);
+  if (i < 0) return;
+  mark(i); s.classList.add("vis");
+  if (!seen.has(s)) {
+    seen.add(s);
+    s.querySelectorAll("[data-count]").forEach(countUp);
+    s.querySelectorAll(".fl[data-w]").forEach(f => f.style.width = f.dataset.w + "%");
+    s.querySelectorAll("iframe[data-src]").forEach(f => { if (!f.getAttribute("src")) f.src = f.dataset.src; });
+  }
+  (onEnter[s.dataset.t] || (() => {}))();
+}), { root: deck, threshold: 0.5 });
+all.forEach(s => io.observe(s));
+
+/* ML: 부스팅 나무 (그림 설명용) */
+const forest = document.getElementById("forest");
+const treeSvg = `<svg viewBox="0 0 34 44"><rect x="15" y="28" width="4" height="14" fill="#6b5a2e"/><circle cx="17" cy="18" r="13" fill="#3f7d5f"/><circle cx="12" cy="14" r="4" fill="#5c9a78"/></svg>`;
+forest.innerHTML = Array.from({ length: 12 }, () => `<div class="tree">${treeSvg}</div>`).join("");
+let boostTimer = null;
+onEnter["ML 4 모델링"] = () => {
+  clearInterval(boostTimer);
+  const trees = [...forest.children], tn = document.getElementById("tn"), terr = document.getElementById("terr");
+  trees.forEach(t => t.classList.remove("show")); terr.style.width = "100%"; tn.textContent = "0";
+  let k = 0;
+  boostTimer = setInterval(() => {
+    if (k >= trees.length) { clearInterval(boostTimer); tn.textContent = "… 400"; return; }
+    trees[k].classList.add("show"); k++;
+    tn.textContent = k; terr.style.width = (100 * Math.pow(0.78, k) + 4) + "%";
+  }, reduce ? 0 : 360);
+};
+
+/* ML: 성능 계단 (models/metrics_*.json 실제 값) */
+const STEPS = [
+  { t: "출발점", d: "와인 + 공공데이터 전통주", wine: 0.905, beer: null, trad: 0.777, style: null },
+  { t: "술담화·맥주 데이터 추가", d: "전통주 맛 수치·안주, 맥주 블로그·스타일 가이드", wine: 0.905, beer: 0.584, trad: 0.785, style: 0.808 },
+  { t: "키햐로 맥주 정보 채움", d: "맥주 도수·종류를 쇼핑몰 정보로 연결", wine: 0.905, beer: 0.758, trad: 0.785, style: 0.805 },
+  { t: "주종 × 음식 빈도 변수", d: "자기 정답은 안 보게 안쪽 교차검증으로", wine: 0.929, beer: 0.760, trad: 0.789, style: 0.788 },
+  { t: "맥주만 음식 7묶음", d: "듬성듬성한 맥주 정답을 큰 묶음으로", wine: 0.976, beer: 0.771, trad: 0.789, style: 0.860 },
+  { t: "데이터 보강 + 하이퍼파라미터 탐색", d: "전통주·맥주 설정을 11가지씩 비교", wine: 0.976, beer: 0.800, trad: 0.792, style: 0.857 },
+  { t: "맥주 정답 기준 바꿈", d: "안주 언급의 25% 이상인 음식만 정답", wine: 0.976, beer: 0.823, trad: 0.792, style: 0.854 },
+];
+const stepsEl = document.getElementById("steps");
+let sel = STEPS.length - 1;
+stepsEl.innerHTML = STEPS.map((s, i) => `<button class="step" data-i="${i}"><span class="n">${i + 1}</span><span><b>${s.t}</b><span>${s.d}</span></span></button>`).join("");
+stepsEl.onclick = e => { const b = e.target.closest(".step"); if (b) { sel = +b.dataset.i; drawAuc(); } };
+const aucSvg = document.querySelector("#aucfig svg");
+const SER = [["wine", "#1f4d3a", "와인 Hit@3"], ["beer", "#c9a45c", "맥주"], ["trad", "#7f9c8c", "전통주"], ["style", "#b23b3b", "스타일"]];
+function drawAuc() {
+  [...stepsEl.children].forEach((b, i) => b.classList.toggle("on", i === sel));
+  const W = aucSvg.clientWidth, H = aucSvg.clientHeight; if (!W) return;
+  const L = 40, R = 16, T = 26, B = 28, lo = 0.55, hi = 1.0;
+  const x = i => L + (W - L - R) * i / (STEPS.length - 1), y = v => T + (H - T - B) * (hi - v) / (hi - lo);
+  let g = "";
+  for (let v = 0.6; v <= 1.001; v += 0.1) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#e3e9e5"/><text x="${L - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="#6b726d">${v.toFixed(1)}</text>`;
+  STEPS.forEach((s, i) => g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="${i === sel ? "#1f4d3a" : "#6b726d"}" font-weight="${i === sel ? 800 : 400}">${i + 1}</text>`);
+  g += `<rect x="${x(sel) - 14}" y="${T}" width="28" height="${H - T - B}" rx="8" fill="#1f4d3a" opacity=".07"/>`;
+  SER.forEach(([k, c]) => {
+    const pts = STEPS.map((s, i) => s[k] == null ? null : [x(i), y(s[k])]).filter(Boolean);
+    g += `<polyline points="${pts.map(p => p.join(",")).join(" ")}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>`;
+    STEPS.forEach((s, i) => { if (s[k] == null) return; const on = i === sel;
+      g += `<circle cx="${x(i)}" cy="${y(s[k])}" r="${on ? 6 : 3.5}" fill="${on ? c : "#fff"}" stroke="${c}" stroke-width="2"/>`; });
+  });
+  const s = STEPS[sel];
+  if (W >= 520) g += `<text x="${L}" y="14" font-size="12.5">${SER.filter(([k]) => s[k] != null).map(([k, c, n]) => `<tspan fill="${c}" font-weight="800">${n} ${s[k].toFixed(3)}</tspan>`).join("   ")}</text>`;
+  aucSvg.innerHTML = g;
+}
+const ro1 = new ResizeObserver(drawAuc); ro1.observe(aucSvg);
+onEnter["ML 4 성능 올린 과정"] = drawAuc;
+
+/* ML: 모델 비교 + 변수 중요도 (models/model_compare.json) */
+const CMP = {"auc": {"와인": {"규칙 기준선": 0.911, "로지스틱 회귀": 0.8036, "HistGradientBoosting": 0.963, "n_rows": 500000}, "맥주": {"규칙 기준선": 0.8291, "로지스틱 회귀": 0.8546, "HistGradientBoosting": 0.8624, "n_rows": 1120}, "전통주": {"규칙 기준선": 0.7789, "로지스틱 회귀": 0.7153, "HistGradientBoosting": 0.7852, "n_rows": 30672}}, "importance": {"와인": {"f_main": 0.2291, "liquor_type": 0.0733, "ix_umami_x_tannin": 0.0239, "ix_weight_gap": 0.0195, "aromatic": 0.0182, "f_sour": 0.016, "ix_fatty_x_acid": 0.0094, "body": 0.0089}, "전통주": {"f_spicy": 0.1681, "f_main": 0.0501, "f_sweet": 0.037, "liquor_type": 0.0152, "ix_spicy_x_alc": 0.0118, "f_umami": 0.0089, "f_sour": 0.0081, "ix_fatty_x_carb": 0.0074}}, "note_html": "<b>알게 된 점</b>: 부스팅이 세 출처 모두 1등. 로지스틱 회귀는 와인·전통주에서 <b>규칙 기준선보다도 낮았어요</b> (와인 0.804 vs 0.911) — 직선 모델은 탐색에서 본 \"술 맛 × 음식\" 조합을 못 잡아요. 다만 전통주는 부스팅이 규칙보다 0.006만 높아서, 전통주는 모델보다 데이터가 한계예요.", "insight_html": "와인은 <b>메뉴 주재료</b>와 <b>주종</b>이 가장 중요하고, 그다음이 직접 만든 교차 변수 <b>감칠맛×타닌</b>이에요 — 피처 엔지니어링이 실제로 쓰였어요. 전통주는 <b>음식의 매운맛</b>이 압도적: 전통주 소개문에 \"매운 음식과 잘 어울린다\"가 자주 적혀 있어서예요."};
+const IMP_KO = { liquor_type: "주종", f_main: "메뉴 주재료", abv: "도수", sweetness: "단맛", acidity: "산미", body: "바디", carbonation: "탄산", tannin: "타닌", aromatic: "향",
+  f_salty: "음식 짠맛", f_sweet: "음식 단맛", f_sour: "음식 신맛", f_spicy: "음식 매운맛", f_umami: "음식 감칠맛", f_fatty: "음식 기름짐", f_intensity: "음식 진한 정도",
+  ix_fatty_x_acid: "기름짐×산미", ix_fatty_x_carb: "기름짐×탄산", ix_fatty_x_alc: "기름짐×도수", ix_spicy_x_alc: "매운맛×도수", ix_spicy_x_sweet: "매운맛×단맛",
+  ix_spicy_x_tannin: "매운맛×타닌", ix_sweet_gap: "단맛 차이", ix_weight_gap: "무게감 차이", ix_salty_x_acid: "짠맛×산미", ix_umami_x_tannin: "감칠맛×타닌", ix_sour_x_acid: "신맛×산미" };
+function renderCmp(d) {
+  const M = ["규칙 기준선", "로지스틱 회귀", "HistGradientBoosting"], G = ["와인", "전통주", "맥주"];
+  let h = `<tr><th>모델</th>${G.map(g => `<th class="n">${g}</th>`).join("")}</tr>`;
+  M.forEach(m => { h += `<tr><td>${m}</td>${G.map(g => { const v = d.auc[g][m], best = Math.max(...M.map(k => d.auc[g][k]));
+    return `<td class="n ${v === best ? "win" : ""}">${v.toFixed(3)}</td>`; }).join("")}</tr>`; });
+  h += `<tr><td class="mut">행 수</td>${G.map(g => `<td class="n mut">${fmt(d.auc[g].n_rows)}</td>`).join("")}</tr>`;
+  document.getElementById("cmpTable").innerHTML = h;
+  document.getElementById("cmpNote").innerHTML = d.note_html || "";
+  let k = "와인";
+  const drawImp = () => {
+    const e = Object.entries(d.importance[k]).slice(0, 8), mx = Math.max(...e.map(x => x[1]), 1e-9);
+    document.getElementById("impBars").innerHTML = e.map(([f, v]) => `<div class="bar"><span>${esc(IMP_KO[f] || f)}</span><div class="tr"><div class="fl" style="width:${Math.max(0, v) / mx * 100}%"></div></div><span class="v">${v.toFixed(3)}</span></div>`).join("");
+  };
+  document.getElementById("impTabs").onclick = e => { const b = e.target.closest("button"); if (!b) return; k = b.dataset.k;
+    [...e.currentTarget.children].forEach(x => x.classList.toggle("on", x === b)); drawImp(); };
+  drawImp();
+  document.getElementById("impInsight").innerHTML = d.insight_html || "";
+}
+if (CMP) renderCmp(CMP);
+
+/* DL: 병 일기 (그림 설명용 예시) */
+const diary = document.getElementById("diary"), memo = document.getElementById("memo"), dday = document.getElementById("dday");
+const temps = Array.from({ length: 120 }, (_, i) => i >= 70 && i < 78 ? 3 : (i % 7 === 5 || i % 7 === 6) ? 1 : 0);
+const col = ["#2f6650", "#4c8a68", "#c9a45c", "#b23b3b"];
+diary.innerHTML = temps.map(t => `<i style="background:${col[t]}"></i>`).join("");
+let diaryTimer = null;
+onEnter["DL 2 데이터 준비·분할"] = () => {
+  clearInterval(diaryTimer);
+  const cells = [...diary.children]; let k = 0, m = 8;
+  cells.forEach(c => c.classList.remove("read"));
+  diaryTimer = setInterval(() => {
+    if (k > 0) cells[k - 1].classList.remove("read");
+    if (k >= cells.length) { clearInterval(diaryTimer); dday.textContent = "120일 → 판단: 주의"; return; }
+    cells[k].classList.add("read");
+    m = temps[k] === 3 ? Math.min(100, m + 9) : Math.max(8, m - (temps[k] === 1 ? -0.4 : 0.25));
+    memo.style.width = m + "%"; dday.textContent = (k + 1) + "일째"; k++;
+  }, reduce ? 0 : 45);
+};
+
+/* DL: 학습 곡선 (models/dl_metrics.json 실제 기록) */
+const LOG = [[0.9935, 0.7702], [0.3035, 0.8381], [0.2611, 0.8577], [0.243, 0.8537], [0.2259, 0.8679], [0.2153, 0.8641], [0.2054, 0.8702],
+  [0.199, 0.8804], [0.1887, 0.8809], [0.1811, 0.8831], [0.1761, 0.8865], [0.17, 0.8859], [0.1659, 0.886], [0.1635, 0.8865]];
+const lcSvg = document.querySelector("#lcfig svg");
+function drawLc() {
+  const W = lcSvg.clientWidth, H = lcSvg.clientHeight; if (!W) return;
+  const L = 44, R = 46, T = 16, B = 32, n = LOG.length;
+  const x = i => L + (W - L - R) * i / (n - 1), yl = v => T + (H - T - B) * (1 - v / 1.0), yf = v => T + (H - T - B) * (0.9 - v) / (0.9 - 0.75);
+  let g = "";
+  for (let v = 0; v <= 1.001; v += 0.25) g += `<line x1="${L}" x2="${W - R}" y1="${yl(v)}" y2="${yl(v)}" stroke="#e3e9e5"/><text x="${L - 8}" y="${yl(v) + 4}" text-anchor="end" font-size="11" fill="#b23b3b">${v.toFixed(2)}</text>`;
+  [0.75, 0.8, 0.85, 0.9].forEach(v => g += `<text x="${W - R + 8}" y="${yf(v) + 4}" font-size="11" fill="#1f4d3a">${v.toFixed(2)}</text>`);
+  LOG.forEach((_, i) => { if (W > 520 || i % 2 === 0) g += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#6b726d">${i + 1}</text>`; });
+  g += `<polyline points="${LOG.map((d, i) => `${x(i)},${yl(d[0])}`).join(" ")}" fill="none" stroke="#b23b3b" stroke-width="3"/>`;
+  g += `<polyline points="${LOG.map((d, i) => `${x(i)},${yf(d[1])}`).join(" ")}" fill="none" stroke="#1f4d3a" stroke-width="3"/>`;
+  LOG.forEach((d, i) => { g += `<circle cx="${x(i)}" cy="${yf(d[1])}" r="${i === 10 ? 6 : 3}" fill="${i === 10 ? "#1f4d3a" : "#fff"}" stroke="#1f4d3a" stroke-width="2"/>`; });
+  g += `<text x="${x(10)}" y="${yf(0.8865) - 12}" text-anchor="middle" font-size="12" font-weight="800" fill="#1f4d3a">최고 0.887</text>`;
+  g += `<text x="${(L + W - R) / 2}" y="${H - 0}" text-anchor="middle" font-size="11" fill="#6b726d">회차 (epoch)</text>`;
+  lcSvg.innerHTML = g;
+}
+const ro2 = new ResizeObserver(drawLc); ro2.observe(lcSvg);
+
+/* DL: 바꿔 본 조건 (models/dl_metrics.json) */
+const EXP = {"rows": [{"name": "기본: 가중치 O, 학습률 0.002", "base": true, "f1": 0.8835, "rc": 0.7992, "rd": 0.9298, "fa": 553}, {"name": "클래스 가중치 뺌", "base": false, "f1": 0.8851, "rc": 0.7172, "rd": 0.9335, "fa": 295}, {"name": "학습률 0.005", "base": false, "f1": 0.888, "rc": 0.7992, "rd": 0.9354, "fa": 523}, {"name": "순서 버림 (요약+부스팅)", "base": false, "f1": 0.86, "rc": 0.8282, "rd": 0.9234, "fa": 957}], "w_html": "헛경보는 553 → <b>295</b>로 줄었지만, <b>주의 recall이 0.799 → 0.717</b>로 떨어졌어요. 드문 상태를 덜 찾게 돼요. 상한 병을 놓치지 않는 게 목표라 <b>가중치를 유지</b>했어요.", "lr_html": "macro-F1 0.884 → <b>0.888</b>, 위험 recall 0.930 → 0.935로 <b>조금 좋아졌어요</b>. 차이는 작지만 솔직하게: 다음 버전은 이 설정이 나아요."};
+function renderExp(d) {
+  const rows = d.rows;
+  let h = `<tr><th>조건</th><th class="n">macro-F1</th><th class="n">주의 recall</th><th class="n">위험 recall</th><th class="n">정상→주의 헛경보</th></tr>`;
+  rows.forEach(r => h += `<tr><td>${r.base ? "<b>" + esc(r.name) + "</b>" : esc(r.name)}</td><td class="n ${r.base ? "win" : ""}">${r.f1.toFixed(3)}</td><td class="n">${r.rc.toFixed(3)}</td><td class="n">${r.rd.toFixed(3)}</td><td class="n">${fmt(r.fa)}</td></tr>`);
+  document.getElementById("expTable").innerHTML = h;
+  document.getElementById("expW").innerHTML = d.w_html; document.getElementById("expLR").innerHTML = d.lr_html;
+}
+if (EXP) renderExp(EXP);
+
+/* DL: 혼동행렬 (실제 테스트 결과) */
+const CM = { gru: [[19638, 553, 1], [259, 1433, 101], [22, 166, 2489]], gbdt: [[19231, 957, 4], [185, 1485, 123], [23, 182, 2472]] };
+const S3 = ["정상", "주의", "위험"];
+function drawCm(k) {
+  const m = CM[k];
+  let h = `<div class="h">실제 \\ 예측</div>${S3.map(s => `<div class="h">${s}</div>`).join("")}`;
+  m.forEach((r, i) => { const tot = r.reduce((a, b) => a + b, 0);
+    h += `<div class="h">${S3[i]}</div>` + r.map((v, j) => { const p = v / tot;
+      const bg = i === j ? `rgba(31,77,58,${0.15 + 0.75 * p})` : `rgba(178,59,59,${Math.min(0.85, 0.08 + 3 * p)})`;
+      const fg = (i === j && p > 0.5) || (i !== j && p > 0.2) ? "#fff" : "#1d2420";
+      return `<div class="c" style="background:${bg};color:${fg}">${fmt(v)}<br><small style="font-weight:500">${(p * 100).toFixed(1)}%</small></div>`; }).join(""); });
+  document.getElementById("cm").innerHTML = h;
+}
+drawCm("gru");
+document.getElementById("cmTabs").onclick = e => { const b = e.target.closest("button"); if (!b) return;
+  [...e.currentTarget.children].forEach(x => x.classList.toggle("on", x === b)); drawCm(b.dataset.k); };
+
+/* DL+: 텍스트 모델 (models/text_metrics.json, text_oof.csv) */
+const TXT = null;   // 실험 결과로 채움
+function renderTxt(d) {
+  document.getElementById("txChars").textContent = fmt(d.data.median_chars);
+  document.getElementById("txTok").textContent = fmt(d.data.median_tokens);
+  document.getElementById("txN").textContent = fmt(d.data.n_products);
+  let c = `<tr><th style="color:#9fb5a8">정답 개수</th><th class="n" style="color:#9fb5a8">낮음</th><th class="n" style="color:#9fb5a8">보통</th><th class="n" style="color:#9fb5a8">높음</th></tr>`;
+  Object.entries(d.data.class_counts).forEach(([k, v]) => c += `<tr><td>${k}</td>${v.map(x => `<td class="n">${x}</td>`).join("")}</tr>`);
+  document.getElementById("txCls").innerHTML = c;
+  const K = ["단맛", "산미", "바디", "평균"], names = Object.keys(d.compare);
+  let h = `<tr><th>방법</th>${K.map(k => `<th class="n">${k}</th>`).join("")}</tr>`;
+  names.forEach(n => { h += `<tr><td>${esc(n)}</td>${K.map(k => { const v = d.compare[n][k], best = Math.max(...names.map(m => d.compare[m][k]));
+    return `<td class="n ${v === best ? "win" : ""}">${v.toFixed(3)}</td>`; }).join("")}</tr>`; });
+  document.getElementById("txCmp").innerHTML = h;
+  document.getElementById("txCmpNote").innerHTML = d.cmp_html || "";
+  const m = d.confusion["단맛"], L3 = ["낮음", "보통", "높음"];
+  let g = `<div class="h">실제 \\ 예측</div>${L3.map(s => `<div class="h">${s}</div>`).join("")}`;
+  m.forEach((r, i) => { const tot = r.reduce((a, b) => a + b, 0) || 1;
+    g += `<div class="h">${L3[i]}</div>` + r.map((v, j) => { const p = v / tot;
+      const bg = i === j ? `rgba(31,77,58,${0.15 + 0.75 * p})` : `rgba(178,59,59,${Math.min(0.85, 0.08 + 1.6 * p)})`;
+      const fg = (i === j && p > 0.5) || (i !== j && p > 0.35) ? "#fff" : "#1d2420";
+      return `<div class="c" style="background:${bg};color:${fg}">${v}<br><small style="font-weight:500">${(p * 100).toFixed(0)}%</small></div>`; }).join(""); });
+  document.getElementById("txCm").innerHTML = g;
+  document.getElementById("txCmNote").innerHTML = d.cm_html || "";
+  document.getElementById("txCases").innerHTML = d.cases.map(x => `<div class="case ${x.cls}"><div class="hd"><b>${esc(x.head)}</b><span class="tag">${esc(x.name)}</span></div><p style="font-size:14.5px">"${x.quote}"</p><p class="mut" style="margin:6px 0 0">${x.why}</p></div>`).join("");
+  if (d.title) document.getElementById("txCaseTitle").textContent = d.title;
+  TXCURVE = d.curve_fold1;
+  drawTx();
+}
+let TXCURVE = [];
+const txSvg = document.querySelector("#txfig svg");
+function drawTx() {
+  const W = txSvg.clientWidth, H = txSvg.clientHeight; if (!W || !TXCURVE.length) return;
+  const L = 44, R = 46, T = 16, B = 32, n = TXCURVE.length;
+  const lmax = Math.ceil(Math.max(...TXCURVE.map(c => c.train_loss)) * 2) / 2;
+  const x = i => L + (W - L - R) * i / Math.max(1, n - 1), yl = v => T + (H - T - B) * (1 - v / lmax), yf = v => T + (H - T - B) * (1 - v);
+  let g = "";
+  for (let k = 0; k <= 4; k++) { const v = lmax * k / 4; g += `<line x1="${L}" x2="${W - R}" y1="${yl(v)}" y2="${yl(v)}" stroke="#e3e9e5"/><text x="${L - 8}" y="${yl(v) + 4}" text-anchor="end" font-size="11" fill="#b23b3b">${v.toFixed(2)}</text>`; }
+  [0, 0.25, 0.5, 0.75, 1].forEach(v => g += `<text x="${W - R + 8}" y="${yf(v) + 4}" font-size="11" fill="#1f4d3a">${v.toFixed(2)}</text>`);
+  TXCURVE.forEach((c, i) => g += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#6b726d">${c.epoch}</text>`);
+  g += `<polyline points="${TXCURVE.map((c, i) => `${x(i)},${yl(c.train_loss)}`).join(" ")}" fill="none" stroke="#b23b3b" stroke-width="3"/>`;
+  g += `<polyline points="${TXCURVE.map((c, i) => `${x(i)},${yf(c.val_f1)}`).join(" ")}" fill="none" stroke="#1f4d3a" stroke-width="3"/>`;
+  const bi = TXCURVE.reduce((b, c, i) => c.val_f1 > TXCURVE[b].val_f1 ? i : b, 0);
+  TXCURVE.forEach((c, i) => g += `<circle cx="${x(i)}" cy="${yf(c.val_f1)}" r="${i === bi ? 6 : 3}" fill="${i === bi ? "#1f4d3a" : "#fff"}" stroke="#1f4d3a" stroke-width="2"/>`);
+  g += `<text x="${x(bi)}" y="${yf(TXCURVE[bi].val_f1) - 12}" text-anchor="middle" font-size="12" font-weight="800" fill="#1f4d3a">최고 ${TXCURVE[bi].val_f1.toFixed(3)} (저장)</text>`;
+  g += `<text x="${(L + W - R) / 2}" y="${H}" text-anchor="middle" font-size="11" fill="#6b726d">회차 (epoch)</text>`;
+  txSvg.innerHTML = g;
+}
+new ResizeObserver(drawTx).observe(txSvg);
+if (TXT) renderTxt(TXT);
+
+/* 시연 탭 */
+const tabs = document.getElementById("demoTabs"), d2 = document.getElementById("demo2"), openA = document.getElementById("demoOpen");
+tabs.onclick = e => { const b = e.target.closest("button"); if (!b) return;
+  [...tabs.children].forEach(x => x.classList.toggle("on", x === b)); d2.src = b.dataset.src; openA.href = b.dataset.src; };
+
+route();
+}
+</script>
+</body>
+</html>

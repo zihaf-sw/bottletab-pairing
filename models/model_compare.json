@@ -1,0 +1,94 @@
+{
+ "auc": {
+  "와인": {
+   "규칙 기준선": 0.911,
+   "로지스틱 회귀": 0.8036,
+   "HistGradientBoosting": 0.963,
+   "n_rows": 500000
+  },
+  "맥주": {
+   "규칙 기준선": 0.8291,
+   "로지스틱 회귀": 0.8546,
+   "HistGradientBoosting": 0.8624,
+   "n_rows": 1120
+  },
+  "전통주": {
+   "규칙 기준선": 0.7789,
+   "로지스틱 회귀": 0.7153,
+   "HistGradientBoosting": 0.7852,
+   "n_rows": 30672
+  }
+ },
+ "importance": {
+  "와인": {
+   "f_main": 0.2291,
+   "liquor_type": 0.0733,
+   "ix_umami_x_tannin": 0.0239,
+   "ix_weight_gap": 0.0195,
+   "aromatic": 0.0182,
+   "f_sour": 0.016,
+   "ix_fatty_x_acid": 0.0094,
+   "body": 0.0089,
+   "f_sweet": 0.0087,
+   "ix_sweet_gap": 0.0062,
+   "ix_spicy_x_tannin": 0.0032,
+   "ix_sour_x_acid": 0.0031,
+   "ix_fatty_x_carb": 0.0027,
+   "tannin": 0.0025,
+   "ix_salty_x_acid": 0.0025,
+   "ix_fatty_x_alc": 0.002,
+   "ix_spicy_x_sweet": 0.002,
+   "acidity": 0.0016,
+   "sweetness": 0.0009,
+   "f_salty": 0.0009,
+   "abv": 0.0008,
+   "ix_spicy_x_alc": 0.0008,
+   "f_umami": 0.0007,
+   "f_fatty": 0.0007,
+   "f_spicy": 0.0003,
+   "f_intensity": 0.0003,
+   "carbonation": 0.0001
+  },
+  "전통주": {
+   "f_spicy": 0.1681,
+   "f_main": 0.0501,
+   "f_sweet": 0.037,
+   "liquor_type": 0.0152,
+   "ix_spicy_x_alc": 0.0118,
+   "f_umami": 0.0089,
+   "f_sour": 0.0081,
+   "ix_fatty_x_carb": 0.0074,
+   "ix_fatty_x_alc": 0.0043,
+   "sweetness": 0.0027,
+   "abv": 0.0025,
+   "ix_weight_gap": 0.002,
+   "ix_salty_x_acid": 0.002,
+   "body": 0.0019,
+   "aromatic": 0.0016,
+   "ix_sweet_gap": 0.0016,
+   "ix_umami_x_tannin": 0.0008,
+   "tannin": 0.0007,
+   "f_salty": 0.0005,
+   "f_fatty": 0.0004,
+   "ix_spicy_x_tannin": 0.0001,
+   "f_intensity": -0.0001,
+   "ix_sour_x_acid": -0.0001,
+   "ix_fatty_x_acid": -0.0006,
+   "ix_spicy_x_sweet": -0.0008,
+   "acidity": -0.0009,
+   "carbonation": -0.001
+  }
+ },
+ "names_ko": {
+  "liquor_type": "주종",
+  "f_main": "메뉴 주재료",
+  "acidity": "산미",
+  "carbonation": "탄산",
+  "sweetness": "단맛",
+  "body": "바디",
+  "tannin": "타닌(쓴맛)",
+  "abv": "도수",
+  "aromatic": "향"
+ },
+ "note": "④ 발표용 비교 실험: 모델 3종 비교 + 변수 중요도 -> models/model_compare.json\n\n비교 (모두 술 단위 GroupKFold 5겹, 처음 보는 술로 채점, 출처(와인/전통주/맥주)별로 따로 학습):\n  1) 규칙 기준선: 학습 fold에서 '이 주종은 이 음식분류와 얼마나 자주 같이 적히나' 비율을 그대로 점수로\n  2) 로지스틱 회귀: 같은 변수 (빈칸 = 중앙값 + 빈칸 표시 변수, 범주 = 원-핫, 표준화)\n  3) HistGradientBoosting: 같은 변수 (빈칸·범주 그대로)\n  공정하게 하려고 세 모델 모두 '주종x음식 빈도 특징(te_type_food)'은 빼고 비교 (본 모델 점수와 조금 다름).\n  와인은 행이 252만이라 술 2만 종(약 50만 행)만 무작위로 뽑아 비교.\n변수 중요도: HistGradientBoosting 한 fold의 처음 보는 술에서 변수 하나씩 섞었을 때 AUC가 얼마나 떨어지나 (permutation)\n"
+}
