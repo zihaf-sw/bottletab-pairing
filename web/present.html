@@ -362,6 +362,42 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
  </div>
 </section>
 
+<section class="slide light" data-p="ml" data-t="ML 2 탐색 그래프: 빈칸·분포">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">2 · 데이터 탐색 — 그래프로 본 빈칸</div>
+   <h2>어디가 비었나: 출처 × 맛 변수 빈칸 지도</h2>
+   <div class="fig" id="chMiss" style="min-height:250px"><svg></svg></div>
+   <p class="mut">칸 색이 진할수록 빈칸이 많아요 · 술 한 병 기준 (와인 100,646 / 전통주 1,136 / 맥주 194)</p>
+   <p style="font-size:15.5px"><b>알게 된 점</b>: 와인은 빈칸 0, 전통주는 타닌 93%·탄산 76%, 맥주는 산미 97%가 비어 있어요. 출처마다 <b>비는 곳이 달라서</b> 한 번에 채울 수 없어요</p>
+  </div>
+  <div class="reveal">
+   <h3>단맛 점수 분포 (1~5)</h3>
+   <div class="fig" id="chSweet" style="min-height:270px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#7a2e3a"></i>와인</span><span><i style="background:#c9a45c"></i>전통주</span><span><i style="background:#3f7d5f"></i>맥주</span></div>
+   <p style="font-size:15.5px;margin-top:8px"><b>알게 된 점</b>: 와인은 90%가 1(드라이)에, 전통주는 3~4에, 맥주는 3에 몰려 있어요. 점수 매기는 기준부터 출처마다 달라서 <span class="arrowto">→ 출처별로 따로 학습</span></p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 2 탐색 그래프: 정답과의 관계">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">2 · 데이터 탐색 — 그래프로 본 관계</div>
+   <h2>와인: 타닌이 오를수록 고기는 ↑, 생선은 ↓</h2>
+   <div class="fig" id="chTannin" style="min-height:300px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#b23b3b"></i>소고기</span><span><i style="background:#c9a45c"></i>닭·가금류</span><span><i style="background:#3f7d5f"></i>담백한 생선</span><span><i style="background:#4a6fa5"></i>조개·갑각류</span></div>
+   <p style="font-size:15.5px;margin-top:8px"><b>알게 된 점</b>: 소고기는 2% → 100%, 담백한 생선은 25% → 0%. 선이 <b>서로 엇갈려요</b> — 직선 하나로는 못 그리는 관계예요</p>
+  </div>
+  <div class="reveal">
+   <h3>전통주: 음식이 매울수록 "어울린다"가 늘어요</h3>
+   <div class="fig" id="chSpicy" style="min-height:280px"><svg></svg></div>
+   <p class="mut">음식을 매운 정도로 5등분, 칸마다 정답 비율</p>
+   <p style="font-size:15.5px"><b>알게 된 점</b>: 덜 매운 쪽 4% → 매운 쪽 13%, 약 3배. 나중에 변수 중요도에서도 <b>음식 매운맛</b>이 1등으로 나와요</p>
+  </div>
+ </div>
+</section>
+
 <section class="slide light" data-p="ml" data-t="ML 3 전처리">
  <div class="in">
   <div class="kick reveal">3 · 데이터 전처리 (피처 엔지니어링 포함)</div>
@@ -478,6 +514,23 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
  </div>
 </section>
 
+<section class="slide light" data-p="ml" data-t="ML 5 ROC 곡선">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">5 · 결과 해석 — AUC를 그림으로</div>
+   <h2>ROC 곡선: 왼쪽 위로 붙을수록 좋은 모델</h2>
+   <div class="x"><span class="ic">1</span><div>가로축: 안 어울리는 짝을 "어울린다"고 잘못 고른 비율. 세로축: 진짜 어울리는 짝을 찾아낸 비율</div></div>
+   <div class="x"><span class="ic">2</span><div><b>곡선 아래 넓이 = AUC</b>. 점선(찍기)은 0.5, 완벽하면 1</div></div>
+   <div class="x"><span class="ic">3</span><div><b>와인</b>은 거의 모서리에 붙어요. <b>전통주</b>는 가장 낮아요 — 출처끼리도 정답이 잘 안 겹쳐서예요</div></div>
+  </div>
+  <div class="reveal">
+   <div class="fig" id="chRoc" style="min-height:380px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#7a2e3a"></i>와인</span><span><i style="background:#c9a45c"></i>전통주</span><span><i style="background:#3f7d5f"></i>맥주</span><span><i style="background:#bbb"></i>찍기</span></div>
+   <p class="mut" style="margin-top:4px">최종 모델이 처음 보는 술에 낸 예측 (<code>models/oof.csv</code>, 술 단위 5겹)</p>
+  </div>
+ </div>
+</section>
+
 <section class="slide light" data-p="ml" data-t="ML 5 변수 중요도·인사이트">
  <div class="in split">
   <div class="reveal">
@@ -582,6 +635,44 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
     <div class="bar"><span>위험</span><div class="tr"><div class="fl red" data-w="11.4"></div></div><span class="v">17,567</span></div>
    </div>
    <p style="margin-top:10px;font-size:15px"><b>정상이 81%</b> — 전부 "정상"이라고 찍어도 정확도 81%. 그래서 정확도보다 <b>주의·위험을 얼마나 찾나</b>를 봐야 해요</p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 2 탐색 그래프: 품질·종류">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">2 · 데이터 탐색 — 정답(품질) 분포</div>
+   <h2>품질은 대부분 높고, 0 근처에 완전히 상한 병이 따로 몰려 있어요</h2>
+   <div class="fig" id="chQual" style="min-height:290px"><svg></svg></div>
+   <p class="mut">병 154,552개의 평가 시점 품질 · 점선 = 클래스 기준 (0.45 / 0.70)</p>
+   <p style="font-size:15.5px"><b>알게 된 점</b>: 가운데 <b>주의 구간(0.45~0.70)이 얇아요</b>. 병이 적고 양옆과 붙어 있어 가장 찾기 어려운 클래스예요 <span class="arrowto">→ 클래스 가중치로 드문 클래스에 무게</span></p>
+  </div>
+  <div class="reveal">
+   <h3>술 종류별 주의·위험 비율 (상위 10종)</h3>
+   <div class="fig" id="chCat" style="min-height:330px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#c9a45c"></i>주의</span><span><i style="background:#b23b3b"></i>위험</span></div>
+   <p style="font-size:15.5px;margin-top:8px"><b>알게 된 점</b>: 크림 리큐르(유제품)와 생막걸리·내추럴와인·생사케처럼 <b>살아 있는 술</b>이 잘 상해요. 그래서 술 종류를 모델 입력(임베딩)으로 넣었어요</p>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 2 탐색 그래프: 병 두 개의 일기">
+ <div class="in split">
+  <div class="reveal">
+   <div class="kick">2 · 데이터 탐색 — 병 하나의 기록</div>
+   <h2>같은 매장, 같은 생막걸리인데 결말이 달라요</h2>
+   <div class="fig" id="chEx" style="min-height:330px"><svg></svg></div>
+   <div class="legend"><span><i style="background:#3f7d5f"></i>정상 병: 그날 최고 온도</span><span><i style="background:#b23b3b"></i>위험 병: 그날 최고 온도</span></div>
+   <p class="mut" style="margin-top:4px">시뮬레이션 기록 · 매장 S001 · S001_00708 vs S001_00072</p>
+  </div>
+  <div class="reveal">
+   <div class="x"><span class="ic">1</span><div><b>정상 병</b>: 최고 온도가 7.6℃를 안 넘었어요 → 품질 0.95 → 0.87</div></div>
+   <div class="x"><span class="ic">2</span><div><b>위험 병</b>: <b>홀 상온 진열선반</b>에 있어서 매일 25~29.5℃였어요 → 품질 0.81 → <b>0.00</b></div></div>
+   <div class="x"><span class="ic">3</span><div>같은 술이어도 <b>어디에 얼마나 오래</b> 두었는지가 결말을 갈라요. 병마다 하루하루 기록이 쌓여 있어서 <span class="arrowto">→ 순서를 읽는 GRU</span></div></div>
+   <h3 style="margin-top:14px">병마다 기록 길이 (모델은 최근 120일만 읽음)</h3>
+   <div class="fig" id="chLen" style="min-height:170px"><svg></svg></div>
+   <p class="mut">가운데값 28일 · 길이가 제각각이라 빈 날은 채우고 표시(mask)해서 넣었어요</p>
   </div>
  </div>
 </section>
@@ -1143,6 +1234,56 @@ if (TXT) renderTxt(TXT);
 /* 용어 버튼 */
 const GL = { ml: [["이진 분류", "답이 둘 중 하나(어울림 1 / 아님 0)인 문제", "술×음식 짝마다 \"어울린다고 적혔나\"만 알 수 있어서. 확률로 줄 세우면 추천 순위가 돼요"], ["라벨 (정답)", "모델이 맞혀야 하는 값", "사람이 실제로 적은 \"어울리는 음식\"을 써야 규칙을 되찾는 게 아닌 진짜 학습이 돼요"], ["결측치 (빈칸)", "값이 비어 있는 칸", "전통주 맛은 31~93%가 빈칸. 평균으로 채우면 없는 맛을 지어내서 그대로 뒀어요"], ["피처 엔지니어링", "모델이 쓰기 좋게 변수를 새로 만드는 일", "탐색에서 \"술 맛 × 음식\" 조합이 중요해서 교차 변수 11개(감칠맛×타닌 등)를 만들었어요"], ["타깃 인코딩", "범주마다 \"정답이 몇 %였나\"를 숫자로 바꾼 변수 (주종×음식 빈도)", "주종마다 잘 맞는 음식이 달라서. 자기 정답을 훔쳐보지 않게 안쪽 교차검증으로 계산했어요"], ["원-핫 인코딩", "범주를 0/1 칸 여러 개로 펼치기 (레드와인 → [1,0,0…])", "로지스틱 회귀는 글자를 못 읽어서. 나무 모델은 범주를 직접 나눠서 안 썼어요"], ["표준화 (스케일링)", "변수마다 평균 0, 크기 1로 맞추기", "로지스틱 회귀는 숫자 크기에 휘둘려서. 나무는 순서로만 나눠서 필요 없어요"], ["결정나무", "\"타닌 3 초과? → 고기?\" 스무고개로 답을 내는 모델", "조합 효과를 질문 순서로 자연스럽게 잡아요"], ["부스팅 (HistGradientBoosting)", "앞 나무들이 틀린 문제를 다음 나무가 고치기를 반복 (400그루)", "조합을 찾고, 빈칸을 그대로 다루고, 255만 행도 빠르게 — 비교에서 1등"], ["로지스틱 회귀", "변수에 가중치를 곱해 더한 뒤 확률로 바꾸는 직선 모델", "가장 기본 모델이라 비교 기준. 조합을 못 잡아 규칙보다도 낮았어요"], ["GroupKFold (교차검증)", "데이터를 5묶음으로 나눠 돌아가며 채점, 같은 술은 한 묶음에만", "같은 술이 학습·채점에 같이 있으면 답을 외워 점수가 부풀어서"], ["하이퍼파라미터", "사람이 정하는 모델 설정 (나무 깊이, 학습률 등)", "11가지씩 비교했지만 효과가 작았어요 → 데이터·라벨이 더 중요"], ["AUC", "어울리는 짝에 아닌 짝보다 높은 점수를 줄 확률 (0.5 찍기, 1 완벽)", "안 적힌 짝은 오답이 아니라 \"모름\"이라 정확도 대신 순서를 봐요"], ["Hit@3", "Top 3 안에 정답이 하나라도 있는 비율", "손님은 Top 3만 봐요 — 이 문제에서 가장 중요한 지표"], ["Permutation importance", "변수 하나를 무작위로 섞었을 때 점수가 얼마나 떨어지나", "모델 종류와 상관없이 \"무엇을 보고 판단했나\"를 알 수 있어서"], ["카파 (κ)", "두 출처가 우연 이상으로 얼마나 일치하나 (0 우연, 1 완전 일치)", "전통주 출처끼리 0.2 — 정답 자체가 흔들려 성능에 천장이 있다는 근거"]], dl: [["시계열", "시간 순서대로 쌓인 기록 (병의 하루하루)", "\"언제 얼마나 따뜻했나\"가 쌓여 상하니까 순서가 중요해요"], ["GRU", "하루씩 읽으며 메모를 고쳐 쓰는 순환 신경망", "순서를 읽는 신경망 중 가볍고 안정적 (LSTM보다 빠름)"], ["게이트", "메모를 얼마나 지우고, 오늘 일을 얼마나 적을지 정하는 문", "3주 전 고장은 오래 기억하고 평범한 날은 흘려보내려고"], ["어텐션", "어느 날이 중요했는지 점수를 매기는 장치", "직원 화면에 \"○일 전 기록을 가장 중요하게 봄\"으로 이유를 보여 주려고"], ["임베딩", "범주(냉장고 종류, 술 종류)를 숫자 벡터로 배우기", "비슷한 범주끼리 비슷한 숫자를 갖게 해서 적은 데이터로도 일반화"], ["패딩", "짧은 기록 뒤를 빈칸으로 채워 길이 맞추기", "신경망은 같은 길이를 묶어 계산해서. 실제 길이는 따로 넘겨요"], ["에폭 (회차)", "학습 데이터를 한 바퀴 다 보는 것", "곡선을 보고 더 돌려도 안 오르는 지점(11회차)을 찾으려고"], ["학습률", "한 번에 얼마나 크게 고칠지", "너무 크면 튀고 작으면 느려요. 0.002 vs 0.005를 비교했어요"], ["손실 (loss)", "모델이 얼마나 틀렸는지를 나타낸 숫자, 줄이는 게 학습", "학습이 되고 있는지 확인하는 가장 기본 신호"], ["클래스 가중치", "드문 상태(주의·위험)를 틀리면 벌점을 더 크게", "정상이 81%라 그냥 두면 \"다 정상\"으로 기울어서"], ["과적합", "학습 데이터만 외워서 새 데이터에서 못하는 것", "검증 점수가 떨어지기 시작하는지 보고, 가장 좋은 회차를 저장"], ["학습 / 검증 / 테스트", "배우기 / 설정 고르기 / 마지막 채점용으로 나눈 데이터", "매장 단위로 나눠 \"처음 보는 매장\"에서도 되는지 보려고"], ["Recall (재현율)", "실제 그 상태인 것 중 맞게 찾은 비율", "위험 병을 놓치면 상한 술이 나가서 위험 recall이 1순위"], ["macro-F1", "세 상태를 똑같이 중요하게 본 평균 점수", "정상이 81%라 정확도만 보면 착시가 생겨서"], ["혼동행렬", "실제 × 예측 칸에 개수를 센 표", "어떤 상태끼리 헷갈리는지(정상↔주의) 한눈에 보려고"], ["MAE", "예측 품질 점수와 실제의 평균 차이", "상태 3단계뿐 아니라 품질 점수도 같이 보여 주려고"], ["사전학습", "큰 데이터로 미리 배워 둔 모델 (한국어 글 / 사진)", "우리 글은 487개뿐이라 처음부터는 한국어조차 못 배워서"], ["파인튜닝", "사전학습 모델 전체를 우리 문제에 맞게 조금씩 더 학습", "문맥 속 \"달콤한 맛이 스쳐…\"를 맛 점수로 연결하려고"], ["토큰", "언어모델이 글을 자르는 단위 (단어 조각)", "모델이 한 번에 읽는 길이를 256토큰으로 정했어요"], ["TF-IDF", "글자 조각이 얼마나 자주, 얼마나 특별하게 나오는지 센 숫자", "딥러닝 없이도 되는지 보는 비교 기준"], ["문장 벡터 (모델 고정)", "사전학습 모델을 고치지 않고 글을 숫자로만 바꿔 쓰기", "파인튜닝이 정말 필요했는지 확인하는 비교"], ["YOLO", "사진 한 번만 보고 물체 위치를 찾는 모델", "냉장고 사진에서 병을 찾는 참고 데모 (COCO 사전학습)"]] };
 const gl = document.getElementById("gl"), glList = document.getElementById("glList"), glQ = document.getElementById("glQ");
+
+/* 분석 과정 그래프 (make_charts.py가 실제 데이터에서 계산해 넣음) */
+const CH = {"ml_missing": {"rows": ["와인", "전통주", "맥주"], "cols": ["단맛", "산미", "바디", "탄산", "타닌", "향", "도수"], "z": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.3081, 0.4683, 0.4727, 0.7623, 0.9313, 0.6602, 0.0009], [0.2113, 0.9742, 0.0722, 0.4021, 0.0206, 0.0876, 0.4742]], "n": [100646, 1136, 194]}, "ml_dist": {"cats": ["1", "2", "3", "4", "5"], "sweetness": {"와인": [0.9057, 0.0489, 0.0014, 0.009, 0.035], "전통주": [0.0242, 0.131, 0.416, 0.4122, 0.0165], "맥주": [0.098, 0.1961, 0.451, 0.1438, 0.1111]}, "body": {"와인": [0.0145, 0.0997, 0.3418, 0.436, 0.1081], "전통주": [0.0134, 0.2938, 0.3189, 0.3589, 0.015], "맥주": [0.0944, 0.1111, 0.6056, 0.1556, 0.0333]}}, "ml_tannin": {"cats": ["~1.5", "1.5~2", "2~2.5", "2.5~3", "3~3.5", "3.5~4", "4~"], "lines": {"소고기": [0.0226, 0.5951, 0.7895, 0.9056, 0.8984, 0.9966, 0.9982], "닭·가금류": [0.4092, 0.2965, 0.7499, 0.4624, 0.4478, 0.851, 0.7853], "담백한 생선": [0.2458, 0.0654, 0.0151, 0.0039, 0.0039, 0.0008, 0.0002], "조개·갑각류": [0.6143, 0.1656, 0.0764, 0.0809, 0.0021, 0.0016, 0.0003]}, "n": [38719, 489, 14668, 519, 16078, 3799, 26374]}, "ml_spicy": {"cats": ["가장 안 매움", "2", "3", "4", "가장 매움"], "v": [0.0407, 0.0333, 0.1216, 0.1358, 0.1306], "edges": [0.0, 0.0, 0.1457, 0.4069, 0.8513]}, "ml_pos": {"cats": ["와인", "전통주", "맥주"], "v": [0.1681, 0.0924, 0.3446]}, "ml_roc": {"fpr": [0.0, 0.025, 0.05, 0.075, 0.1, 0.125, 0.15, 0.175, 0.2, 0.225, 0.25, 0.275, 0.3, 0.325, 0.35, 0.375, 0.4, 0.425, 0.45, 0.475, 0.5, 0.525, 0.55, 0.575, 0.6, 0.625, 0.65, 0.675, 0.7, 0.725, 0.75, 0.775, 0.8, 0.825, 0.85, 0.875, 0.9, 0.925, 0.95, 0.975, 1.0], "curves": {"와인": {"auc": 0.9643, "tpr": [0.0038, 0.6823, 0.7926, 0.854, 0.8919, 0.9185, 0.9376, 0.9533, 0.964, 0.972, 0.9783, 0.9833, 0.9869, 0.9894, 0.9914, 0.9929, 0.9942, 0.9951, 0.996, 0.9967, 0.9973, 0.9978, 0.9983, 0.9986, 0.9989, 0.9992, 0.9993, 0.9995, 0.9996, 0.9997, 0.9998, 0.9998, 0.9999, 0.9999, 0.9999, 0.9999, 1.0, 1.0, 1.0, 1.0, 1.0], "n": 2516150}, "전통주": {"auc": 0.7914, "tpr": [0.0, 0.1186, 0.2085, 0.3017, 0.3797, 0.446, 0.5152, 0.572, 0.6196, 0.6577, 0.6905, 0.7198, 0.7477, 0.7657, 0.7869, 0.8112, 0.8306, 0.8497, 0.8656, 0.8783, 0.891, 0.9055, 0.9195, 0.9319, 0.9421, 0.951, 0.9591, 0.9651, 0.9757, 0.9795, 0.9845, 0.988, 0.9905, 0.9965, 0.9972, 0.9975, 0.9975, 0.9989, 0.9993, 0.9996, 1.0], "n": 30672}, "맥주": {"auc": 0.8583, "tpr": [0.2332, 0.456, 0.5104, 0.5544, 0.601, 0.6503, 0.6736, 0.6995, 0.7332, 0.7539, 0.7798, 0.7927, 0.8187, 0.8316, 0.8627, 0.8782, 0.8912, 0.899, 0.9041, 0.9223, 0.9326, 0.9326, 0.9404, 0.9404, 0.9482, 0.9534, 0.9534, 0.9585, 0.9715, 0.9767, 0.9767, 0.9819, 0.9896, 0.9922, 0.9974, 0.9974, 0.9974, 0.9974, 0.9974, 0.9974, 1.0], "n": 1120}}}, "dl_len": {"cats": ["1주 이하", "1~2주", "2~4주", "1~2달", "2~3달", "3~4달", "120일(최대)"], "v": [16260, 21372, 40379, 36332, 12898, 10643, 16668], "capped": 0.1078, "median": 28}, "dl_quality": {"edges": [0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0], "v": [11489, 461, 550, 615, 640, 739, 878, 988, 1207, 1427, 1800, 2189, 2820, 3510, 4805, 6844, 10597, 17052, 38486, 47455], "th": [0.45, 0.7]}, "dl_cat": {"cats": ["크림 리큐르", "생막걸리", "프리미엄 생막걸리", "내추럴와인", "생사케", "로제와인", "화이트와인", "스파클링·샴페인", "수제맥주", "사케"], "caution": [0.1159, 0.1951, 0.1434, 0.1164, 0.1756, 0.0721, 0.0607, 0.0694, 0.1092, 0.0436], "danger": [0.3956, 0.2609, 0.2952, 0.2965, 0.2334, 0.1188, 0.1263, 0.1092, 0.0635, 0.1221], "n": [958, 29019, 9300, 3342, 1384, 2054, 6935, 3673, 13537, 3694]}, "dl_example": {"cat": "생막걸리", "store": "S001", "bottles": {"정상": {"id": "S001_00708", "temp": [2.3685, 2.7951, 3.0517, 3.141, 2.5236, 2.8814, 3.0089, 3.0193, 2.8775, 3.3524, 2.8091, 2.9317, 2.8972, 2.4843, 2.9965, 3.4182, 3.2862, 3.2092, 3.3565, 2.9829, 2.5118, 3.5836, 2.6864, 2.1569, 2.2123, 3.0724, 3.3073], "tmax": [4.5508, 6.5346, 6.3661, 6.4227, 5.0126, 5.8078, 5.7039, 5.1638, 6.6337, 6.0915, 5.8219, 5.9535, 5.3447, 5.6491, 5.1678, 7.6027, 6.8519, 6.2189, 6.6944, 5.9333, 4.7905, 7.5455, 7.3531, 4.9868, 5.1091, 5.5777, 5.1465], "quality": [0.9496, 0.9458, 0.9424, 0.9392, 0.9363, 0.9331, 0.93, 0.9269, 0.9234, 0.9201, 0.917, 0.9139, 0.9108, 0.9078, 0.9047, 0.8996, 0.8963, 0.8931, 0.8898, 0.8867, 0.8837, 0.8801, 0.877, 0.8741, 0.8712, 0.8681, 0.8678], "q_end": 0.8678}, "위험": {"id": "S001_00072", "temp": [25.3354, 26.1785, 26.1617, 25.4284, 23.7561, 24.126, 24.6335, 23.7278, 23.3996, 23.5762, 23.7715, 24.0108, 24.1919, 25.0372, 24.9024, 24.7582, 24.576, 25.0419, 25.1319, 24.9304, 25.3814], "tmax": [28.4523, 29.4692, 28.8985, 27.3483, 25.3408, 26.1568, 27.5284, 25.7228, 25.5701, 26.1537, 25.317, 25.974, 26.4427, 27.3059, 27.114, 26.6438, 26.6087, 26.6408, 27.0989, 26.6297, 27.7792], "quality": [0.8146, 0.4363, 0.059, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q_end": 0.0}}}, "tx_len": {"cats": ["~100", "100~200", "200~400", "400~600", "600~800", "800~1천", "1천~1.5천", "1.5천~"], "v": [182, 27, 0, 64, 187, 27, 0, 0], "median": 567}};
+const SRC_C = {"와인": "#7a2e3a", "전통주": "#c9a45c", "맥주": "#3f7d5f"};
+function chart(id, fn) { const svg = document.querySelector(`#${id} svg`); if (!svg) return; const draw = () => { const W = svg.clientWidth, H = svg.clientHeight; if (W) svg.innerHTML = fn(W, H); }; new ResizeObserver(draw).observe(svg); }
+const tx = (x, y, t, o = "") => `<text x="${x}" y="${y}" font-size="12" fill="#6b726d" ${o}>${t}</text>`;
+function axesY(L, R, T, H, B, W, max, fmt) { let g = ""; for (let i = 0; i <= 4; i++) { const v = max * i / 4, y = T + (H - T - B) * (1 - i / 4); g += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="#e3e9e5"/>` + tx(L - 6, y + 4, fmt(v), 'text-anchor="end"'); } return g; }
+const P = v => Math.round(v * 100) + "%";
+chart("chMiss", (W, H) => { const d = CH.ml_missing, L = 60, T = 26, cw = (W - L) / d.cols.length, ch = (H - T - 8) / d.rows.length; let g = "";
+  d.cols.forEach((c, j) => g += tx(L + cw * j + cw / 2, 16, c, 'text-anchor="middle" font-weight="700"'));
+  d.rows.forEach((r, i) => { g += tx(L - 8, T + ch * i + ch / 2 + 4, r, 'text-anchor="end" font-weight="700" fill="#1d2420"');
+    d.z[i].forEach((v, j) => { const a = 0.06 + 0.94 * v; g += `<rect x="${L + cw * j + 2}" y="${T + ch * i + 2}" width="${cw - 4}" height="${ch - 4}" rx="6" fill="#b23b3b" fill-opacity="${a}"/>` + `<text x="${L + cw * j + cw / 2}" y="${T + ch * i + ch / 2 + 5}" text-anchor="middle" font-size="13" font-weight="700" fill="${v > .5 ? "#fff" : "#1d2420"}">${P(v)}</text>`; }); });
+  return g; });
+chart("chSweet", (W, H) => { const d = CH.ml_dist, L = 40, R = 8, T = 10, B = 26, srcs = ["와인", "전통주", "맥주"], mx = Math.max(...srcs.flatMap(s => d.sweetness[s])) * 1.1; let g = axesY(L, R, T, H, B, W, mx, P);
+  const gw = (W - L - R) / 5, bw = gw * 0.26;
+  d.cats.forEach((c, i) => { g += tx(L + gw * i + gw / 2, H - 8, c, 'text-anchor="middle"'); srcs.forEach((s, k) => { const v = d.sweetness[s][i], h = (H - T - B) * v / mx; g += `<rect x="${L + gw * i + gw * 0.11 + bw * k}" y="${H - B - h}" width="${bw - 2}" height="${h}" rx="3" fill="${SRC_C[s]}"/>`; }); });
+  return g; });
+chart("chTannin", (W, H) => { const d = CH.ml_tannin, L = 40, R = 10, T = 10, B = 40, n = d.cats.length, C = {"소고기": "#b23b3b", "닭·가금류": "#c9a45c", "담백한 생선": "#3f7d5f", "조개·갑각류": "#4a6fa5"}; let g = axesY(L, R, T, H, B, W, 1, P);
+  const x = i => L + (W - L - R) * (i + .5) / n, y = v => T + (H - T - B) * (1 - v);
+  d.cats.forEach((c, i) => g += tx(x(i), H - 22, c, 'text-anchor="middle"')); g += tx((L + W) / 2, H - 4, "와인 타닌 (떫은맛) →", 'text-anchor="middle"');
+  Object.entries(d.lines).forEach(([k, v]) => { const pts = v.map((u, i) => u == null ? null : [x(i), y(u)]).filter(Boolean); g += `<polyline points="${pts.map(p => p.join(",")).join(" ")}" fill="none" stroke="${C[k]}" stroke-width="3"/>` + pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="#fff" stroke="${C[k]}" stroke-width="2"/>`).join(""); });
+  return g; });
+chart("chSpicy", (W, H) => { const d = CH.ml_spicy, L = 40, R = 8, T = 22, B = 26, mx = Math.max(...d.v) * 1.2; let g = axesY(L, R, T, H, B, W, mx, P); const gw = (W - L - R) / d.v.length;
+  d.v.forEach((v, i) => { const h = (H - T - B) * v / mx, x = L + gw * i + gw * .18; g += `<rect x="${x}" y="${H - B - h}" width="${gw * .64}" height="${h}" rx="4" fill="${i >= 2 ? "#b23b3b" : "#d9a7a1"}"/>` + `<text x="${x + gw * .32}" y="${H - B - h - 6}" text-anchor="middle" font-size="13" font-weight="800" fill="#1d2420">${(v * 100).toFixed(1)}%</text>` + tx(x + gw * .32, H - 8, d.cats[i], 'text-anchor="middle"'); });
+  return g; });
+chart("chRoc", (W, H) => { const d = CH.ml_roc, L = 44, R = 12, T = 10, B = 38, x = v => L + (W - L - R) * v, y = v => T + (H - T - B) * (1 - v); let g = "";
+  for (let i = 0; i <= 4; i++) { const v = i / 4; g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#e3e9e5"/>` + tx(L - 6, y(v) + 4, v.toFixed(2), 'text-anchor="end"') + tx(x(v), H - 20, v.toFixed(2), 'text-anchor="middle"'); }
+  g += `<line x1="${x(0)}" y1="${y(0)}" x2="${x(1)}" y2="${y(1)}" stroke="#bbb" stroke-dasharray="5 5" stroke-width="2"/>` + tx((L + W) / 2, H - 2, "잘못 고른 비율 →", 'text-anchor="middle"');
+  Object.entries(d.curves).forEach(([k, c]) => { g += `<polyline points="${d.fpr.map((f, i) => `${x(f)},${y(c.tpr[i])}`).join(" ")}" fill="none" stroke="${SRC_C[k]}" stroke-width="3"/>`; });
+  return g; });
+chart("chQual", (W, H) => { const d = CH.dl_quality, L = 52, R = 8, T = 10, B = 34, n = d.v.length, mx = Math.max(...d.v) * 1.1; let g = axesY(L, R, T, H, B, W, mx, v => v >= 1000 ? Math.round(v / 1000) + "천" : Math.round(v));
+  const bw = (W - L - R) / n, x = q => L + (W - L - R) * q;
+  d.v.forEach((v, i) => { const h = (H - T - B) * v / mx, q = d.edges[i]; g += `<rect x="${L + bw * i + 1}" y="${H - B - h}" width="${bw - 2}" height="${h}" fill="${q < .45 ? "#b23b3b" : q < .7 ? "#c9a45c" : "#3f7d5f"}"/>`; });
+  [0, .25, .5, .75, 1].forEach(q => g += tx(x(q), H - 16, q.toFixed(2), 'text-anchor="middle"'));
+  d.th.forEach(q => g += `<line x1="${x(q)}" x2="${x(q)}" y1="${T}" y2="${H - B}" stroke="#1d2420" stroke-dasharray="4 4"/>`);
+  g += tx(x(.2), T + 14, "위험", 'text-anchor="middle" font-weight="800" fill="#b23b3b"') + tx(x(.575), T + 14, "주의", 'text-anchor="middle" font-weight="800" fill="#a8843c"') + tx(x(.85), T + 14, "정상", 'text-anchor="middle" font-weight="800" fill="#3f7d5f"') + tx((L + W) / 2, H - 1, "품질 점수 →", 'text-anchor="middle"');
+  return g; });
+chart("chCat", (W, H) => { const d = CH.dl_cat, L = 112, R = 46, T = 4, n = d.cats.length, rh = (H - T) / n, mx = Math.max(...d.cats.map((_, i) => d.caution[i] + d.danger[i])) * 1.05, sx = v => (W - L - R) * v / mx; let g = "";
+  d.cats.forEach((c, i) => { const y = T + rh * i, a = sx(d.caution[i]), b = sx(d.danger[i]); g += tx(L - 8, y + rh / 2 + 4, c, 'text-anchor="end" fill="#1d2420"') + `<rect x="${L}" y="${y + rh * .18}" width="${b}" height="${rh * .64}" rx="3" fill="#b23b3b"/><rect x="${L + b}" y="${y + rh * .18}" width="${a}" height="${rh * .64}" rx="3" fill="#c9a45c"/>` + tx(L + a + b + 6, y + rh / 2 + 4, P(d.caution[i] + d.danger[i]), 'font-weight="700" fill="#1d2420"'); });
+  return g; });
+chart("chEx", (W, H) => { const d = CH.dl_example.bottles, L = 40, R = 12, T = 10, B = 30, n = Math.max(d["정상"].tmax.length, d["위험"].tmax.length), mx = 32, x = i => L + (W - L - R) * i / (n - 1), y = v => T + (H - T - B) * (1 - v / mx); let g = "";
+  for (let v = 0; v <= 30; v += 10) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#e3e9e5"/>` + tx(L - 6, y(v) + 4, v + "℃", 'text-anchor="end"');
+  g += `<line x1="${L}" x2="${W - R}" y1="${y(8)}" y2="${y(8)}" stroke="#4a6fa5" stroke-dasharray="4 4"/>` + tx(W - R, y(8) - 5, "냉장 기준 8℃", 'text-anchor="end" fill="#4a6fa5"');
+  [["정상", "#3f7d5f"], ["위험", "#b23b3b"]].forEach(([k, c]) => g += `<polyline points="${d[k].tmax.map((v, i) => `${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="${c}" stroke-width="3"/>`);
+  for (let i = 0; i < n; i += 5) g += tx(x(i), H - 12, (i + 1) + "일", 'text-anchor="middle"');
+  return g; });
+chart("chLen", (W, H) => { const d = CH.dl_len, L = 8, R = 8, T = 18, B = 22, n = d.v.length, mx = Math.max(...d.v) * 1.05, gw = (W - L - R) / n; let g = "";
+  d.v.forEach((v, i) => { const h = (H - T - B) * v / mx, x = L + gw * i + gw * .12; g += `<rect x="${x}" y="${H - B - h}" width="${gw * .76}" height="${h}" rx="3" fill="#3f7d5f"/>` + tx(x + gw * .38, H - B - h - 4, (v / 1000).toFixed(0) + "천", 'text-anchor="middle" font-size="11"') + tx(x + gw * .38, H - 6, d.cats[i], 'text-anchor="middle" font-size="11"'); });
+  return g; });
+
 function glRender() {
   const part = location.hash === "#dl" ? ["dl"] : location.hash === "#ml" ? ["ml"] : ["ml", "dl"];
   const q = glQ.value.trim().toLowerCase();
