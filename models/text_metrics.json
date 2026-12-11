@@ -148,5 +148,169 @@
     60
    ]
   ]
+ },
+ "partial_round2": {
+  "name": "RoBERTa 파인튜닝 2차 (15회, 학습률 5e-5)",
+  "finished_folds": [
+   1,
+   2
+  ],
+  "curves": {
+   "1": [
+    {
+     "epoch": 1,
+     "train_loss": 3.4002,
+     "val_f1": 0.2366
+    },
+    {
+     "epoch": 2,
+     "train_loss": 3.3248,
+     "val_f1": 0.2472
+    },
+    {
+     "epoch": 3,
+     "train_loss": 3.1582,
+     "val_f1": 0.3487
+    },
+    {
+     "epoch": 4,
+     "train_loss": 2.8316,
+     "val_f1": 0.3945
+    },
+    {
+     "epoch": 5,
+     "train_loss": 2.2367,
+     "val_f1": 0.4879
+    },
+    {
+     "epoch": 6,
+     "train_loss": 1.5835,
+     "val_f1": 0.4849
+    },
+    {
+     "epoch": 7,
+     "train_loss": 1.028,
+     "val_f1": 0.5039
+    },
+    {
+     "epoch": 8,
+     "train_loss": 0.6118,
+     "val_f1": 0.4433
+    },
+    {
+     "epoch": 9,
+     "train_loss": 0.373,
+     "val_f1": 0.5173
+    },
+    {
+     "epoch": 10,
+     "train_loss": 0.2437,
+     "val_f1": 0.4142
+    },
+    {
+     "epoch": 11,
+     "train_loss": 0.159,
+     "val_f1": 0.5309
+    },
+    {
+     "epoch": 12,
+     "train_loss": 0.1307,
+     "val_f1": 0.5125
+    },
+    {
+     "epoch": 13,
+     "train_loss": 0.0923,
+     "val_f1": 0.472
+    },
+    {
+     "epoch": 14,
+     "train_loss": 0.081,
+     "val_f1": 0.4845
+    },
+    {
+     "epoch": 15,
+     "train_loss": 0.063,
+     "val_f1": 0.4752
+    }
+   ],
+   "2": [
+    {
+     "epoch": 1,
+     "train_loss": 3.367,
+     "val_f1": 0.1798
+    },
+    {
+     "epoch": 2,
+     "train_loss": 3.2966,
+     "val_f1": 0.4064
+    },
+    {
+     "epoch": 3,
+     "train_loss": 3.0376,
+     "val_f1": 0.3907
+    },
+    {
+     "epoch": 4,
+     "train_loss": 2.6303,
+     "val_f1": 0.3444
+    },
+    {
+     "epoch": 5,
+     "train_loss": 1.9123,
+     "val_f1": 0.4657
+    },
+    {
+     "epoch": 6,
+     "train_loss": 1.3505,
+     "val_f1": 0.4481
+    },
+    {
+     "epoch": 7,
+     "train_loss": 0.8769,
+     "val_f1": 0.4818
+    },
+    {
+     "epoch": 8,
+     "train_loss": 0.5268,
+     "val_f1": 0.4354
+    },
+    {
+     "epoch": 9,
+     "train_loss": 0.3936,
+     "val_f1": 0.4469
+    },
+    {
+     "epoch": 10,
+     "train_loss": 0.2424,
+     "val_f1": 0.4375
+    },
+    {
+     "epoch": 11,
+     "train_loss": 0.1668,
+     "val_f1": 0.4543
+    },
+    {
+     "epoch": 12,
+     "train_loss": 0.1325,
+     "val_f1": 0.4597
+    },
+    {
+     "epoch": 13,
+     "train_loss": 0.1101,
+     "val_f1": 0.4374
+    },
+    {
+     "epoch": 14,
+     "train_loss": 0.0934,
+     "val_f1": 0.4424
+    },
+    {
+     "epoch": 15,
+     "train_loss": 0.0816,
+     "val_f1": 0.4536
+    }
+   ]
+  },
+  "note": "시간 문제로 2묶음까지만 학습하고 멈춤 (5겹 채점 없음)"
  }
 }

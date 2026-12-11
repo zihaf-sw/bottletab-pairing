@@ -25,6 +25,23 @@ for k, v in R.get("confusion", {}).items():
     else:
         conf[k] = v
 
+# 2차(15회, 학습률 5e-5)는 2묶음까지만 돌리고 멈춤 → 로그에서 학습 곡선만 읽어 옴
+import re as _re
+P2 = {}
+lp = HERE / "dl_cache/text_log_long.txt"
+if lp.exists():
+    fold = 0
+    for line in lp.read_text().splitlines():
+        if "] fold " in line:
+            fold = int(_re.search(r"fold (\d+)", line).group(1)); P2[fold] = []
+        m = _re.search(r"epoch (\d+) loss ([\d.]+) val F1 ([\d.]+)", line)
+        if m and fold:
+            P2[fold].append(dict(epoch=int(m.group(1)), train_loss=float(m.group(2)), val_f1=float(m.group(3))))
+    P2 = {k: v for k, v in P2.items() if len(v) == 15}
+    R["partial_round2"] = dict(name="RoBERTa 파인튜닝 2차 (15회, 학습률 5e-5)", finished_folds=sorted(P2),
+                               curves={str(k): v for k, v in P2.items()}, note="시간 문제로 2묶음까지만 학습하고 멈춤 (5겹 채점 없음)")
+    (HERE / "models/text_metrics.json").write_text(json.dumps(R, ensure_ascii=False, indent=1))
+
 ft = [k for k in comp if "파인튜닝" in k]
 best = max(ft, key=lambda k: comp[k]["평균"])
 base_best = max((k for k in comp if "파인튜닝" not in k), key=lambda k: comp[k]["평균"])
@@ -40,6 +57,11 @@ if len(ft) > 1:
     a, b = ft[0], ft[-1]
     cmp_html += f" 1차 → 2차(회차·학습률 늘림): {comp[a]['평균']:.3f} → {comp[b]['평균']:.3f}."
 
+if P2:
+    c1 = P2[min(P2)]
+    bi = max(range(len(c1)), key=lambda i: c1[i]["val_f1"])
+    cmp_html += (f" <b>2차(15회, 학습률 5e-5)</b>는 학습 손실이 {c1[0]['train_loss']:.2f} → <b>{c1[-1]['train_loss']:.2f}</b>까지 떨어져 거의 0이 됐지만, "
+                 f"검증 F1은 {c1[bi]['epoch']}회차 {c1[bi]['val_f1']:.3f}에서 더 안 올랐어요 → <b>과적합</b>(글을 외움). 오래 걸려 2묶음까지만 돌리고 멈췄어요.")
 cm = conf.get(best) or next(iter(conf.values()))
 d = cm["단맛"]
 cm_html = (f"'낮음'을 '높음'으로 본 것 {d[0][2]}개, '높음'을 '낮음'으로 본 것 {d[2][0]}개 — 정반대로 틀리는 일이 꽤 있어요. "
@@ -56,14 +78,16 @@ cases = [
          quote="복숭아의 달콤함을 오롯이 담아냈어요~ …새콤달콤한…",
          why="<b>왜?</b> 글은 \"달콤함\"인데 판매처 점수는 '단맛 낮음' — 모델보다 <b>정답 자체가 글과 달라요</b>"),
 ]
-TXT = dict(data=R["data"], compare=comp, curve_fold1=curves.get(best) or next(iter(curves.values())),
+CURVE = P2[min(P2)] if P2 else (curves.get(best) or next(iter(curves.values())))
+TXT = dict(data=R["data"], compare=comp, curve_fold1=CURVE,
            confusion={"단맛": d}, cmp_html=cmp_html, cm_html=cm_html, cases=cases,
            title="맛 단어가 글에 있으면 맞히고, 부정문·흔들리는 정답에선 틀려요")
 
 p = HERE / "web/present.html"
 s = p.read_text()
 s = re.sub(r"const TXT = [^\n]*\n", "const TXT = " + json.dumps(TXT, ensure_ascii=False).replace("\\", "\\\\") + ";\n", s, count=1)
-s = s.replace("첫 번째 묶음(fold)의 실제 학습 기록", f"{best} · 첫 번째 묶음(fold)의 실제 학습 기록")
+s = re.sub(r'<p class="mut" style="margin-top:4px" id="txCurveNote">.*?</p>',
+           '<p class="mut" style="margin-top:4px" id="txCurveNote">' + ("2차 (15회, 학습률 5e-5) 첫 번째 묶음의 실제 학습 기록 — 손실은 0에 가까워지는데 검증 점수는 멈춤 = 과적합" if P2 else f"{best} · 첫 번째 묶음의 실제 학습 기록") + ' · <code>models/text_metrics.json</code></p>', s, count=1)
 p.write_text(s)
 
 md = ["| 방법 | 단맛 | 산미 | 바디 | 평균 |", "|---|---|---|---|---|"]
