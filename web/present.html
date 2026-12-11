@@ -96,6 +96,9 @@ th{font-size:13px;color:var(--mut);font-weight:700}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .win{font-weight:800;color:var(--g7)}
 .concept{border-radius:16px;width:100%;display:block;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.slide.cover-img{padding:clamp(16px,3vh,32px) max(4vw,20px) clamp(16px,3vh,32px) max(6vw,48px);align-items:center}
+.cover-img img{max-width:100%;max-height:calc(100vh - 110px);width:auto;height:auto;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.cover-img .mut{margin-top:10px}
 .x{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin-bottom:10px;font-size:15.5px}
 .x .ic{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;background:var(--gold);color:var(--g9)}
 .light .x .ic{background:var(--g7);color:#fff}
@@ -158,6 +161,11 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
 <main id="deck">
 
 <!-- ======================== 처음 화면 ======================== -->
+<section class="slide cover-img" data-p="home ml dl" data-t="처음 그린 가안">
+ <img src="../docs/bottletab_concept_draft.png" alt="BottleTAB 예상 가안: 술병 식별, 보관 이력, 품질 예측, 레시피 페어링 4단계와 화면 예시">
+ <p class="mut">BottleTAB — 처음 그린 가안</p>
+</section>
+
 <section class="slide" data-p="home" data-t="표지">
  <div class="in split">
   <div>
@@ -986,7 +994,7 @@ function route() {
   dots.innerHTML = slides.map((s, i) => `<button aria-label="${i + 1}. ${esc(s.dataset.t)}" title="${i + 1}. ${esc(s.dataset.t)}" data-i="${i}"></button>`).join("");
   document.getElementById("home").style.display = part === "home" ? "none" : "";
   deck.scrollTop = 0; cur = 0; mark(0);
-  if (part !== "home") setTimeout(() => go(1), 30);
+  // 맨 앞 = 처음 그린 가안 이미지부터 시작
 }
 function mark(i) {
   cur = i;
