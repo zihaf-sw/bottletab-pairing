@@ -327,7 +327,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
     <div class="bar"><span>탄산</span><div class="tr"><div class="fl red" data-w="76.2"></div></div><span class="v">76%</span></div>
     <div class="bar"><span>타닌</span><div class="tr"><div class="fl red" data-w="93.1"></div></div><span class="v">93%</span></div>
    </div>
-   <p class="mut" style="margin-top:6px">맥주는 산미 97%, 도수 42%가 빈칸 · 와인은 품종으로 계산해서 빈칸 없음</p>
+   <p class="mut" style="margin-top:6px">맥주는 산미 97%, 도수 47%가 빈칸 · 와인은 품종으로 계산해서 빈칸 없음</p>
    <p style="margin-top:12px;font-size:15.5px"><b>알게 된 점</b>: 빈칸이 "정보 없음"이지 "맛이 약함"이 아니에요. 평균으로 채우면 없는 맛을 지어내게 돼요 <span class="arrowto">→ 빈칸 그대로 다루는 모델</span></p>
    <p class="mut">가격 이상치: 묶음 상품은 병당 가격으로 바꾸고, 구성이 섞인 선물세트는 뺐어요</p>
   </div>
@@ -467,7 +467,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
    <div>
     <div class="fig" id="aucfig"><svg></svg></div>
     <div class="legend"><span><i style="background:#1f4d3a"></i>와인 메뉴 Hit@3</span><span><i style="background:#c9a45c"></i>맥주 AUC (beerdic)</span><span><i style="background:#7f9c8c"></i>전통주 AUC</span><span><i style="background:#b23b3b"></i>맥주 스타일 AUC</span></div>
-    <p class="mut" style="margin-top:6px">단계별로 저장해 둔 실제 기록 (<code>models/metrics_*.json</code>), 처음 보는 술로 채점</p>
+    <p class="mut" style="margin-top:6px">단계별로 저장해 둔 실제 기록 (<code>models/metrics_*.json</code>) · AUC는 처음 보는 술로 채점 · 와인 Hit@3는 매장 와인 22종, 메뉴 42개로 채점 (학습에도 있는 와인이라, 빼고 다시 학습해 확인: 42개 중 41~42개)</p>
    </div>
   </div>
  </div>
