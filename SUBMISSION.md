@@ -22,7 +22,7 @@ python3 -m http.server 8765 --directory web
 
 ## 크기 때문에 뺀 것 (코드로 다시 만들 수 있음)
 - `external/*/raw/`, `external/dailyshot/raw_reviews/` : 쇼핑몰·사이트 원본 페이지 저장본 (약 1.9GB)
-- `data_pairing/liquor_food_pairs_all.csv` (176MB) : `build_pairing_real.py` 로 재생성
+- `data_pairing/liquor_food_pairs_all.csv` (176MB) : `python3 build_traditional_pairing.py` 로 재생성
 - `models/oof.csv` (160MB) : `pairing_recommender.py` 학습 시 재생성
 - `external/xwines_full/XWines_Full_100K_wines.zip` : 같은 폴더 CSV와 중복
 - `data_v2/` : 딥러닝 과제(③ 품질 예측)용 시뮬레이션 데이터, 이번 과제와 무관

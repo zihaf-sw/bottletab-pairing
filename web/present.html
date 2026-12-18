@@ -146,6 +146,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 /* 큰 숫자는 카드 폭에 맞춰 줄임 (9자리 숫자도 안 잘리게) */
 .card .big{font-size:min(clamp(36px,5vw,60px),15.5cqw)}
 code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.codeslide{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:8px}
+.src{margin:0;background:var(--g9);color:#e8efe9;border-radius:14px;padding:16px 18px;overflow-x:auto;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,"Apple SD Gothic Neo",monospace}
+.src i{font-style:normal;color:#d9b873}
+.files{list-style:none;margin:0 0 8px;padding:0;font-size:14.5px}.files li{margin-bottom:5px}
+.light a:has(>code){color:var(--g7)}
+@media (max-width:900px){.codeslide{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){#deck{scroll-behavior:auto}.reveal,.bar .fl,.tree{transition:none}}
 @media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.split{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tl:before{display:none}}
 @media (max-width:600px){.slide{padding:26px 16px 72px 38px;justify-content:flex-start}.g2,.g4,.flow,.tl{grid-template-columns:minmax(0,1fr)}#dots{left:10px;gap:6px}#dots button{width:10px;height:10px}.bar{grid-template-columns:6.5em minmax(0,1fr) 3.8em;font-size:13.5px}.demo{height:68vh}.diary{grid-template-columns:repeat(20,minmax(0,1fr))}.cm{font-size:12.5px;grid-template-columns:4.2em repeat(3,minmax(0,1fr))}}
@@ -494,13 +500,53 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
   <div class="split reveal" style="align-items:start;margin-top:8px">
    <div>
     <table id="cmpTable"><tr><td class="mut">비교 실험 결과를 불러오는 중…</td></tr></table>
-    <p class="mut" style="margin-top:8px">AUC, 술 단위 5겹 교차검증 · 규칙은 주종×음식 비율만, 나머지 둘은 같은 변수 27개 사용 ("주종×음식 빈도" 변수는 제외) · 와인은 2만 종(약 50만 행) 표본 · <code>ml_compare.py</code></p>
+    <p class="mut" style="margin-top:8px">AUC, 술 단위 5겹 교차검증 · 규칙은 주종×음식 비율만, 나머지 둘은 같은 변수 27개 사용 ("주종×음식 빈도" 변수는 제외) · 와인은 2만 종(약 50만 행) 표본 · <a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/ml_compare.py" target="_blank" rel="noopener"><code>ml_compare.py</code></a></p>
    </div>
    <div>
     <div class="card"><h3>규칙 기준선</h3><p>"이 주종은 이 음식과 몇 % 적히나"를 그대로 점수로. 술 맛은 안 봐요</p></div>
     <div class="card" style="margin-top:10px"><h3>로지스틱 회귀</h3><p>변수마다 가중치를 곱해 더하는 직선 모델. 조합 효과는 교차 변수로만 봐요</p></div>
     <div class="card" style="margin-top:10px"><h3>HistGradientBoosting</h3><p>나무 최대 400그루. 조합을 알아서 찾아요</p></div>
     <p id="cmpNote" style="margin-top:12px;font-size:15.5px"></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 4 핵심 코드">
+ <div class="in">
+  <div class="kick reveal">4 · 모델링 — 핵심 코드</div>
+  <h2 class="reveal">세 모델을 같은 묶음으로 학습하고 채점하는 코드</h2>
+  <div class="codeslide reveal">
+   <pre class="src" tabindex="0" aria-label="핵심 코드">for tr, te in GroupKFold(5).split(idx, y[idx], g[idx]):   <i># g = 술 ID</i>
+    a, b = idx[tr], idx[te]      <i># a: 학습 4묶음, b: 처음 보는 술</i>
+
+    <i># ① 규칙: 주종×음식별 어울림 비율</i>
+    rate = (pd.DataFrame({"k": list(zip(lt[a], fk[a])), "y": y[a]})
+            .groupby("k").y.mean())
+    rule[te] = (pd.Series(list(zip(lt[b], fk[b])))
+                .map(rate).fillna(y[a].mean()))
+
+    <i># ② 로지스틱 회귀 (빈칸 채움·표준화·원-핫 포함)</i>
+    logit[te] = lr.fit(Xa, y[a]).predict_proba(Xb)[:, 1]
+
+    <i># ③ 부스팅 (빈칸·범주 그대로)</i>
+    m = HistGradientBoostingClassifier(
+        categorical_features="from_dtype", max_iter=400,
+        learning_rate=0.05, max_leaf_nodes=31, l2_regularization=1.0)
+    boost[te] = m.fit(Xm.iloc[a], y[a]).predict_proba(Xm.iloc[b])[:, 1]
+
+auc = roc_auc_score(y[idx], boost)   <i># 5묶음을 모아 한 번 채점</i></pre>
+   <div>
+    <div class="x"><span class="ic">1</span><div><b>GroupKFold</b>: 같은 술이 학습과 채점에 같이 들어가지 않게 술 ID로 나눠요</div></div>
+    <div class="x"><span class="ic">2</span><div><b>세 모델</b>이 똑같은 4묶음으로 배우고, 똑같은 1묶음에 점수를 매겨요</div></div>
+    <div class="x"><span class="ic">3</span><div><b>roc_auc_score</b>: 모은 점수로 AUC를 계산해요. 세 모델 모두 같은 방식이에요</div></div>
+    <h3 style="margin-top:14px">전체 코드 (GitHub)</h3>
+    <ul class="files">
+     <li><a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/ml_compare.py" target="_blank" rel="noopener"><code>ml_compare.py</code></a> 세 모델 비교</li>
+     <li><a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/pairing_recommender.py" target="_blank" rel="noopener"><code>pairing_recommender.py</code></a> 변수·학습·추천</li>
+     <li><a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/tune_pairing.py" target="_blank" rel="noopener"><code>tune_pairing.py</code></a> 하이퍼파라미터 튜닝</li>
+    </ul>
+    <p class="mut">왼쪽은 읽기 쉽게 줄인 코드예요. 실제 실행 코드는 링크에 있어요</p>
    </div>
   </div>
  </div>
@@ -586,7 +632,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
    <h2>변수 하나를 섞었을 때 AUC가 얼마나 떨어지나</h2>
    <div class="tabs" id="impTabs"><button class="on" data-k="와인">와인</button><button data-k="전통주">전통주</button></div>
    <div class="bars" id="impBars"><div class="mut">불러오는 중…</div></div>
-   <p class="mut" style="margin-top:6px">처음 보는 술 한 묶음(fold)에서 계산 · <code>ml_compare.py</code></p>
+   <p class="mut" style="margin-top:6px">처음 보는 술 한 묶음(fold)에서 계산 · <a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/ml_compare.py" target="_blank" rel="noopener"><code>ml_compare.py</code></a></p>
   </div>
   <div class="reveal">
    <h3>인사이트</h3>
@@ -784,6 +830,46 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
  </div>
 </section>
 
+<section class="slide light" data-p="dl" data-t="DL 3 핵심 코드">
+ <div class="in">
+  <div class="kick reveal">3 · 모델 — 핵심 코드</div>
+  <h2 class="reveal">GRU가 120일 기록을 읽고 배우는 코드</h2>
+  <div class="codeslide reveal">
+   <pre class="src" tabindex="0" aria-label="핵심 코드"><i># 모델: 하루씩 읽고, 중요한 날에 집중하고, 두 가지를 답해요</i>
+h = self.inp(torch.cat([x, role, pos, liquor], -1))
+o, _ = self.gru(h)                              <i># 2층 GRU, 120일</i>
+a = self.att(o).squeeze(-1).masked_fill(~m, -1e4).softmax(-1)
+pooled = (a[..., None] * o).sum(1)              <i># 중요한 날 위주로 요약</i>
+f = self.body(torch.cat([last, pooled, static], -1))
+state, quality = self.cls(f), torch.sigmoid(self.reg(f))
+
+<i># 학습: 14회차 반복</i>
+for ep in range(14):
+    for xb, yb, qb in batches:                  <i># 512병씩</i>
+        lo, qh, _ = net(*xb)
+        loss = ce(lo, yb) + 5 * ((qh - qb) ** 2).mean()
+        opt.zero_grad(); loss.backward()
+        nn.utils.clip_grad_norm_(net.parameters(), 1.0)
+        opt.step(); sch.step()
+    f1 = f1_score(y_val, predict(val), average="macro")
+    if f1 &gt; best:                               <i># 검증 점수 최고일 때 저장</i>
+        best, best_state = f1, copy_of(net)</pre>
+   <div>
+    <div class="x"><span class="ic">1</span><div><b>GRU + 주의</b>: 120일을 순서대로 읽고, 중요한 날에 더 큰 무게를 줘요</div></div>
+    <div class="x"><span class="ic">2</span><div><b>손실</b> = 상태를 틀린 벌점 + 5 × 품질 점수 오차²</div></div>
+    <div class="x"><span class="ic">3</span><div><b>가장 좋은 회차만 저장</b>: 검증 매장 macro-F1이 최고일 때의 모델을 써요</div></div>
+    <h3 style="margin-top:14px">전체 코드 (GitHub)</h3>
+    <ul class="files">
+     <li><a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/dl_train.py" target="_blank" rel="noopener"><code>dl_train.py</code></a> GRU·기준 모델 학습과 평가</li>
+     <li><a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/dl_prepare.py" target="_blank" rel="noopener"><code>dl_prepare.py</code></a> 120일 기록 만들기</li>
+     <li><a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/text_train.py" target="_blank" rel="noopener"><code>text_train.py</code></a> 텍스트 모델 (RoBERTa)</li>
+    </ul>
+    <p class="mut">왼쪽은 읽기 쉽게 줄인 코드예요. 실제 실행 코드는 링크에 있어요</p>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section class="slide light" data-p="dl" data-t="DL 3 학습 곡선">
  <div class="in split">
   <div class="reveal">
@@ -808,7 +894,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
   <div class="split reveal" style="align-items:start;margin-top:8px">
    <div>
     <table id="expTable"><tr><td class="mut">실험 결과를 불러오는 중…</td></tr></table>
-    <p class="mut" style="margin-top:8px">모두 같은 테스트 매장 16곳 · 기본 모델을 덮어쓰지 않는 별도 실행 (<code>dl_train.py exp</code>)</p>
+    <p class="mut" style="margin-top:8px">모두 같은 테스트 매장 16곳 · 기본 모델을 덮어쓰지 않는 별도 실행 (<a href="https://github.com/zihaf-sw/bottletab-pairing/blob/main/dl_train.py" target="_blank" rel="noopener"><code>dl_train.py exp</code></a>)</p>
    </div>
    <div>
     <div class="card"><h3>클래스 가중치를 빼 보면?</h3><p id="expW">—</p></div>
