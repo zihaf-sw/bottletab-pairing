@@ -1338,7 +1338,7 @@ function drawLc() {
 const ro2 = new ResizeObserver(drawLc); ro2.observe(lcSvg);
 
 /* DL: 바꿔 본 조건 (models/dl_metrics.json) */
-const EXP = {"rows": [{"name": "기본: 가중치 O, 학습률 0.002", "base": true, "f1": 0.8835, "rc": 0.7992, "rd": 0.9298, "fa": 553}, {"name": "클래스 가중치 뺌", "base": false, "f1": 0.8851, "rc": 0.7172, "rd": 0.9335, "fa": 295}, {"name": "학습률 0.005", "base": false, "f1": 0.888, "rc": 0.7992, "rd": 0.9354, "fa": 523}, {"name": "순서 버림 (요약+부스팅)", "base": false, "f1": 0.86, "rc": 0.8282, "rd": 0.9234, "fa": 957}], "w_html": "헛경보는 553 → <b>295</b>로 줄었지만, <b>주의 recall이 0.799 → 0.717</b>로 떨어졌어요. 드문 상태를 덜 찾게 돼요. 상한 병을 놓치지 않는 게 목표라 <b>가중치를 유지</b>했어요.", "lr_html": "macro-F1 0.884 → <b>0.888</b>, 위험 recall 0.930 → 0.935로 <b>조금 좋아졌어요</b>. 차이는 작지만 솔직하게: 다음 버전은 이 설정이 나아요."};
+const EXP = {"rows": [{"name": "기본: 가중치 O, 학습률 0.002", "base": true, "f1": 0.88354, "rc": 0.7992, "rd": 0.9298, "fa": 553}, {"name": "클래스 가중치 뺌", "base": false, "f1": 0.8851, "rc": 0.7172, "rd": 0.93351, "fa": 295}, {"name": "학습률 0.005", "base": false, "f1": 0.888, "rc": 0.7992, "rd": 0.9354, "fa": 523}, {"name": "순서 버림 (요약+부스팅)", "base": false, "f1": 0.86, "rc": 0.8282, "rd": 0.9234, "fa": 957}], "w_html": "헛경보는 553 → <b>295</b>로 줄었지만, <b>주의 recall이 0.799 → 0.717</b>로 떨어졌어요. 드문 상태를 덜 찾게 돼요. 상한 병을 놓치지 않는 게 목표라 <b>가중치를 유지</b>했어요.", "lr_html": "macro-F1 0.884 → <b>0.888</b>, 위험 recall 0.930 → 0.935로 <b>조금 좋아졌어요</b>. 차이는 작지만 솔직하게: 다음 버전은 이 설정이 나아요."};
 function renderExp(d) {
   const rows = d.rows;
   let h = `<tr><th>조건</th><th class="n">macro-F1</th><th class="n">주의 recall</th><th class="n">위험 recall</th><th class="n">정상→주의 헛경보</th></tr>`;
