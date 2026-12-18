@@ -3,6 +3,7 @@
 
   python3 dl_prepare.py              # 먼저 한 번 (dl_cache/v3.npz)
   python3 dl_train.py gbdt           # 기준 모델: 요약 숫자 + 트리 부스팅
+  python3 dl_train.py gbdt_fair      # 같은 부스팅에 GRU와 똑같은 클래스 가중치를 준 공정 비교
   python3 dl_train.py gru            # 딥러닝: 병별 최근 120일 시계열 GRU + 고정 정보
 결과: models/dl_metrics.json (모델별), models/dl_gru.pt
 평가: 매장 단위로 나눈 test 매장(학습 때 본 적 없는 매장)에서 macro-F1, 상태별 recall(놓치지 않은 비율), 품질 MAE
@@ -56,22 +57,29 @@ def tab_features(z):
     return np.hstack([z["S"], last, mean, mx, z["C"][:, None], z["R"][np.arange(n), lens - 1][:, None]]), X.shape[2]
 
 
-def run_gbdt(z):
+def run_gbdt(z, name="gbdt_baseline", same_weight=False):
+    """scikit-learn HistGradientBoosting. same_weight=True 면 GRU와 같은 가중치(빈도의 -0.5승), 아니면 balanced(빈도의 -1승)"""
     from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
     F, _ = tab_features(z)
     sp, y = z["split"], z["y"].astype(int)
     tr, te = sp == "train", sp == "test"
     cat_cols = [F.shape[1] - 2, F.shape[1] - 1]
+    weight = "balanced"
+    if same_weight:
+        cnt = np.bincount(y[tr], minlength=3)
+        w = (cnt.sum() / cnt) ** 0.5
+        weight = dict(enumerate(w / w.mean()))
     t0 = time.time()
-    clf = HistGradientBoostingClassifier(max_iter=400, learning_rate=0.08, max_leaf_nodes=63, class_weight="balanced",
+    clf = HistGradientBoostingClassifier(max_iter=400, learning_rate=0.08, max_leaf_nodes=63, class_weight=weight,
                                          categorical_features=cat_cols, random_state=SEED, early_stopping=True,
                                          validation_fraction=0.1)
     clf.fit(F[tr], y[tr])
     reg = HistGradientBoostingRegressor(max_iter=400, learning_rate=0.08, max_leaf_nodes=63, categorical_features=cat_cols,
                                         random_state=SEED)
     reg.fit(F[tr], z["q"][tr])
-    report("gbdt_baseline", y[te], clf.predict(F[te]), z["q"][te], reg.predict(F[te]), z["sold"][te],
-           dict(train_seconds=round(time.time() - t0, 1), features=int(F.shape[1])))
+    report(name, y[te], clf.predict(F[te]), z["q"][te], reg.predict(F[te]), z["sold"][te],
+           dict(train_seconds=round(time.time() - t0, 1), features=int(F.shape[1]), trees=int(clf.n_iter_),
+                class_weight="sqrt (GRU와 같음)" if same_weight else "balanced"))
 
 
 def make_net(nC, nR, nP, F, S_DIM):
@@ -210,4 +218,4 @@ def run_exp(z):
 
 if __name__ == "__main__":
     z = load()
-    {"gbdt": run_gbdt, "gru": run_gru, "predict": run_predict, "exp": run_exp}[sys.argv[1]](z)
+    {"gbdt": run_gbdt, "gbdt_fair": lambda d: run_gbdt(d, "exp_gbdt_same_weight", True), "gru": run_gru, "predict": run_predict, "exp": run_exp}[sys.argv[1]](z)

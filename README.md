@@ -115,7 +115,7 @@
   - LSTM과 원리가 같고 문이 하나 적어서 더 빨라요.
   - Transformer는 120일 정도 길이에는 과하고, 데이터가 더 많이 필요해요.
   - 노트북(MPS)에서 14번 반복 학습에 약 6분 걸렸어요 (기준 모델 GBDT는 약 13초).
-- 비교를 위해 같은 데이터로 **기준 모델(GBDT)**도 만들었어요. 120일 기록을 평균·최고·마지막 날 값으로 요약해서 부스팅에 넣은 거예요. 그래서 "순서를 읽는 게 실제로 도움이 되나"를 확인할 수 있어요.
+- 비교를 위해 같은 데이터로 **기준 모델(GBDT)**도 만들었어요. scikit-learn의 `HistGradientBoosting`이고, 120일 기록을 평균·최고·마지막 날 값으로 요약해서 넣은 거예요. (XGBoost·LightGBM은 비교하지 않았어요.) 그래서 "순서를 읽는 게 실제로 도움이 되나"를 확인할 수 있어요.
 
 **결과** (학습에 안 쓴 test 매장 16곳)
 
@@ -476,6 +476,7 @@ python3 generate_quality_v3.py      # 약 15만 병, 8코어 1분, 345MB -> data
 ```bash
 python3 dl_prepare.py          # data_v3 -> dl_cache/v3.npz (병별 최근 120일 시계열 + 고정 정보)
 python3 dl_train.py gbdt       # 기준 모델 (요약 숫자 95개 + HistGradientBoosting)
+python3 dl_train.py gbdt_fair  # 같은 부스팅 + GRU와 똑같은 클래스 가중치 (공정 비교)
 python3 dl_train.py gru        # 딥러닝 (GRU, MPS에서 약 6분) -> models/dl_gru.pt, models/dl_metrics.json
 python3 dl_train.py predict    # 모든 병 예측 -> dl_cache/pred_all.csv
 python3 staff_export.py        # 직원 화면 데이터 -> web/staff.json (페어링 계산 첫 실행 약 7분, 이후 캐시)
@@ -504,9 +505,18 @@ python3 staff_export.py        # 직원 화면 데이터 -> web/staff.json (페�
 | 기준 GBDT | 0.860 | 0.940 | 0.952 | **0.828** | 0.923 | 0.0264 |
 | **GRU** | **0.884** | **0.955** | **0.973** | 0.799 | **0.930** | **0.0256** |
 
-- GRU가 전체적으로 나아요. 특히 정상 병을 '주의'로 잘못 경고하는 일이 957 -> 553병으로 줄었어요 (직원이 멀쩡한 병을 빼는 낭비 감소).
+- **기준 GBDT**: scikit-learn `HistGradientBoostingClassifier` (최대 400그루, 학습률 0.08, 잎 최대 63개, 조기 종료로 84그루에서 멈춤), 품질 점수는 `HistGradientBoostingRegressor`. 입력은 요약 숫자 95개 = 고정 정보 21 + 마지막 날·평균·최고 24개씩 + 술 종류 + 냉장고 종류.
+- 전체 점수(macro-F1)는 GRU가 높아요. 정상 병을 '주의'로 잘못 경고하는 일도 957 -> 553병으로 줄었지만, **이 감소는 대부분 클래스 가중치 차이 때문이에요.** 기준 GBDT는 `balanced`(빈도의 -1승), GRU는 빈도의 -0.5승이라 GBDT가 경고를 더 많이 해요.
+- **가중치를 똑같이 맞춘 비교** (`dl_train.py gbdt_fair`):
+
+| 같은 가중치 | macro-F1 | 주의 recall | 위험 recall | 정상→주의 헛경보 |
+|---|---|---|---|---|
+| GBDT | 0.874 | 0.745 | **0.932** | **507** |
+| **GRU** | **0.884** | **0.799** | 0.930 | 553 |
+
+- 공정하게 보면 GRU의 장점은 macro-F1 약 +0.01과 '주의' 병을 더 잘 찾는 점이에요 (한 번씩만 학습한 비교라 작은 차이는 달라질 수 있어요). 위험 recall은 비슷하고, 헛경보는 GBDT가 조금 적어요.
 - 위험 병을 정상으로 놓친 건 22병 (GBDT 23병).
-- 주의 recall은 GBDT가 조금 높아요. 경계가 애매한 단계라 두 모델 다 어려워해요.
+- 위 표에서 주의 recall은 `balanced` GBDT가 조금 높아요. 경계가 애매한 단계라 두 모델 다 어려워해요.
 
 **조건을 바꿔 본 실험** (`python3 dl_train.py exp`, 기본 모델·지표는 덮어쓰지 않음)
 

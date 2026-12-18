@@ -359,5 +359,40 @@
         "val_macro_f1": 0.886
       }
     ]
+  },
+  "exp_gbdt_same_weight": {
+    "model": "exp_gbdt_same_weight",
+    "n": 24662,
+    "macro_f1": 0.8741,
+    "accuracy": 0.9532,
+    "recall": {
+      "정상": 0.9745,
+      "주의": 0.7451,
+      "위험": 0.9324
+    },
+    "confusion": [
+      [
+        19677,
+        507,
+        8
+      ],
+      [
+        324,
+        1336,
+        133
+      ],
+      [
+        24,
+        157,
+        2496
+      ]
+    ],
+    "quality_mae": 0.0264,
+    "macro_f1_sold": 0.8681,
+    "macro_f1_instock": 0.8785,
+    "train_seconds": 16.2,
+    "features": 95,
+    "trees": 102,
+    "class_weight": "sqrt (GRU와 같음)"
   }
 }
