@@ -439,19 +439,67 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
  </div>
 </section>
 
+<section class="slide light" data-p="ml" data-t="ML 4 비교 모델을 고른 이유">
+ <div class="in">
+  <div class="kick reveal">4 · 모델링 — 왜 이 세 모델을 비교했나</div>
+  <h2 class="reveal">단순한 것부터 한 단계씩 올려, 복잡한 모델이 값을 하는지 봤어요</h2>
+  <div class="reveal" style="overflow-x:auto;margin-top:10px">
+   <table>
+    <tr><th>모델</th><th>왜 넣었나</th><th>이 비교로 답하는 질문</th></tr>
+    <tr><td><b>① 규칙 기준선</b></td><td>학습 없이 비율만 세도 되는 문제인지 보는 <b>최저 합격선</b></td><td>머신러닝이 꼭 필요한가?</td></tr>
+    <tr><td><b>② 로지스틱 회귀</b></td><td>가장 기본적인 분류 모델. 변수마다 가중치 하나라 해석이 쉬워요</td><td>단순한 직선 모델로 충분한가?</td></tr>
+    <tr><td><b>③ HistGradientBoosting</b></td><td>표 데이터에 강하고, 조합을 스스로 찾고, 빈칸을 그대로 받고, 250만 행도 빨라요</td><td>복잡한 모델을 쓸 만큼 좋아지나?</td></tr>
+   </table>
+  </div>
+  <div class="grid g2 reveal" style="margin-top:16px">
+   <div class="card"><h3>최종 선택: HistGradientBoosting</h3><p>세 출처 모두 AUC가 가장 높았어요. 규칙보다 와인 +0.052, 맥주 +0.033, 전통주 +0.006. 전통주 맛 칸은 31~93%가 비어 있는데, 값을 지어내지 않고 학습할 수 있는 점도 이유예요.</p></div>
+   <div class="card"><h3>왜 AUC로 비교했나</h3><p>추천은 점수 순으로 줄 세우는 일이라, 순서를 재는 AUC가 맞아요. 또 "안 적힘"이 "안 어울림"은 아니고 정답이 와인 17%, 전통주 9%뿐이라, 정확도는 전부 "아님"이라고 해도 높게 나와요.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="ml" data-t="ML 4 점수 계산 방법">
+ <div class="in">
+  <div class="kick reveal">4 · 모델링 — 점수를 어떻게 계산했나</div>
+  <h2 class="reveal">모델마다 0~1 점수를 내고, 처음 보는 술로 채점했어요</h2>
+  <div class="grid g3 reveal" style="margin-top:8px">
+   <div class="card"><h3>① 규칙 기준선</h3><p><b>어울림으로 적힌 수 ÷ 전체 수</b><br>레드와인×소고기: 8,477 ÷ 8,905 = <b>0.952</b><br>레드와인이면 맛이 달라도 모두 같은 점수</p></div>
+   <div class="card"><h3>② 로지스틱 회귀</h3><p><b>z = 기본값 + Σ(가중치 × 변수)</b><br><b>점수 = 1 ÷ (1 + e<sup>−z</sup>)</b><br>빈칸은 중앙값 + 빈칸 표시, 숫자는 표준화, 종류는 원-핫</p></div>
+   <div class="card"><h3>③ HistGradientBoosting</h3><p><b>z = 기본값 + 나무 답의 합</b><br>나무마다 남은 오차를 0.05배씩 고치고, 같은 식으로 0~1 점수로 바꿔요. 나무는 최대 400그루</p></div>
+  </div>
+  <div class="split reveal" style="align-items:start;margin-top:16px">
+   <div>
+    <h3>실제 예: 처음 보는 레드와인 × 소고기</h3>
+    <table>
+     <tr><th>와인</th><th class="n">정답</th><th class="n">규칙</th><th class="n">로지스틱</th><th class="n">부스팅</th></tr>
+     <tr><td>타닌 5 (W100148)</td><td class="n">1</td><td class="n">0.952</td><td class="n">0.520</td><td class="n win">0.993</td></tr>
+     <tr><td>타닌 2 (W100202)</td><td class="n">0</td><td class="n">0.952</td><td class="n">0.526</td><td class="n win">0.784</td></tr>
+    </table>
+    <p class="mut" style="margin-top:6px">부스팅만 두 와인을 바른 순서로 구별해요 · 첫 번째 묶음(fold 1)</p>
+   </div>
+   <div>
+    <h3>표의 AUC가 나온 순서</h3>
+    <div class="x"><span class="ic">1</span><div>와인·전통주·맥주를 나누고, 각각 <b>술 단위로 5묶음</b>을 만들어요</div></div>
+    <div class="x"><span class="ic">2</span><div>4묶음으로 학습, 남은 1묶음에 점수 매기기를 <b>5번</b> 반복해요</div></div>
+    <div class="x"><span class="ic">3</span><div>모은 점수로 <b>AUC를 한 번</b> 계산해요. "정답 짝"이 "아닌 짝"보다 높은 점수를 받을 확률이에요 (0.5 찍기, 1 완벽)</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section class="slide light" data-p="ml" data-t="ML 4 모델 비교">
  <div class="in">
   <div class="kick reveal">4 · 모델링 — 여러 모델 비교</div>
-  <h2 class="reveal">같은 변수, 같은 채점 방식으로 세 모델을 겨뤘어요</h2>
+  <h2 class="reveal">같은 데이터, 같은 채점 방식으로 세 모델을 겨뤘어요</h2>
   <div class="split reveal" style="align-items:start;margin-top:8px">
    <div>
     <table id="cmpTable"><tr><td class="mut">비교 실험 결과를 불러오는 중…</td></tr></table>
-    <p class="mut" style="margin-top:8px">AUC, 술 단위 5겹 교차검증 · 세 모델 모두 "주종×음식 빈도" 변수는 빼고 공정 비교 · 와인은 2만 종(약 50만 행) 표본 · <code>ml_compare.py</code></p>
+    <p class="mut" style="margin-top:8px">AUC, 술 단위 5겹 교차검증 · 규칙은 주종×음식 비율만, 나머지 둘은 같은 변수 27개 사용 ("주종×음식 빈도" 변수는 제외) · 와인은 2만 종(약 50만 행) 표본 · <code>ml_compare.py</code></p>
    </div>
    <div>
     <div class="card"><h3>규칙 기준선</h3><p>"이 주종은 이 음식과 몇 % 적히나"를 그대로 점수로. 술 맛은 안 봐요</p></div>
     <div class="card" style="margin-top:10px"><h3>로지스틱 회귀</h3><p>변수마다 가중치를 곱해 더하는 직선 모델. 조합 효과는 교차 변수로만 봐요</p></div>
-    <div class="card" style="margin-top:10px"><h3>HistGradientBoosting</h3><p>나무 400그루. 조합을 알아서 찾아요</p></div>
+    <div class="card" style="margin-top:10px"><h3>HistGradientBoosting</h3><p>나무 최대 400그루. 조합을 알아서 찾아요</p></div>
     <p id="cmpNote" style="margin-top:12px;font-size:15.5px"></p>
    </div>
   </div>
@@ -1087,7 +1135,7 @@ const ro1 = new ResizeObserver(drawAuc); ro1.observe(aucSvg);
 onEnter["ML 4 성능 올린 과정"] = drawAuc;
 
 /* ML: 모델 비교 + 변수 중요도 (models/model_compare.json) */
-const CMP = {"auc": {"와인": {"규칙 기준선": 0.911, "로지스틱 회귀": 0.8036, "HistGradientBoosting": 0.963, "n_rows": 500000}, "맥주": {"규칙 기준선": 0.8291, "로지스틱 회귀": 0.8546, "HistGradientBoosting": 0.8624, "n_rows": 1120}, "전통주": {"규칙 기준선": 0.7789, "로지스틱 회귀": 0.7153, "HistGradientBoosting": 0.7852, "n_rows": 30672}}, "importance": {"와인": {"f_main": 0.2291, "liquor_type": 0.0733, "ix_umami_x_tannin": 0.0239, "ix_weight_gap": 0.0195, "aromatic": 0.0182, "f_sour": 0.016, "ix_fatty_x_acid": 0.0094, "body": 0.0089}, "전통주": {"f_spicy": 0.1681, "f_main": 0.0501, "f_sweet": 0.037, "liquor_type": 0.0152, "ix_spicy_x_alc": 0.0118, "f_umami": 0.0089, "f_sour": 0.0081, "ix_fatty_x_carb": 0.0074}}, "note_html": "<b>알게 된 점</b>: 부스팅이 세 출처 모두 1등. 로지스틱 회귀는 와인·전통주에서 <b>규칙 기준선보다도 낮았어요</b> (와인 0.804 vs 0.911) — 직선 모델은 탐색에서 본 \"술 맛 × 음식\" 조합을 못 잡아요. 다만 전통주는 부스팅이 규칙보다 0.006만 높아서, 전통주는 모델보다 데이터가 한계예요.", "insight_html": "와인은 <b>메뉴 주재료</b>와 <b>주종</b>이 가장 중요하고, 그다음이 직접 만든 교차 변수 <b>감칠맛×타닌</b>이에요 — 피처 엔지니어링이 실제로 쓰였어요. 전통주는 <b>음식의 매운맛</b>이 압도적: 전통주 소개문에 \"매운 음식과 잘 어울린다\"가 자주 적혀 있어서예요."};
+const CMP = {"auc": {"와인": {"규칙 기준선": 0.911, "로지스틱 회귀": 0.8036, "HistGradientBoosting": 0.963, "n_rows": 500000}, "맥주": {"규칙 기준선": 0.8291, "로지스틱 회귀": 0.8546, "HistGradientBoosting": 0.8624, "n_rows": 1120}, "전통주": {"규칙 기준선": 0.7789, "로지스틱 회귀": 0.7153, "HistGradientBoosting": 0.7852, "n_rows": 30672}}, "importance": {"와인": {"f_main": 0.2291, "liquor_type": 0.0733, "ix_umami_x_tannin": 0.0239, "ix_weight_gap": 0.0195, "aromatic": 0.0182, "f_sour": 0.016, "ix_fatty_x_acid": 0.0094, "body": 0.0089}, "전통주": {"f_spicy": 0.1681, "f_main": 0.0501, "f_sweet": 0.037, "liquor_type": 0.0152, "ix_spicy_x_alc": 0.0118, "f_umami": 0.0089, "f_sour": 0.0081, "ix_fatty_x_carb": 0.0074}}, "note_html": "<b>알게 된 점</b>: 부스팅이 세 출처 모두 1등. 로지스틱 회귀는 와인·전통주에서 <b>규칙 기준선보다도 낮았어요</b> (와인 0.804 vs 0.911) — 규칙은 \"주종×음식\" 조합을 바로 쓰지만, 직선 모델은 따로 만들어 준 조합만 볼 수 있어요. 다만 전통주는 부스팅이 규칙보다 0.006만 높아서, 전통주는 모델보다 데이터가 한계예요.", "insight_html": "와인은 <b>메뉴 주재료</b>와 <b>주종</b>이 가장 중요하고, 그다음이 직접 만든 교차 변수 <b>감칠맛×타닌</b>이에요 — 피처 엔지니어링이 실제로 쓰였어요. 전통주는 <b>음식의 매운맛</b>이 압도적: 전통주 소개문에 \"매운 음식과 잘 어울린다\"가 자주 적혀 있어서예요."};
 const IMP_KO = { liquor_type: "주종", f_main: "메뉴 주재료", abv: "도수", sweetness: "단맛", acidity: "산미", body: "바디", carbonation: "탄산", tannin: "타닌", aromatic: "향",
   f_salty: "음식 짠맛", f_sweet: "음식 단맛", f_sour: "음식 신맛", f_spicy: "음식 매운맛", f_umami: "음식 감칠맛", f_fatty: "음식 기름짐", f_intensity: "음식 진한 정도",
   ix_fatty_x_acid: "기름짐×산미", ix_fatty_x_carb: "기름짐×탄산", ix_fatty_x_alc: "기름짐×도수", ix_spicy_x_alc: "매운맛×도수", ix_spicy_x_sweet: "매운맛×단맛",
