@@ -25,7 +25,7 @@ body{background:var(--g9);color:var(--cream);font:17px/1.6 Pretendard,"Apple SD 
 .kick{font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px}
 .light .kick{color:var(--g5)}
 h1{font-size:clamp(44px,7vw,84px);line-height:1.02;margin:0 0 18px;letter-spacing:-1.5px}
-h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:0 0 12px;letter-spacing:-.8px;text-wrap:balance}
+h2{word-break:keep-all;font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:0 0 12px;letter-spacing:-.8px;text-wrap:balance}
 h3{font-size:19px;margin:0 0 6px}
 p{margin:0 0 10px}
 .lead{font-size:clamp(17px,1.9vw,21px);color:#cfe0d6;max-width:800px}
@@ -151,7 +151,7 @@ code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px
 .src i{font-style:normal;color:#d9b873}
 .files{list-style:none;margin:0 0 8px;padding:0;font-size:14.5px}.files li{margin-bottom:5px}
 .light a:has(>code){color:var(--g7)}
-@media (max-width:900px){.codeslide{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.codeslide,#dlHow{grid-template-columns:minmax(0,1fr)!important}}
 @media (prefers-reduced-motion:reduce){#deck{scroll-behavior:auto}.reveal,.bar .fl,.tree{transition:none}}
 @media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.split{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tl:before{display:none}}
 @media (max-width:600px){.slide{padding:26px 16px 72px 38px;justify-content:flex-start}.g2,.g4,.flow,.tl{grid-template-columns:minmax(0,1fr)}#dots{left:10px;gap:6px}#dots button{width:10px;height:10px}.bar{grid-template-columns:6.5em minmax(0,1fr) 3.8em;font-size:13.5px}.demo{height:68vh}.diary{grid-template-columns:repeat(20,minmax(0,1fr))}.cm{font-size:12.5px;grid-template-columns:4.2em repeat(3,minmax(0,1fr))}}
@@ -800,10 +800,31 @@ auc = roc_auc_score(y[idx], boost)   <i># 5묶음을 모아 한 번 채점</i></
  </div>
 </section>
 
+<section class="slide light" data-p="dl" data-t="DL 3 모델을 고른 이유">
+ <div class="in">
+  <div class="kick reveal">3 · 모델 — 왜 GRU를 골랐나</div>
+  <h2 class="reveal">품질은 쌓인 이력으로 정해져서, 순서를 읽는 모델이 필요했어요</h2>
+  <div class="reveal" style="overflow-x:auto;margin-top:10px">
+   <table>
+    <tr><th>후보</th><th>특징</th><th>판단</th><th>근거</th></tr>
+    <tr><td><b>요약 숫자 + 부스팅</b></td><td>120일을 평균·최고·마지막 날 값으로 요약. 빠르지만 순서를 잃어요</td><td>비교 기준</td><td>직접 학습해 비교</td></tr>
+    <tr><td><b>GRU</b></td><td>하루씩 순서대로 읽어요. 순서용 신경망 중 가볍고, 짧은 기록도 다뤄요</td><td class="win">선택</td><td>직접 학습해 비교</td></tr>
+    <tr><td><b>LSTM</b></td><td>원리가 비슷하지만 문이 하나 더 많아 계산이 늘어요</td><td>제외</td><td>구조만 보고 판단</td></tr>
+    <tr><td><b>Transformer</b></td><td>긴 기록에 강하지만, 보통 데이터와 계산이 더 많이 필요해요</td><td>제외</td><td>구조만 보고 판단</td></tr>
+   </table>
+  </div>
+  <div class="grid g3 reveal" style="margin-top:16px">
+   <div class="card"><h3>전체 점수</h3><p>macro-F1 0.860 → <b>0.884</b><br>부스팅 → GRU, 처음 보는 매장 16곳</p></div>
+   <div class="card"><h3>멀쩡한 병 헛경보</h3><p>957병 → <b>553병</b><br>정상인데 "주의"로 잘못 경고한 병</p></div>
+   <div class="card"><h3>아쉬운 점</h3><p>주의 recall은 부스팅이 더 높아요 (0.828, GRU 0.799). 학습 시간도 13초 → 6분으로 늘어요</p></div>
+  </div>
+ </div>
+</section>
+
 <section class="slide light" data-p="dl" data-t="DL 3 모델">
  <div class="in split">
   <div>
-   <div class="kick reveal">3 · 모델 — 어떤 모델, 왜</div>
+   <div class="kick reveal">3 · 모델 — 어떻게 작동하나</div>
    <h2 class="reveal">GRU: 하루씩 읽으며 메모를 고쳐 쓰는 신경망</h2>
    <div class="reveal">
     <div class="x"><span class="ic">1</span><div><b>읽기</b> — 120일을 하루씩 순서대로, 2층으로 읽어요</div></div>
@@ -813,18 +834,48 @@ auc = roc_auc_score(y[idx], boost)   <i># 5묶음을 모아 한 번 채점</i></
    </div>
   </div>
   <div class="reveal">
-   <h3>후보 비교</h3>
+   <h3>한눈에 보기</h3>
    <table>
-    <tr><th>모델</th><th>판단</th></tr>
-    <tr><td>요약 숫자 + 부스팅</td><td>순서를 잃음 → <b>비교 기준</b>으로 사용</td></tr>
-    <tr><td><b>GRU</b></td><td>순서용 신경망 중 가볍고 안정적 → <b>선택</b></td></tr>
-    <tr><td>LSTM</td><td>원리 같고 문이 하나 더 많아 느림</td></tr>
-    <tr><td>Transformer</td><td>120일 길이엔 과하고 데이터가 더 필요</td></tr>
+    <tr><th>부분</th><th>내용</th></tr>
+    <tr><td>매일 기록</td><td>최근 120일 × 하루 24가지 + 냉장고 종류·칸 위치·술 종류</td></tr>
+    <tr><td>고정 정보</td><td>도수·유통기한·배송 등 21가지</td></tr>
+    <tr><td>GRU</td><td>2층, 메모 96칸</td></tr>
+    <tr><td>답</td><td>정상 / 주의 / 위험 + 품질 점수 0~1</td></tr>
    </table>
    <div class="grid g3" style="margin-top:14px">
     <div class="card"><div class="big" style="font-size:34px">14만</div><p>파라미터</p></div>
     <div class="card"><div class="big" style="font-size:34px">14</div><p>회차 (epoch)</p></div>
     <div class="card"><div class="big" style="font-size:34px">6분</div><p>노트북 학습 (MPS)</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide light" data-p="dl" data-t="DL 3 계산 방법">
+ <div class="in">
+  <div class="kick reveal">3 · 모델 — 답과 점수를 어떻게 계산했나</div>
+  <h2 class="reveal">메모를 날마다 고쳐 쓰고, 상태와 품질을 답해요</h2>
+  <div class="grid g3 reveal" style="margin-top:8px">
+   <div class="card"><h3>① 하루씩 메모 고치기</h3><p><b>새 메모 = z × 어제 메모 + (1 − z) × 오늘 내용</b><br>z는 0~1. 1에 가까우면 예전 일을 기억하고, 0에 가까우면 오늘 일로 바꿔요</p></div>
+   <div class="card"><h3>② 중요한 날 모으기</h3><p><b>요약 = Σ(그날 중요도 × 그날 메모)</b><br>중요도는 e<sup>그날 점수</sup> ÷ 모든 날의 합. 다 더하면 1이에요</p></div>
+   <div class="card"><h3>③ 두 가지 답 내기</h3><p><b>마지막 메모 + 요약 + 고정 정보</b>를 합쳐요<br>상태: 세 확률 중 가장 큰 것 (softmax)<br>품질: 0~1 점수 (sigmoid)</p></div>
+  </div>
+  <div class="split reveal" style="align-items:start;margin-top:16px;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)" id="dlHow">
+   <div>
+    <h3>학습: 틀린 만큼 벌점</h3>
+    <p style="font-size:15.5px"><b>벌점 = 상태 오답 벌점 + 5 × (품질 예측 − 정답)²</b></p>
+    <div class="x"><span class="ic">!</span><div>드문 상태를 틀리면 벌점이 더 커요. 가중치는 <b>√(전체 병 수 ÷ 그 상태 병 수)</b>에 비례해요</div></div>
+    <div class="x"><span class="ic">↻</span><div>벌점이 줄도록 14만 개 숫자를 조금씩 고쳐요. 전체를 14번 반복해요</div></div>
+   </div>
+   <div>
+    <h3>macro-F1 0.884이 나온 계산</h3>
+    <table>
+     <tr><th>상태</th><th class="n">정밀도 (맞힌 수 ÷ 예측 수)</th><th class="n">recall (맞힌 수 ÷ 실제 수)</th><th class="n">F1</th></tr>
+     <tr><td>정상</td><td class="n">19,638 ÷ 19,919 = 0.986</td><td class="n">19,638 ÷ 20,192 = 0.973</td><td class="n win">0.979</td></tr>
+     <tr><td>주의</td><td class="n">1,433 ÷ 2,152 = 0.666</td><td class="n">1,433 ÷ 1,793 = 0.799</td><td class="n win">0.726</td></tr>
+     <tr><td>위험</td><td class="n">2,489 ÷ 2,591 = 0.961</td><td class="n">2,489 ÷ 2,677 = 0.930</td><td class="n win">0.945</td></tr>
+    </table>
+    <p class="mut" style="margin-top:6px">F1 = 2 × 정밀도 × recall ÷ (정밀도 + recall) · 세 F1의 평균 = <b>0.884</b> · 테스트 24,662병</p>
    </div>
   </div>
  </div>
